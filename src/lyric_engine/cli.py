@@ -33,6 +33,7 @@ def build_parser() -> argparse.ArgumentParser:
     p = sub.add_parser("compare-rhyme")
     p.add_argument("a")
     p.add_argument("b")
+    p.add_argument("--anchor", choices=["auto", "last_stressed", "first_stressed", "last_vowel"], default="auto", help="auto (default) reports the stronger of first/last-stressed alignments, which suits interactive comparison but overestimates; use last_stressed for the conservative measurement used in song analysis")
 
     p = sub.add_parser("find-rhymes")
     p.add_argument("target")
@@ -42,6 +43,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--no-slant", action="store_true")
     p.add_argument("--stress-pattern", help="vowel stress pattern such as 10")
     p.add_argument("--min-commonness", type=float, help="0..1 minimum using the bootstrap frequency table")
+    p.add_argument("--anchor", choices=["auto", "last_stressed", "first_stressed", "last_vowel"], default="last_stressed", help="scoring anchor; last_stressed (default) matches index construction")
 
     p = sub.add_parser("soundalikes")
     p.add_argument("target")
@@ -73,7 +75,7 @@ def main(argv: list[str] | None = None) -> int:
     elif args.command == "compare-sounds":
         data = compare_sounds(args.a, args.b)
     elif args.command == "compare-rhyme":
-        data = compare_rhyme(args.a, args.b)
+        data = compare_rhyme(args.a, args.b, anchor=args.anchor)
     elif args.command == "find-rhymes":
         constraints = {
             "max_results": args.max_results,
@@ -88,6 +90,7 @@ def main(argv: list[str] | None = None) -> int:
             from .fluency import FrequencyTable
             constraints["frequency_table"] = FrequencyTable()
             constraints["min_commonness"] = args.min_commonness
+        constraints["anchor"] = args.anchor
         data = default_rhyme_index().search(args.target, **constraints)
     elif args.command == "soundalikes":
         searcher = OronymSearcher()

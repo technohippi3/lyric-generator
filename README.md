@@ -14,6 +14,16 @@ python3 -m venv .venv
 
 The optional `wordfreq` package can improve lexical-commonness ranking during experiments, but it is not a runtime dependency and is not required by the tests. The recorded benchmark used version 3.1.1. Review its embedded data licences before using it in a distributed product.
 
+The optional `semantic` extra adds NLTK and `g2p-en`. With `g2p-en` importable, out-of-vocabulary words receive neural pronunciation predictions marked as `g2p-en` provenance, so analyzer output depends on whether the extra is installed. The published LRCLIB probe numbers require it:
+
+```bash
+.venv/bin/pip install -e '.[semantic]'
+mkdir -p ~/.local/share/nltkdata
+NLTK_DATA=~/.local/share/nltkdata .venv/bin/python -m nltk.downloader -d ~/.local/share/nltkdata cmudict
+```
+
+NLTK refuses data directories writable by other accounts, so download into a private directory. Pass `use_g2p=False` to `PronunciationResolver` for strict lexicon-only output.
+
 ## Command-line examples
 
 ```bash
@@ -43,7 +53,9 @@ print(find_soundalikes("ice cream", {"mode": "exact", "max_results": 10}))
 
 ## Song analysis output
 
-`analyze-song` emits `song-analysis-v1`: pronunciation and rhyme evidence, corpus-unscaled craft dimensions, coverage/confidence metadata, and ranked `top_findings` suitable for visual annotation. Current dimensions include end-rhyme density and participation, multisyllabic rhyme ratio, internal-rhyme density, separate sound-texture density, provisional slant control, morphological-echo cheapness and lyric-only metrical consistency. Percentiles are intentionally null until a reference corpus is analyzed. These are technical measurements, not artistic quality ratings.
+`analyze-song` emits `song-analysis-v1`: pronunciation and rhyme evidence, corpus-unscaled craft dimensions, coverage/confidence metadata, and ranked `top_findings` suitable for visual annotation. Current dimensions include end-rhyme density and participation, multisyllabic correspondence width, internal-rhyme density, separate sound-texture density, provisional slant control, morphological-echo cheapness and lyric-only metrical consistency. Percentiles are intentionally null until a reference corpus is analyzed. These are technical measurements, not artistic quality ratings.
+
+Metric definitions matter and are exposed in each dimension's `unit` field. End-rhyme and internal-rhyme density use greedy non-overlapping line matching, so a chain of four lines rhyming with each other contributes at most two links rather than six pairwise events; raw pairwise counts remain in `raw_pair_events`. Multisyllabic measurement is mean correspondence width in vowel nuclei, counted backward from the end of the full span, so a feminine ending such as `thievin / grieving` scores 2 while a longer compound such as `makin changes / distant strangers` scores 4. Exact-duplicate lines (repeated hooks) are excluded from pair generation after their first occurrence and reported as `duplicate_lines_excluded`. End scoring anchors at the final stressed vowel; phrase-level accent is not represented, so performed stress choices that differ from lexical stress are invisible.
 
 `benchmarks/lrclib_corpus_probe.py` is an experimental network-backed probe used to analyze a small LRCLIB corpus without storing full lyrics in the repository. See `benchmarks/results/tupac-lrclib-analysis-g2p.json` for the current 14-song probe output.
 

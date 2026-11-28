@@ -30,6 +30,116 @@ def _trivial_inflectional_echo(a: str, b: str) -> bool:
     return False
 
 
+
+def _best_phonemes(phrase: str, resolver: PronunciationResolver) -> tuple[str, ...]:
+    streams = resolver.phrase_streams(phrase, max_streams=1)
+    if not streams:
+        return ()
+    return tuple(phoneme for hyp in streams[0] for phoneme in hyp.phonemes)
+
+
+def _correspondence_width(a: str, b: str, resolver: PronunciationResolver | None) -> int:
+    """Count corresponding vowel nuclei backward from the end of two spans.
+
+    Unlike tail nuclei, this measures correspondence across the whole span, so
+    a two-word multi like "makin changes / distant strangers" can score wider
+    than a feminine ending such as "thievin / grieving". Alignment substitu-
+    tions below 0.4 count as correspondence; the count stops at the first
+    vowel that does not correspond. This is a heuristic width measure, not a
+    perceptual judgment.
+    """
+    from .alignment import align_sequences
+    from .phoneme import is_vowel, phoneme_distance
+
+    resolver = resolver or PronunciationResolver(PronunciationLexicon.default())
+    pa, pb = _best_phonemes(a, resolver), _best_phonemes(b, resolver)
+    if not pa or not pb:
+        return 0
+    alignment = align_sequences(pa, pb)
+    width = 0
+    for op in reversed(alignment.operations):
+        if op.a is not None and op.b is not None:
+            if is_vowel(op.a) and is_vowel(op.b):
+                if phoneme_distance(op.a, op.b) <= 0.4:
+                    width += 1
+                    continue
+                break
+            if not is_vowel(op.a) and not is_vowel(op.b):
+                continue
+            break
+        # A gap involving a vowel is a syllable with no counterpart, so the
+        # correspondence region ends here. Consonant-only gaps are neutral.
+        gap_phoneme = op.a if op.a is not None else op.b
+        if gap_phoneme is not None and is_vowel(gap_phoneme):
+            break
+    return width
+
+
+
+# Endings that make multisyllabic rhymes cheap: correspondence in the final
+# syllable comes free with the grammar rather than the writing. Orthographic
+# comparison normalizes the g-dropped and spelling-variant forms of the same
+# ending so mixed pairs like "thievin / grieving" are still caught.
+# Families group spellings of the same phonetic ending: -tion/-sion are both
+# /shun/, -ence/-ents share the reduced vowel plus final consonant(s), and so
+# on. The longest match wins.
+_CHEAP_ENDING_FAMILIES = (
+    ("ing",),
+    ("tion", "sion", "cion"),
+    ("ence", "ents", "ense"),
+    ("ance", "ants", "anse"),
+    ("ness",),
+    ("less",),
+    ("ment",),
+    ("ly",),
+    # -er/-or/-ar are excluded: they are often part of the root rather than a
+    # productive ending (mother, brother), so orthographic matching cannot
+    # separate grammatical use from coincidence.
+    ("ed",),
+    ("es", "ez"),
+)
+
+
+def _normalize_ending_form(word: str) -> str:
+    word = word.lower().strip("'")
+    if word.endswith("in'") or (word.endswith("in") and not word.endswith("ing")):
+        return word[: word.rfind("in")] + "ing"
+    return word
+
+
+def _final_word(span: str) -> str:
+    parts = span.lower().split()
+    return parts[-1] if parts else span.lower()
+
+
+def _ending_forms(word: str) -> tuple[str, ...]:
+    base = _normalize_ending_form(word)
+    forms = [base]
+    # Plural and singular forms of the same ending family are equally cheap.
+    if base.endswith("s") and len(base) > 1:
+        forms.append(base[:-1])
+    else:
+        forms.append(base + "s")
+    return tuple(forms)
+
+
+def _grammatical_ending_echo(a: str, b: str) -> bool:
+    wa, wb = _final_word(a), _final_word(b)
+    if wa == wb:
+        return False
+    for fa in _ending_forms(wa):
+        for fb in _ending_forms(wb):
+            for family in _CHEAP_ENDING_FAMILIES:
+                hit_a = next((ending for ending in family if fa.endswith(ending)), None)
+                hit_b = next((ending for ending in family if fb.endswith(ending)), None)
+                if hit_a and hit_b:
+                    stem_a = fa[: -len(hit_a)]
+                    stem_b = fb[: -len(hit_b)]
+                    if stem_a and stem_b and stem_a != stem_b:
+                        return True
+    return False
+
+
 def _line_report(line: str, index: int, resolver: PronunciationResolver) -> dict:
     result = resolver.pronounce(line)
     tokens = []
@@ -75,21 +185,24 @@ def _line_report(line: str, index: int, resolver: PronunciationResolver) -> dict
     }
 
 
-def _rhyme_pair(a: dict, b: dict, scope: str) -> dict | None:
-    comparison = compare_rhyme(a["phrase"], b["phrase"], anchor="last_stressed")
+def _rhyme_pair(a: dict, b: dict, scope: str, resolver: PronunciationResolver | None = None) -> dict | None:
+    comparison = compare_rhyme(a["phrase"], b["phrase"], resolver=resolver, anchor="last_stressed")
     best = comparison.get("best")
     if not best or best["classification"] == "none":
         return None
     if best["classification"] in {"assonance", "consonance"} and best["rhyme_strength"] < 0.55:
         return None
+    width = _correspondence_width(a["phrase"], b["phrase"], resolver)
     suffix = shared_orthographic_suffix(a["span"], b["span"])
     trivial_echo = _trivial_inflectional_echo(a["span"], b["span"])
+    grammatical_echo = _grammatical_ending_echo(a["span"], b["span"])
     return {
         "a": a,
         "b": b,
         "scope": scope,
         "classification": best["classification"],
         "rhyme_strength": best["rhyme_strength"],
+        "correspondence_width": width,
         "vowel_correspondence": best["vowel_correspondence"],
         "consonant_correspondence": best["consonant_correspondence"],
         "stress_compatibility": best["stress_compatibility"],
@@ -97,7 +210,7 @@ def _rhyme_pair(a: dict, b: dict, scope: str) -> dict | None:
         "nuclei_b": best.get("nuclei_b", 0),
         "novel_rhyme": best.get("novel_rhyme", True),
         "shared_orthographic_suffix": suffix,
-        "morphological_echo": len(suffix) >= 4,
+        "morphological_echo": len(suffix) >= 4 or grammatical_echo,
         "trivial_inflectional_echo": trivial_echo,
         "evidence_type": "calculated_observation",
     }
@@ -114,9 +227,28 @@ def analyze_rhymes(lyrics: str, resolver: PronunciationResolver | None = None, m
     raw_lines = [line.strip() for line in lyrics.splitlines()]
     lines = [_line_report(line, index, resolver) for index, line in enumerate(raw_lines) if line.strip()]
 
-    end_units = []
+    # Repeated hook lines are performance structure, not additional craft.
+    # Exact duplicate lines are excluded from pair generation and chains after
+    # their first occurrence; they remain visible in the line evidence, and
+    # the exclusion count is reported in the summary.
+    seen_line_text: set[str] = set()
+    duplicate_lines = 0
+    active_lines = []
     for line in lines:
-        if line["end_word"]:
+        key = " ".join(line["words"])
+        if key and key in seen_line_text:
+            duplicate_lines += 1
+            continue
+        seen_line_text.add(key)
+        active_lines.append(line)
+
+    end_units = []
+    for line in active_lines:
+        # A line whose final word is unresolved cannot end-rhyme: its tail is
+        # unknown. Building units anyway would silently score the previous
+        # word's tail in two-word endings.
+        end_token = line["tokens"][-1] if line["tokens"] else None
+        if line["end_word"] and end_token and end_token["known"]:
             end_units.append({"line": line["index"], "span": line["end_word"], "phrase": line["end_word"], "kind": "line_end"})
             if len(line["words"]) >= 2:
                 phrase = " ".join(line["words"][-2:])
@@ -127,7 +259,7 @@ def analyze_rhymes(lyrics: str, resolver: PronunciationResolver | None = None, m
         for b in end_units[i + 1 :]:
             if a["line"] == b["line"] or a["kind"] != b["kind"] or (end_window is not None and abs(a["line"] - b["line"]) > end_window):
                 continue
-            pair = _rhyme_pair(a, b, "end")
+            pair = _rhyme_pair(a, b, "end", resolver)
             if pair and pair["rhyme_strength"] >= min_strength and not pair["trivial_inflectional_echo"]:
                 rhyme_pairs.append(pair)
 
@@ -145,7 +277,7 @@ def analyze_rhymes(lyrics: str, resolver: PronunciationResolver | None = None, m
     rhyme_pairs = list(by_line_pair.values())
 
     internal_pairs = []
-    for line in lines:
+    for line in active_lines:
         seen_pairs = set()
         for i, left in enumerate(line["words"]):
             for j, right in enumerate(line["words"][i + 1 :], i + 1):
@@ -156,12 +288,13 @@ def analyze_rhymes(lyrics: str, resolver: PronunciationResolver | None = None, m
                     {"line": line["index"], "span": left, "phrase": left, "kind": "internal_word"},
                     {"line": line["index"], "span": right, "phrase": right, "kind": "internal_word"},
                     "internal",
+                    resolver,
                 )
                 if pair and pair["rhyme_strength"] >= min_strength and not pair["trivial_inflectional_echo"]:
                     internal_pairs.append(pair)
 
     chains: dict[str, list[dict]] = {}
-    for line in lines:
+    for line in active_lines:
         key = " ".join(line["end_tail_key"])
         if key:
             chains.setdefault(key, []).append({"line": line["index"], "end_word": line["end_word"], "tail": line["end_tail"]})
@@ -184,6 +317,8 @@ def analyze_rhymes(lyrics: str, resolver: PronunciationResolver | None = None, m
         "exact_tail_chains": exact_chains,
         "summary": {
             "line_count": len(lines),
+            "active_line_count": len(active_lines),
+            "duplicate_lines_excluded": duplicate_lines,
             "unknown_words": sorted({token["normalized"] for line in lines for token in line["tokens"] if not token["known"]}),
             "end_rhyme_count": len(rhyme_pairs),
             "internal_rhyme_count": len(internal_pairs),
@@ -205,7 +340,11 @@ def analyze_song(lyrics: str, resolver: PronunciationResolver | None = None, min
     """
     base = analyze_rhymes(lyrics, resolver=resolver, min_strength=min_strength)
     lines = base["lines"]
-    line_count = len(lines)
+    # Dimensions measure writing craft over deduplicated lines: repeated hook
+    # lines are excluded from pair generation, so their repetitions should not
+    # dilute the denominators either. The performed line count remains in the
+    # evidence summary.
+    line_count = base["summary"]["active_line_count"] or len(lines)
     all_end_rhymes = base["rhymes"]
     end_rhymes = [pair for pair in all_end_rhymes if pair["classification"] in {"perfect", "multisyllabic_perfect", "slant"}]
     sound_texture = [pair for pair in all_end_rhymes if pair["classification"] in {"assonance", "consonance"}]
@@ -234,8 +373,36 @@ def analyze_song(lyrics: str, resolver: PronunciationResolver | None = None, min
     coverage = known_tokens / total_tokens if total_tokens else 0.0
     lexical_coverage = lexical_tokens / total_tokens if total_tokens else 0.0
 
+    # Rhyme pairs are combinatorial within a chain: n chained lines produce
+    # n*(n-1)/2 pairs, so raw pair counts measure chain length more than rhyme
+    # coverage. For the density dimension, greedily match each line to at most
+    # one partner, strongest first, so a fully rhymed quatrain contributes two
+    # links regardless of whether its scheme is AAAA or AABB. Raw pair counts
+    # remain available as supporting evidence.
+    matched_pairs = []
+    used_lines: set[int] = set()
+    for pair in sorted(end_rhymes, key=lambda item: item["rhyme_strength"], reverse=True):
+        if pair["a"]["line"] in used_lines or pair["b"]["line"] in used_lines:
+            continue
+        used_lines.add(pair["a"]["line"])
+        used_lines.add(pair["b"]["line"])
+        matched_pairs.append(pair)
+
+    internal_matched = []
+    internal_used: set[tuple[int, str]] = set()
+    for pair in sorted(internal, key=lambda item: item["rhyme_strength"], reverse=True):
+        ka = (pair["a"]["line"], pair["a"]["span"])
+        kb = (pair["b"]["line"], pair["b"]["span"])
+        if ka in internal_used or kb in internal_used:
+            continue
+        internal_used.add(ka)
+        internal_used.add(kb)
+        internal_matched.append(pair)
+
     end_lines = {pair["a"]["line"] for pair in end_rhymes} | {pair["b"]["line"] for pair in end_rhymes}
-    multisyllabic = [pair for pair in end_rhymes if min(pair.get("nuclei_a", 0), pair.get("nuclei_b", 0)) >= 2]
+    widths = [pair.get("correspondence_width", 0) for pair in end_rhymes]
+    multisyllabic = [pair for pair in end_rhymes if pair.get("correspondence_width", 0) >= 2]
+    extended_multis = [pair for pair in end_rhymes if pair.get("correspondence_width", 0) >= 3]
     slants = [pair for pair in end_rhymes if pair["classification"] == "slant"]
     echoes = [pair for pair in end_rhymes if pair.get("morphological_echo")]
     syllable_counts = [line["syllables"] for line in lines if line["syllables"]]
@@ -244,14 +411,14 @@ def analyze_song(lyrics: str, resolver: PronunciationResolver | None = None, min
     syllable_cv = syllable_stdev / mean_syllables if mean_syllables else 0.0
 
     dimensions = {
-        "end_rhyme_density": _dimension(len(end_rhymes) / line_count if line_count else 0.0, "strong_end_rhyme_events_per_line", supporting_events=len(end_rhymes)),
+        "end_rhyme_density": _dimension(len(matched_pairs) / line_count if line_count else 0.0, "greedy_nonoverlapping_end_rhyme_links_per_line", supporting_events=len(matched_pairs), raw_pair_events=len(end_rhymes)),
         "end_rhyme_participation": _dimension(len(end_lines) / line_count if line_count else 0.0, "fraction_of_lines_participating_in_end_rhyme", participating_lines=len(end_lines)),
-        "multisyllabic_rhyme": _dimension(len(multisyllabic) / len(end_rhymes) if end_rhymes else 0.0, "fraction_of_end_rhyme_events_spanning_multiple_syllables", supporting_events=len(multisyllabic)),
-        "internal_rhyme_density": _dimension(len(internal) / line_count if line_count else 0.0, "internal_rhyme_events_per_line", supporting_events=len(internal)),
+        "multisyllabic_rhyme": _dimension(statistics.mean(widths) if widths else 0.0, "mean_correspondence_width_in_nuclei_over_end_rhyme_events", supporting_events=len(multisyllabic), fraction_width_2plus=len(multisyllabic) / len(end_rhymes) if end_rhymes else 0.0, fraction_width_3plus=len(extended_multis) / len(end_rhymes) if end_rhymes else 0.0),
+        "internal_rhyme_density": _dimension(len(internal_matched) / line_count if line_count else 0.0, "greedy_nonoverlapping_internal_rhyme_links_per_line", supporting_events=len(internal_matched), raw_pair_events=len(internal)),
         "sound_texture_density": _dimension(len(sound_texture) / line_count if line_count else 0.0, "end_assonance_or_consonance_events_per_line", supporting_events=len(sound_texture)),
         "internal_sound_texture_density": _dimension(len(internal_texture) / line_count if line_count else 0.0, "internal_assonance_or_consonance_events_per_line", supporting_events=len(internal_texture)),
         "slant_control": _dimension(statistics.mean(pair["rhyme_strength"] for pair in slants) if slants else None, "mean_uncalibrated_slant_strength", "uncalibrated", supporting_events=len(slants)),
-        "echo_cheapness": _dimension(len(echoes) / len(end_rhymes) if end_rhymes else 0.0, "fraction_of_end_rhymes_with_long_shared_orthographic_suffix", supporting_events=len(echoes)),
+        "echo_cheapness": _dimension(len(echoes) / len(end_rhymes) if end_rhymes else 0.0, "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending", supporting_events=len(echoes)),
         "structural_consistency": _dimension(max(0.0, 1.0 - syllable_cv), "inverse_syllable_count_coefficient_of_variation", "lyric_only_metrical_consistency", mean_syllables=mean_syllables, syllable_stdev=syllable_stdev),
         "soundplay_density": _dimension(None, "validated_soundplay_events_per_line", "not_ready"),
         "semantic_bridge_density": _dimension(None, "validated_semantic_bridge_events_per_line", "not_ready"),
@@ -259,38 +426,53 @@ def analyze_song(lyrics: str, resolver: PronunciationResolver | None = None, min
 
     findings = []
 
-    def add_finding(kind, headline, line_numbers, spans, evidence, interest):
+    def add_finding(kind, headline, line_numbers, spans, evidence, interest, confidence):
         findings.append({
             "type": kind,
             "lines": sorted(set(line_numbers)),
             "spans": spans,
             "headline": headline,
             "evidence": evidence,
-            "display": {"highlight_phonemes": True, "confidence": min(0.95, max(0.2, interest)), "interest": round(interest, 4)},
+            "display": {"highlight_phonemes": True, "confidence": round(min(0.95, max(0.2, confidence)), 4), "interest": round(interest, 4)},
         })
 
     for chain in sorted(base["exact_tail_chains"], key=len, reverse=True)[:4]:
         distinct = sorted({item["end_word"] for item in chain})
         tail_length = max((len(item["tail"]) for item in chain), default=0)
-        interest = 0.42 + 0.08 * len(chain) + (0.16 if tail_length >= 4 else 0.0)
+        # Interest rewards distinct rhyming words, not repetitions. A hook
+        # that repeats one rhyme word ten times is structurally trivial, so
+        # the distinct-word contribution is capped and repetition-heavy chains
+        # are penalized.
+        repetition_ratio = len(chain) / max(len(distinct), 1)
+        interest = 0.3 + 0.07 * min(len(distinct), 6) + (0.14 if tail_length >= 4 else 0.0)
+        if repetition_ratio > 2.0:
+            interest -= min(0.25, 0.06 * (repetition_ratio - 2.0))
+        # Confidence is evidentiary, not interestingness: exact tail identity
+        # is deterministic and trustworthy regardless of how dull the chain is.
+        confidence = 0.9
         add_finding(
             "exact_rhyme_chain",
             f"Exact rhyme chain across {len(chain)} line endings: {' / '.join(distinct[:4])}",
             [item["line"] for item in chain],
             [{"line": item["line"], "text": item["end_word"]} for item in chain],
-            {"tail": chain[0]["tail"], "chain_length": len(chain), "classification": "exact_tail_chain"},
+            {"tail": chain[0]["tail"], "chain_length": len(chain), "distinct_words": len(distinct), "classification": "exact_tail_chain"},
             interest,
+            confidence,
         )
 
-    for pair in multisyllabic[:5]:
-        interest = 0.5 + pair["rhyme_strength"] * 0.35 - (0.12 if pair.get("morphological_echo") else 0.0)
+    interesting_multis = sorted(multisyllabic, key=lambda item: (item.get("correspondence_width", 0), item["rhyme_strength"]), reverse=True)
+    for pair in interesting_multis[:5]:
+        width = pair.get("correspondence_width", 2)
+        interest = 0.42 + 0.08 * min(width, 5) + pair["rhyme_strength"] * 0.15 - (0.12 if pair.get("morphological_echo") else 0.0)
+        confidence = 0.35 + pair["rhyme_strength"] * 0.55
         add_finding(
             "multisyllabic_rhyme",
             f"Multisyllabic rhyme: {pair['a']['span']} / {pair['b']['span']}",
             [pair["a"]["line"], pair["b"]["line"]],
             [{"line": pair["a"]["line"], "text": pair["a"]["span"]}, {"line": pair["b"]["line"], "text": pair["b"]["span"]}],
-            {"classification": pair["classification"], "rhyme_strength": pair["rhyme_strength"], "morphological_echo": pair.get("morphological_echo", False), "shared_orthographic_suffix": pair.get("shared_orthographic_suffix", "")},
+            {"classification": pair["classification"], "rhyme_strength": pair["rhyme_strength"], "correspondence_width": width, "morphological_echo": pair.get("morphological_echo", False), "shared_orthographic_suffix": pair.get("shared_orthographic_suffix", "")},
             interest,
+            confidence,
         )
 
     internal_by_line = {}
@@ -299,6 +481,7 @@ def analyze_song(lyrics: str, resolver: PronunciationResolver | None = None, min
     for line_index, pairs in sorted(internal_by_line.items(), key=lambda item: len(item[1]), reverse=True)[:4]:
         best = max(pairs, key=lambda pair: pair["rhyme_strength"])
         interest = 0.34 + min(0.22, 0.045 * len(pairs)) + best["rhyme_strength"] * 0.2
+        confidence = 0.35 + best["rhyme_strength"] * 0.5
         add_finding(
             "internal_rhyme_cluster",
             f"Internal rhyme cluster on line {line_index + 1}: {best['a']['span']} / {best['b']['span']}",
@@ -306,6 +489,7 @@ def analyze_song(lyrics: str, resolver: PronunciationResolver | None = None, min
             [{"line": line_index, "text": best["a"]["span"]}, {"line": line_index, "text": best["b"]["span"]}],
             {"classification": best["classification"], "rhyme_strength": best["rhyme_strength"], "cluster_size": len(pairs)},
             interest,
+            confidence,
         )
 
     if end_rhymes and len(echoes) / len(end_rhymes) >= 0.3:
@@ -318,6 +502,7 @@ def analyze_song(lyrics: str, resolver: PronunciationResolver | None = None, min
                 [{"line": pair["a"]["line"], "text": pair["a"]["span"]}, {"line": pair["b"]["line"], "text": pair["b"]["span"]}],
                 {"echo_fraction": len(echoes) / len(end_rhymes), "shared_orthographic_suffix": pair.get("shared_orthographic_suffix", "")},
                 0.38,
+                0.8,
             )
 
     if len(syllable_counts) >= 4 and dimensions["structural_consistency"]["raw"] >= 0.78:
@@ -328,6 +513,7 @@ def analyze_song(lyrics: str, resolver: PronunciationResolver | None = None, min
             [],
             {"syllable_counts": syllable_counts, "mean_syllables": mean_syllables, "syllable_stdev": syllable_stdev, "scope": "lyrics_only_not_audio_flow"},
             0.32,
+            0.85,
         )
 
     findings.sort(key=lambda item: item["display"]["interest"], reverse=True)
@@ -344,10 +530,24 @@ def analyze_song(lyrics: str, resolver: PronunciationResolver | None = None, min
     for index, item in enumerate(findings, 1):
         item["display"]["interest_rank"] = index
 
-    confidence = "high" if lexical_coverage >= 0.92 else "medium" if lexical_coverage >= 0.75 else "low"
+    # End-rhyme analysis depends on line-final words specifically. Overall
+    # lexical coverage can look healthy while every line-final slang term is
+    # unresolved, so confidence weighs both.
+    end_tokens = [line["tokens"][-1] for line in lines if line["tokens"]]
+    end_known = sum(1 for token in end_tokens if token["known"])
+    end_coverage = end_known / len(end_tokens) if end_tokens else 0.0
+    end_lexical = sum(
+        1
+        for token in end_tokens
+        if token["known"] and token.get("hypotheses") and token["hypotheses"][0].get("provenance") in {"cmudict", "user_override"} and not token["hypotheses"][0].get("transformations")
+    )
+    end_lexical_coverage = end_lexical / len(end_tokens) if end_tokens else 0.0
+    effective_coverage = min(lexical_coverage, end_lexical_coverage * 1.15)
+    confidence = "high" if effective_coverage >= 0.92 else "medium" if effective_coverage >= 0.75 else "low"
+    g2p_active = predicted_tokens > 0
     return {
         "schema": "song-analysis-v1",
-        "coverage": {"known_word_rate": coverage, "lexical_coverage": lexical_coverage, "known_tokens": known_tokens, "lexical_tokens": lexical_tokens, "repaired_tokens": repaired_tokens, "g2p_predicted_tokens": predicted_tokens, "total_tokens": total_tokens, "analysis_confidence": confidence, "unknown_words": base["summary"]["unknown_words"]},
+        "coverage": {"known_word_rate": coverage, "lexical_coverage": lexical_coverage, "end_word_coverage": end_coverage, "end_word_lexical_coverage": end_lexical_coverage, "g2p_active": g2p_active, "known_tokens": known_tokens, "lexical_tokens": lexical_tokens, "repaired_tokens": repaired_tokens, "g2p_predicted_tokens": predicted_tokens, "total_tokens": total_tokens, "analysis_confidence": confidence, "unknown_words": base["summary"]["unknown_words"]},
         "dimensions": dimensions,
         "top_findings": findings[:12],
         "evidence": base,

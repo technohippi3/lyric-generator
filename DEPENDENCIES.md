@@ -22,6 +22,12 @@ No SCOWL, WordNet, Wiktionary, ConceptNet, OpenSubtitles, lyric corpus, pun data
 
 `benchmarks/fixtures/oronym_pairs_62_external.json` is a transcription of short phrase-pair facts from the external oronym evaluation lead. Its upstream redistribution terms are unresolved. It is therefore treated as an evaluation lead and provenance record, not as cleared redistributable core data. Do not copy the source article's annotations or longer sentence material into the project.
 
+## Optional G2P fallback
+
+`g2p-en` 2.1.0 (Apache license) is an optional dependency in the `semantic` extra. When installed, out-of-vocabulary tokens fall back to its bundled neural model, a small NumPy checkpoint (`checkpoint20.npz`) distributed inside the package itself. Its dependency chain is `numpy`, `nltk`, `inflect` and `distance`; with NumPy 2 the package needs the `numpy<2` pin declared in the extra. At runtime it also reads NLTK's `cmudict` corpus data, so reproduction requires `python -m nltk.downloader cmudict` in addition to the pip install. NLTK refuses data directories writable by other accounts; use a private download directory.
+
+G2P predictions are marked with `provenance: "g2p-en"` and the `predicted-oov` transformation on every hypothesis, and song coverage output reports `g2p_active` and `g2p_predicted_tokens`, so an analysis produced with the fallback is distinguishable from one produced without it. Pass `use_g2p=False` to `PronunciationResolver` for strict lexicon-only behavior. The published LRCLIB probe numbers were produced with G2P enabled; CMU-only numbers differ and are in `benchmarks/results/tupac-lrclib-analysis-cmu.json`.
+
 ## Explicitly avoided dependency paths
 
-Do not replace direct CMUdict ingestion with the GPL-licensed Python CMUdict wrapper. Do not add `g2p-en` until its dependency chain and model artifacts have been reviewed. Do not add Unisyn-derived data to the core runtime. Do not copy regression tests or fixtures built from copyrighted lyrics.
+Do not replace direct CMUdict ingestion with the GPL-licensed Python CMUdict wrapper. Do not add Unisyn-derived data to the core runtime. Do not copy regression tests or fixtures built from copyrighted lyrics.

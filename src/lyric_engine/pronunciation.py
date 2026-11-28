@@ -127,9 +127,15 @@ def fold_accents(word: str) -> str:
 class PronunciationResolver:
     """Resolve English text to pronunciation hypotheses with provenance."""
 
-    def __init__(self, lexicon: PronunciationLexicon | None = None, overrides: dict[str, str | list[str]] | None = None):
+    def __init__(self, lexicon: PronunciationLexicon | None = None, overrides: dict[str, str | list[str]] | None = None, use_g2p: bool = True):
         self.lexicon = lexicon or PronunciationLexicon.default()
-        self._g2p_cache: dict[str, tuple[str, ...] | None] = {}
+        # When use_g2p is true and the optional g2p-en package is importable,
+        # out-of-vocabulary words fall back to neural prediction. This makes
+        # output depend on the environment; coverage output reports g2p_active
+        # and per-hypothesis provenance marks predictions as g2p-en so the
+        # difference is visible rather than silent.
+        self.use_g2p = use_g2p
+        self._g2p_cache: dict[tuple[str, bool], tuple[str, ...] | None] = {}
         self.overrides: dict[str, list[str]] = {}
         for key, value in (overrides or {}).items():
             self.overrides[normalize_word(key)] = [value] if isinstance(value, str) else list(value)
@@ -170,14 +176,18 @@ class PronunciationResolver:
         if not candidates and options.allow_repairs:
             candidates.extend(self._repair_hypotheses(normalized))
 
-        if not candidates:
-            if normalized not in self._g2p_cache:
+        if not candidates and self.use_g2p:
+            # The cache key must include casing: all-caps tokens are spelled
+            # letter by letter while their lowercase forms go through the
+            # neural model, so "HODL" and "hodl" are different predictions.
+            cache_key = (normalized, word.strip().isupper())
+            if cache_key not in self._g2p_cache:
                 try:
                     from .g2p import pronounce_word
-                    self._g2p_cache[normalized] = pronounce_word(word)
+                    self._g2p_cache[cache_key] = pronounce_word(word)
                 except Exception:
-                    self._g2p_cache[normalized] = None
-            predicted = self._g2p_cache.get(normalized)
+                    self._g2p_cache[cache_key] = None
+            predicted = self._g2p_cache.get(cache_key)
             if predicted:
                 candidates.append(Pronunciation(predicted, "g2p-en", normalized, 1, ("predicted-oov",)))
 

@@ -238,6 +238,7 @@ class RhymeIndex:
         min_commonness: float | None = None,
         frequency_table=None,
         resolver: PronunciationResolver | None = None,
+        anchor: str = "last_stressed",
     ) -> dict:
         resolver = resolver or PronunciationResolver(self.lexicon)
         target_prons = _top_phrase_pronunciations(target, resolver, max_streams=2)
@@ -305,7 +306,7 @@ class RhymeIndex:
                     continue
             elif min_commonness is not None:
                 continue
-            score = score_rhyme_sequences(target_pron.phonemes, entry.phonemes)
+            score = score_rhyme_sequences(target_pron.phonemes, entry.phonemes, anchor=anchor)
             if score["classification"] == "none" or score["rhyme_strength"] < min_strength:
                 continue
             scored.append(
