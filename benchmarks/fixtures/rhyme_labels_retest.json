@@ -1,0 +1,165 @@
+{
+ "note": "Test-retest relabeling of the 40-pair reviewer subset by the same labeler, blinded to original labels and system output, after the user declined to label. Result was perfect agreement (kappa 1.0), which is NOT credible as independent validation: the original labels were assigned in the same conversation that discussed many of these exact pairs repeatedly, so memory contamination is likely. Interpret as weak evidence of label stability at best. The fixture remains single-labeler.",
+ "labels": {
+  "rl091": {
+   "is_rhyme": "marginal",
+   "width": 1
+  },
+  "rl073": {
+   "is_rhyme": "yes",
+   "width": 2
+  },
+  "rl148": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl104": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl166": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl039": {
+   "is_rhyme": "yes",
+   "width": 2
+  },
+  "rl070": {
+   "is_rhyme": "yes",
+   "width": 3
+  },
+  "rl151": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl046": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl068": {
+   "is_rhyme": "marginal",
+   "width": 1
+  },
+  "rl059": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl094": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl146": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl012": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl162": {
+   "is_rhyme": "marginal",
+   "width": 1
+  },
+  "rl063": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl122": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl087": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl077": {
+   "is_rhyme": "yes",
+   "width": 2
+  },
+  "rl134": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl139": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl017": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl133": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl089": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl152": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl085": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl019": {
+   "is_rhyme": "yes",
+   "width": 2
+  },
+  "rl033": {
+   "is_rhyme": "yes",
+   "width": 2
+  },
+  "rl076": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl168": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl002": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl141": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl065": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl078": {
+   "is_rhyme": "marginal",
+   "width": 1
+  },
+  "rl088": {
+   "is_rhyme": "marginal",
+   "width": 1
+  },
+  "rl160": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl103": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl008": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl057": {
+   "is_rhyme": "yes",
+   "width": 2
+  },
+  "rl108": {
+   "is_rhyme": "no",
+   "width": 0
+  }
+ }
+}
