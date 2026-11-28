@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ground: #0b0b14;
+        --ink: #f2f2f8;
+        --dim: #8a8a9e;
+        --cyan: #4fd8ff;
+        --magenta: #ff4fa3;
+        --yellow: #ffd84f;
+        --red: #ff5247;
+        --font-display: sans-serif;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        margin: 0; width: 1080px; height: 1920px; overflow: hidden;
+        background: var(--ground);
+      }
+      #root {
+        width: 100%; height: 100%; position: relative;
+        font-family: var(--font-display); color: var(--ink);
+      }
+      .clip { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+      .bggrain {
+        position: absolute; inset: 0;
+        background:
+          radial-gradient(ellipse 900px 700px at 50% 30%, rgba(79, 216, 255, 0.07), transparent 70%),
+          radial-gradient(ellipse 700px 500px at 50% 75%, rgba(255, 79, 163, 0.05), transparent 70%);
+      }
+      .kicker {
+        position: absolute; left: 70px; top: 200px;
+        font-size: 30px; letter-spacing: 0.32em; color: var(--cyan); font-weight: 700;
+      }
+      .hook {
+        position: absolute; left: 70px; top: 260px; width: 940px;
+        font-size: 84px; font-weight: 800; line-height: 1.05; letter-spacing: -0.02em;
+      }
+      .hook .accent { color: var(--yellow); }
+      .hooksub {
+        position: absolute; left: 70px; top: 560px; width: 900px;
+        font-size: 38px; color: var(--dim); line-height: 1.35;
+      }
+      .lyric {
+        position: absolute; left: 70px; width: 940px;
+        font-size: 44px; font-weight: 600; line-height: 1.5; color: var(--ink);
+      }
+      .lyric .pre { color: var(--dim); }
+      .hl { position: relative; white-space: nowrap; font-weight: 800; isolation: isolate; }
+      .hl .fill {
+        position: absolute; left: -6px; right: -6px; top: 6%; bottom: 2%;
+        border-radius: 8px; z-index: -1; transform: scaleX(0); transform-origin: left center;
+      }
+      .hl.c1 { color: var(--cyan); } .hl.c1 .fill { background: rgba(79,216,255,0.22); }
+      .hl.c2 { color: var(--magenta); } .hl.c2 .fill { background: rgba(255,79,163,0.22); }
+      .hl.echo { color: var(--yellow); } .hl.echo .fill { background: rgba(255,216,79,0.18); }
+      .widthcounter {
+        position: absolute; left: 70px; top: 1010px;
+        font-size: 120px; font-weight: 900; color: var(--cyan); letter-spacing: -0.03em;
+      }
+      .widthlabel {
+        position: absolute; left: 76px; top: 1160px;
+        font-size: 32px; color: var(--dim); letter-spacing: 0.18em; font-weight: 700;
+      }
+      .sylrow {
+        position: absolute; left: 70px; top: 1260px; display: flex; gap: 18px;
+      }
+      .syl {
+        font-size: 30px; font-weight: 700; padding: 10px 18px; border-radius: 10px;
+        background: rgba(79,216,255,0.14); color: var(--cyan); border: 1px solid rgba(79,216,255,0.4);
+        opacity: 0;
+      }
+      .chainline { position: absolute; left: 70px; width: 940px; font-size: 40px; font-weight: 600; line-height: 1.45; }
+      .echostamp {
+        position: absolute; left: 90px; top: 1180px; width: 900px;
+        border: 5px dashed var(--red); border-radius: 18px; padding: 28px 34px;
+        transform: rotate(-2deg);
+      }
+      .echostamp .big { font-size: 58px; font-weight: 900; color: var(--red); line-height: 1.1; }
+      .echostamp .small { font-size: 32px; color: var(--ink); margin-top: 10px; line-height: 1.35; }
+      .barrow { position: absolute; left: 70px; width: 940px; }
+      .barlabel { font-size: 34px; color: var(--ink); font-weight: 700; margin-bottom: 10px; }
+      .barval { color: var(--cyan); }
+      .bartrack { width: 100%; height: 34px; background: rgba(255,255,255,0.08); border-radius: 17px; overflow: hidden; }
+      .barfill { height: 100%; border-radius: 17px; transform: scaleX(0); transform-origin: left center; }
+      .endcard {
+        position: absolute; left: 70px; top: 1560px; width: 940px;
+        font-size: 34px; color: var(--dim); line-height: 1.5;
+      }
+      .endcard .brand { color: var(--ink); font-weight: 800; }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="22"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div class="bggrain clip" data-start="0" data-duration="22" data-track-index="0"></div>
+
+      <!-- HOOK 0-2.6 -->
+      <div id="hookblock" class="clip" data-start="0" data-duration="2.6" data-track-index="1">
+        <div class="kicker">RHYME AUTOPSY · 2PAC</div>
+        <div class="hook">HOW DEEP DOES<br/>THIS VERSE <span class="accent">RHYME?</span></div>
+        <div class="hooksub">Me Against the World. Measured, not guessed.</div>
+      </div>
+
+      <!-- VERSE A 2.6-9.4 -->
+      <div id="versea" class="clip" data-start="2.6" data-duration="6.8" data-track-index="1">
+        <div class="lyric" id="linea1" style="top: 320px;">
+          <span class="pre">Constantly movin' while </span><span class="hl c1" id="hla1">makin' millions<span class="fill"></span></span>
+        </div>
+        <div class="lyric" id="linea2" style="top: 430px;">
+          <span class="pre">Witnessin' killings, leavin' dead bodies in </span><span class="hl c1" id="hla2">abandoned buildings<span class="fill"></span></span>
+        </div>
+        <div class="widthcounter" id="widthnum">0</div>
+        <div class="widthlabel">SYLLABLES RHYMING</div>
+        <div class="sylrow" id="sylrow">
+          <div class="syl">MA·kin</div>
+          <div class="syl">MIL·lions</div>
+          <div class="syl">BAN·doned</div>
+          <div class="syl">BUILD·ings</div>
+        </div>
+      </div>
+
+      <!-- CHAIN SCENE 9.4-16 -->
+      <div id="verseb" class="clip" data-start="9.4" data-duration="6.6" data-track-index="1">
+        <div class="chainline" id="chain1" style="top: 300px;"><span class="pre">With all this </span><span class="hl echo">extra stressin'<span class="fill"></span></span></div>
+        <div class="chainline" id="chain2" style="top: 420px;"><span class="pre">…get to rest? Through this </span><span class="hl echo">suppression<span class="fill"></span></span></div>
+        <div class="chainline" id="chain3" style="top: 540px;"><span class="pre">They punish the people that's </span><span class="hl echo">askin' questions<span class="fill"></span></span></div>
+        <div class="chainline" id="chain4" style="top: 660px;"><span class="pre">…steal from the ones without </span><span class="hl echo">possessions<span class="fill"></span></span></div>
+        <div class="chainline" id="chain5" style="top: 780px;"><span class="pre">The message I stress… study your </span><span class="hl echo">lessons<span class="fill"></span></span></div>
+        <div class="echostamp" id="echostamp">
+          <div class="big">SAME ENDING ×5</div>
+          <div class="small">same -tion suffix every time — echo, not craft</div>
+        </div>
+      </div>
+
+      <!-- DIMENSIONS 16-22 -->
+      <div id="dims" class="clip" data-start="16" data-duration="6" data-track-index="1">
+        <div class="barrow" id="bar1" style="top: 330px;">
+          <div class="barlabel">multisyllabic width <span class="barval">1.68 syllables</span></div>
+          <div class="bartrack"><div class="barfill" id="barfill1" style="background: var(--cyan);"></div></div>
+        </div>
+        <div class="barrow" id="bar2" style="top: 500px;">
+          <div class="barlabel">end rhymes past one syllable <span class="barval">67%</span></div>
+          <div class="bartrack"><div class="barfill" id="barfill2" style="background: var(--magenta);"></div></div>
+        </div>
+        <div class="barrow" id="bar3" style="top: 670px;">
+          <div class="barlabel">echo cheapness <span class="barval" style="color: var(--red);">21%</span></div>
+          <div class="bartrack"><div class="barfill" id="barfill3" style="background: var(--red);"></div></div>
+        </div>
+        <div class="endcard" id="endcard">
+          measured phonetically, line by line<br/>
+          <span class="brand">lyric-engine</span> · rhyme autopsy
+        </div>
+      </div>
+
+      <audio id="beat" src="assets/beat.wav" data-start="0" data-duration="22"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+
+      // HOOK in/out
+      tl.fromTo("#hookblock .kicker", { y: 10 }, { y: 0, duration: 0.4, ease: "power3.out" }, 0);
+      tl.fromTo("#hookblock .hook", { y: 16 }, { y: 0, duration: 0.5, ease: "power4.out" }, 0);
+      
+      tl.to("#hookblock", { opacity: 0, y: -30, duration: 0.35, ease: "power2.in" }, 2.3);
+
+      // VERSE A: lines in, highlight sweep, width count 1-4
+      tl.set("#versea", { opacity: 1 }, 2.6);
+      tl.fromTo("#linea1", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.out" }, 2.75);
+      tl.fromTo("#linea2", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.out" }, 3.25);
+      tl.fromTo("#hla1 .fill", { scaleX: 0 }, { scaleX: 1, duration: 0.7, ease: "power2.inOut" }, 4.1);
+      tl.fromTo("#hla2 .fill", { scaleX: 0 }, { scaleX: 1, duration: 0.7, ease: "power2.inOut" }, 4.35);
+      const nums = { v: 0 };
+      tl.to(nums, { v: 4, duration: 1.6, ease: "none",
+        onUpdate: () => { document.getElementById("widthnum").textContent = Math.round(nums.v); } }, 4.6);
+      tl.fromTo("#widthnum", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2)" }, 4.6);
+      tl.fromTo(".widthlabel", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 4.9);
+      ["#sylrow .syl:nth-child(1)", "#sylrow .syl:nth-child(2)", "#sylrow .syl:nth-child(3)", "#sylrow .syl:nth-child(4)"].forEach((sel, i) => {
+        tl.fromTo(sel, { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 5.0 + i * 0.4);
+      });
+      tl.to("#versea", { opacity: 0, y: -30, duration: 0.35, ease: "power2.in" }, 9.0);
+
+      // VERSE B: chain cascade then echo stamp
+      ["#chain1", "#chain2", "#chain3", "#chain4", "#chain5"].forEach((sel, i) => {
+        tl.fromTo(sel, { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 9.7 + i * 0.55);
+        tl.fromTo(sel + " .fill", { scaleX: 0 }, { scaleX: 1, duration: 0.4, ease: "power2.out" }, 10.0 + i * 0.55);
+      });
+      tl.fromTo("#echostamp", { opacity: 0, scale: 1.15 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(1.6)" }, 12.9);
+      tl.fromTo("#verseb .hl", { color: "#ffd84f" }, { color: "#ff5247", duration: 0.5 }, 13.0);
+      tl.to("#verseb", { opacity: 0, duration: 0.35, ease: "power2.in" }, 15.6);
+
+      // DIMENSIONS
+      ["#bar1", "#bar2", "#bar3"].forEach((sel, i) => {
+        tl.fromTo(sel, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 16.2 + i * 0.5);
+      });
+      tl.fromTo("#barfill1", { scaleX: 0 }, { scaleX: 0.56, duration: 0.9, ease: "power2.out" }, 16.4);
+      tl.fromTo("#barfill2", { scaleX: 0 }, { scaleX: 0.67, duration: 0.9, ease: "power2.out" }, 16.9);
+      tl.fromTo("#barfill3", { scaleX: 0 }, { scaleX: 0.21, duration: 0.9, ease: "power2.out" }, 17.4);
+      tl.fromTo("#endcard", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 18.6);
+      tl.to("#dims", { scale: 1.02, duration: 3.2, ease: "none" }, 18.8);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
