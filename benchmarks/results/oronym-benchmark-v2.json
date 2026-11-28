@@ -20,7 +20,7 @@
     "mean_group_count": 47.833333333333336,
     "mean_resegmented_group_count": 44.53333333333333,
     "mean_false_positive_resegmentations_at_10": 4.9,
-    "mean_latency_seconds": 0.03863164576687268,
+    "mean_latency_seconds": 0.03838875536675914,
     "misses": [
       {
         "source": "four candles",
@@ -53,7 +53,7 @@
     "mean_group_count": 4.5,
     "mean_resegmented_group_count": 3.0714285714285716,
     "mean_false_positive_resegmentations_at_10": 1.9285714285714286,
-    "mean_latency_seconds": 0.0026792369296474916,
+    "mean_latency_seconds": 0.002780251499643782,
     "misses": []
   },
   "connected": {
@@ -64,7 +64,7 @@
     "mean_group_count": 85.75,
     "mean_resegmented_group_count": 80.8125,
     "mean_false_positive_resegmentations_at_10": 7.5,
-    "mean_latency_seconds": 0.07009000349944472,
+    "mean_latency_seconds": 0.06954619625048508,
     "misses": [
       {
         "source": "four candles",
@@ -91,7 +91,7 @@
       "mean_group_count": 31.5,
       "mean_resegmented_group_count": 24,
       "mean_false_positive_resegmentations_at_10": 9,
-      "mean_latency_seconds": 0.027913686748433975,
+      "mean_latency_seconds": 0.02286909874965204,
       "misses": []
     },
     "degemination": {
@@ -102,7 +102,7 @@
       "mean_group_count": 4,
       "mean_resegmented_group_count": 3,
       "mean_false_positive_resegmentations_at_10": 2,
-      "mean_latency_seconds": 0.0027197054951102473,
+      "mean_latency_seconds": 0.0027768990003096405,
       "misses": []
     },
     "flapping": {
@@ -113,7 +113,7 @@
       "mean_group_count": 431,
       "mean_resegmented_group_count": 423.5,
       "mean_false_positive_resegmentations_at_10": 9,
-      "mean_latency_seconds": 0.35952736499893945,
+      "mean_latency_seconds": 0.3837372689995391,
       "misses": []
     },
     "h-dropping": {
@@ -124,7 +124,7 @@
       "mean_group_count": 65,
       "mean_resegmented_group_count": 61.5,
       "mean_false_positive_resegmentations_at_10": 9.25,
-      "mean_latency_seconds": 0.06302639650130004,
+      "mean_latency_seconds": 0.05363865525214351,
       "misses": [
         {
           "source": "four candles",
@@ -150,7 +150,7 @@
       "mean_group_count": 29,
       "mean_resegmented_group_count": 24.5,
       "mean_false_positive_resegmentations_at_10": 6.25,
-      "mean_latency_seconds": 0.008296395501020015,
+      "mean_latency_seconds": 0.008419947000220418,
       "misses": []
     },
     "vowel-reduction": {
@@ -161,7 +161,7 @@
       "mean_group_count": 29,
       "mean_resegmented_group_count": 24.5,
       "mean_false_positive_resegmentations_at_10": 6.25,
-      "mean_latency_seconds": 0.008296395501020015,
+      "mean_latency_seconds": 0.008419947000220418,
       "misses": []
     }
   },
@@ -340,12 +340,12 @@
       "resegmented_group_count": 3,
       "seam_preserving_group_count": 1,
       "false_positive_resegmentations_at_10": 1,
-      "latency_seconds": 0.0006430180001189001,
+      "latency_seconds": 0.0009348239982500672,
       "baseline_exact": {
         "raw_candidate_count": 10,
         "group_count": 4,
         "resegmented_group_count": 3,
-        "latency_seconds": 0.0003872480010613799
+        "latency_seconds": 0.0009767029987415299
       },
       "top_candidate": "i scream",
       "top_candidate_cost": 3.784975,
@@ -389,12 +389,12 @@
       "resegmented_group_count": 3,
       "seam_preserving_group_count": 1,
       "false_positive_resegmentations_at_10": 1,
-      "latency_seconds": 0.0004285750037524849,
+      "latency_seconds": 0.00041166599839925766,
       "baseline_exact": {
         "raw_candidate_count": 10,
         "group_count": 4,
         "resegmented_group_count": 3,
-        "latency_seconds": 0.00039568399370182306
+        "latency_seconds": 0.0004143710029893555
       },
       "top_candidate": "ice cream",
       "top_candidate_cost": 4.33318,
@@ -438,12 +438,12 @@
       "resegmented_group_count": 1,
       "seam_preserving_group_count": 2,
       "false_positive_resegmentations_at_10": 0,
-      "latency_seconds": 0.0012213250010972843,
+      "latency_seconds": 0.0013039800032856874,
       "baseline_exact": {
         "raw_candidate_count": 37,
         "group_count": 3,
         "resegmented_group_count": 1,
-        "latency_seconds": 0.001185266999527812
+        "latency_seconds": 0.0012022480004816316
       },
       "top_candidate": "an ice",
       "top_candidate_cost": 3.568395,
@@ -483,12 +483,12 @@
       "resegmented_group_count": 1,
       "seam_preserving_group_count": 2,
       "false_positive_resegmentations_at_10": 0,
-      "latency_seconds": 0.0006828629993833601,
+      "latency_seconds": 0.0007002010024734773,
       "baseline_exact": {
         "raw_candidate_count": 15,
         "group_count": 3,
         "resegmented_group_count": 1,
-        "latency_seconds": 0.0014825660036876798
+        "latency_seconds": 0.0006930370000191033
       },
       "top_candidate": "a nice",
       "top_candidate_cost": 3.080705,
@@ -528,12 +528,12 @@
       "resegmented_group_count": 6,
       "seam_preserving_group_count": 2,
       "false_positive_resegmentations_at_10": 5,
-      "latency_seconds": 0.0020768829999724403,
+      "latency_seconds": 0.0021906629990553483,
       "baseline_exact": {
         "raw_candidate_count": 82,
         "group_count": 8,
         "resegmented_group_count": 6,
-        "latency_seconds": 0.0019723759978660382
+        "latency_seconds": 0.002192426996771246
       },
       "top_candidate": "an a mm",
       "top_candidate_cost": 3.576419,
@@ -583,12 +583,12 @@
       "resegmented_group_count": 4,
       "seam_preserving_group_count": 2,
       "false_positive_resegmentations_at_10": 3,
-      "latency_seconds": 0.00170630600041477,
+      "latency_seconds": 0.0019248009994043969,
       "baseline_exact": {
         "raw_candidate_count": 72,
         "group_count": 6,
         "resegmented_group_count": 4,
-        "latency_seconds": 0.0016499200064572506
+        "latency_seconds": 0.0019231379992561415
       },
       "top_candidate": "a name",
       "top_candidate_cost": 2.965127,
@@ -639,12 +639,12 @@
       "resegmented_group_count": 7,
       "seam_preserving_group_count": 1,
       "false_positive_resegmentations_at_10": 6,
-      "latency_seconds": 0.0018683010057429783,
+      "latency_seconds": 0.0019562100060284138,
       "baseline_exact": {
         "raw_candidate_count": 5,
         "group_count": 2,
         "resegmented_group_count": 1,
-        "latency_seconds": 0.00024356799985980615
+        "latency_seconds": 0.000273204997938592
       },
       "top_candidate": "this guy",
       "top_candidate_cost": 4.027624,
@@ -700,12 +700,12 @@
       "resegmented_group_count": 2,
       "seam_preserving_group_count": 5,
       "false_positive_resegmentations_at_10": 1,
-      "latency_seconds": 0.0017751550039974973,
+      "latency_seconds": 0.0017909779999172315,
       "baseline_exact": {
         "raw_candidate_count": 5,
         "group_count": 1,
         "resegmented_group_count": 0,
-        "latency_seconds": 0.00022791799710830674
+        "latency_seconds": 0.00022792000527260825
       },
       "top_candidate": "the sky",
       "top_candidate_cost": 3.935756,
@@ -754,12 +754,12 @@
       "resegmented_group_count": 7,
       "seam_preserving_group_count": 2,
       "false_positive_resegmentations_at_10": 6,
-      "latency_seconds": 0.013007169000047725,
+      "latency_seconds": 0.014365281000209507,
       "baseline_exact": {
         "raw_candidate_count": 98,
         "group_count": 9,
         "resegmented_group_count": 7,
-        "latency_seconds": 0.013250697003968526
+        "latency_seconds": 0.012651858996832743
       },
       "top_candidate": "a notion",
       "top_candidate_cost": 3.65297,
@@ -809,12 +809,12 @@
       "resegmented_group_count": 9,
       "seam_preserving_group_count": 2,
       "false_positive_resegmentations_at_10": 8,
-      "latency_seconds": 0.014426084999286104,
+      "latency_seconds": 0.013757143999100663,
       "baseline_exact": {
         "raw_candidate_count": 98,
         "group_count": 11,
         "resegmented_group_count": 9,
-        "latency_seconds": 0.012857688001531642
+        "latency_seconds": 0.012584251002408564
       },
       "top_candidate": "an ocean",
       "top_candidate_cost": 3.707242,
@@ -864,12 +864,12 @@
       "resegmented_group_count": 1,
       "seam_preserving_group_count": 1,
       "false_positive_resegmentations_at_10": 0,
-      "latency_seconds": 0.000507804004882928,
+      "latency_seconds": 0.00046312299673445523,
       "baseline_exact": {
         "raw_candidate_count": 8,
         "group_count": 2,
         "resegmented_group_count": 1,
-        "latency_seconds": 0.0003970660036429763
+        "latency_seconds": 0.00039206900692079216
       },
       "top_candidate": "i stink",
       "top_candidate_cost": 4.112446,
@@ -907,12 +907,12 @@
       "resegmented_group_count": 1,
       "seam_preserving_group_count": 1,
       "false_positive_resegmentations_at_10": 0,
-      "latency_seconds": 0.00034660099481698126,
+      "latency_seconds": 0.0003938529989682138,
       "baseline_exact": {
         "raw_candidate_count": 8,
         "group_count": 2,
         "resegmented_group_count": 1,
-        "latency_seconds": 0.0003437260020291433
+        "latency_seconds": 0.0003658200002973899
       },
       "top_candidate": "iced inc",
       "top_candidate_cost": 4.83521,
@@ -950,12 +950,12 @@
       "resegmented_group_count": 1,
       "seam_preserving_group_count": 1,
       "false_positive_resegmentations_at_10": 0,
-      "latency_seconds": 0.00047504300164291635,
+      "latency_seconds": 0.000503048999235034,
       "baseline_exact": {
         "raw_candidate_count": 18,
         "group_count": 2,
         "resegmented_group_count": 1,
-        "latency_seconds": 0.0004289559947210364
+        "latency_seconds": 0.00047952499880921096
       },
       "top_candidate": "grade a",
       "top_candidate_cost": 4.019745,
@@ -993,12 +993,12 @@
       "resegmented_group_count": 2,
       "seam_preserving_group_count": 2,
       "false_positive_resegmentations_at_10": 1,
-      "latency_seconds": 0.0007979290021467023,
+      "latency_seconds": 0.0008273009952972643,
       "baseline_exact": {
         "raw_candidate_count": 29,
         "group_count": 4,
         "resegmented_group_count": 2,
-        "latency_seconds": 0.0007039629999781027
+        "latency_seconds": 0.0007858120006858371
       },
       "top_candidate": "grey day",
       "top_candidate_cost": 3.886593,
@@ -1044,12 +1044,12 @@
       "resegmented_group_count": 65,
       "seam_preserving_group_count": 4,
       "false_positive_resegmentations_at_10": 10,
-      "latency_seconds": 0.06570696600101655,
+      "latency_seconds": 0.06502975300099934,
       "baseline_exact": {
         "raw_candidate_count": 4,
         "group_count": 1,
         "resegmented_group_count": 0,
-        "latency_seconds": 0.0019533000013325363
+        "latency_seconds": 0.0018365049982094206
       },
       "top_candidate": "for can tells",
       "top_candidate_cost": 4.465353,
@@ -1101,12 +1101,12 @@
       "resegmented_group_count": 40,
       "seam_preserving_group_count": 1,
       "false_positive_resegmentations_at_10": 9,
-      "latency_seconds": 0.023515252003562637,
+      "latency_seconds": 0.023148931999458,
       "baseline_exact": {
         "raw_candidate_count": 2,
         "group_count": 1,
         "resegmented_group_count": 0,
-        "latency_seconds": 0.0004786589997820556
+        "latency_seconds": 0.00038826200034236535
       },
       "top_candidate": "for candles",
       "top_candidate_cost": 4.313286,
@@ -1158,12 +1158,12 @@
       "resegmented_group_count": 2,
       "seam_preserving_group_count": 1,
       "false_positive_resegmentations_at_10": 1,
-      "latency_seconds": 0.0006290320015978068,
+      "latency_seconds": 0.000608588001341559,
       "baseline_exact": {
         "raw_candidate_count": 12,
         "group_count": 3,
         "resegmented_group_count": 2,
-        "latency_seconds": 0.0005290839981171302
+        "latency_seconds": 0.0005519009937415831
       },
       "top_candidate": "nitrate",
       "top_candidate_cost": 4.436887,
@@ -1205,12 +1205,12 @@
       "resegmented_group_count": 2,
       "seam_preserving_group_count": 0,
       "false_positive_resegmentations_at_10": 1,
-      "latency_seconds": 0.0005606840059044771,
+      "latency_seconds": 0.0005390470032580197,
       "baseline_exact": {
         "raw_candidate_count": 12,
         "group_count": 2,
         "resegmented_group_count": 2,
-        "latency_seconds": 0.0005301460041664541
+        "latency_seconds": 0.0005288870015647262
       },
       "top_candidate": "night rate",
       "top_candidate_cost": 3.855292,
@@ -1252,12 +1252,12 @@
       "resegmented_group_count": 425,
       "seam_preserving_group_count": 12,
       "false_positive_resegmentations_at_10": 9,
-      "latency_seconds": 0.3885102360000019,
+      "latency_seconds": 0.4153621759978705,
       "baseline_exact": {
         "raw_candidate_count": 98,
         "group_count": 9,
         "resegmented_group_count": 7,
-        "latency_seconds": 0.013627314998302609
+        "latency_seconds": 0.01456270399648929
       },
       "top_candidate": "a b feed er",
       "top_candidate_cost": 4.724689,
@@ -1312,12 +1312,12 @@
       "resegmented_group_count": 422,
       "seam_preserving_group_count": 3,
       "false_positive_resegmentations_at_10": 9,
-      "latency_seconds": 0.330544493997877,
+      "latency_seconds": 0.35211236200120766,
       "baseline_exact": {
         "raw_candidate_count": 98,
         "group_count": 6,
         "resegmented_group_count": 6,
-        "latency_seconds": 0.010963159002130851
+        "latency_seconds": 0.010140812002646271
       },
       "top_candidate": "a b feeder",
       "top_candidate_cost": 4.543231,
@@ -1371,12 +1371,12 @@
       "resegmented_group_count": 19,
       "seam_preserving_group_count": 3,
       "false_positive_resegmentations_at_10": 9,
-      "latency_seconds": 0.04896706399449613,
+      "latency_seconds": 0.03675271599786356,
       "baseline_exact": {
         "raw_candidate_count": 38,
         "group_count": 3,
         "resegmented_group_count": 1,
-        "latency_seconds": 0.002443520999804605
+        "latency_seconds": 0.0017184519965667278
       },
       "top_candidate": "why choose",
       "top_candidate_cost": 4.146726,
@@ -1430,12 +1430,12 @@
       "resegmented_group_count": 15,
       "seam_preserving_group_count": 5,
       "false_positive_resegmentations_at_10": 9,
-      "latency_seconds": 0.030855744000291452,
+      "latency_seconds": 0.028175404004286975,
       "baseline_exact": {
         "raw_candidate_count": 31,
         "group_count": 3,
         "resegmented_group_count": 1,
-        "latency_seconds": 0.0016136519989231601
+        "latency_seconds": 0.0013296279939822853
       },
       "top_candidate": "white use",
       "top_candidate_cost": 3.849927,
@@ -1489,12 +1489,12 @@
       "resegmented_group_count": 41,
       "seam_preserving_group_count": 10,
       "false_positive_resegmentations_at_10": 9,
-      "latency_seconds": 0.021940984996035695,
+      "latency_seconds": 0.017487621000327636,
       "baseline_exact": {
         "raw_candidate_count": 11,
         "group_count": 2,
         "resegmented_group_count": 1,
-        "latency_seconds": 0.0009630799977458082
+        "latency_seconds": 0.0005283170030452311
       },
       "top_candidate": "catch it",
       "top_candidate_cost": 3.548337,
@@ -1548,12 +1548,12 @@
       "resegmented_group_count": 21,
       "seam_preserving_group_count": 12,
       "false_positive_resegmentations_at_10": 9,
-      "latency_seconds": 0.009890954002912622,
+      "latency_seconds": 0.009060653996129986,
       "baseline_exact": {
         "raw_candidate_count": 2,
         "group_count": 1,
         "resegmented_group_count": 0,
-        "latency_seconds": 0.0004867649986408651
+        "latency_seconds": 0.0002523560033296235
       },
       "top_candidate": "cat shit",
       "top_candidate_cost": 4.301064,
@@ -1607,12 +1607,12 @@
       "resegmented_group_count": 84,
       "seam_preserving_group_count": 3,
       "false_positive_resegmentations_at_10": 9,
-      "latency_seconds": 0.1160506849992089,
+      "latency_seconds": 0.07550203900609631,
       "baseline_exact": {
         "raw_candidate_count": 49,
         "group_count": 6,
         "resegmented_group_count": 5,
-        "latency_seconds": 0.0035996530059492216
+        "latency_seconds": 0.2938559189933585
       },
       "top_candidate": "the stuff e knows",
       "top_candidate_cost": 4.387437,
@@ -1666,12 +1666,12 @@
       "resegmented_group_count": 57,
       "seam_preserving_group_count": 6,
       "false_positive_resegmentations_at_10": 9,
-      "latency_seconds": 0.04683268300141208,
+      "latency_seconds": 0.050873897002020385,
       "baseline_exact": {
         "raw_candidate_count": 49,
         "group_count": 4,
         "resegmented_group_count": 3,
-        "latency_seconds": 0.0028664659985224716
+        "latency_seconds": 0.002753624998149462
       },
       "top_candidate": "thus tough he knows",
       "top_candidate_cost": 4.687269,
@@ -1725,12 +1725,12 @@
       "resegmented_group_count": 3,
       "seam_preserving_group_count": 1,
       "false_positive_resegmentations_at_10": 2,
-      "latency_seconds": 0.002969559995108284,
+      "latency_seconds": 0.002825952004059218,
       "baseline_exact": {
         "raw_candidate_count": 23,
         "group_count": 2,
         "resegmented_group_count": 1,
-        "latency_seconds": 0.0008226149948313832
+        "latency_seconds": 0.0008951589989010245
       },
       "top_candidate": "night train",
       "top_candidate_cost": 4.361976,
@@ -1779,12 +1779,12 @@
       "resegmented_group_count": 3,
       "seam_preserving_group_count": 1,
       "false_positive_resegmentations_at_10": 2,
-      "latency_seconds": 0.0024698509951122105,
+      "latency_seconds": 0.002727845996560063,
       "baseline_exact": {
         "raw_candidate_count": 5,
         "group_count": 1,
         "resegmented_group_count": 0,
-        "latency_seconds": 0.00028004599880659953
+        "latency_seconds": 0.00031555599707644433
       },
       "top_candidate": "night rain",
       "top_candidate_cost": 4.382369,
@@ -1834,12 +1834,12 @@
       "resegmented_group_count": 39,
       "seam_preserving_group_count": 3,
       "false_positive_resegmentations_at_10": 9,
-      "latency_seconds": 0.012527106999186799,
+      "latency_seconds": 0.012878335997811519,
       "baseline_exact": {
         "raw_candidate_count": 13,
         "group_count": 5,
         "resegmented_group_count": 4,
-        "latency_seconds": 0.0007157950021792203
+        "latency_seconds": 0.0007754630059935153
       },
       "top_candidate": "some a thus",
       "top_candidate_cost": 4.267194,
@@ -1894,12 +1894,12 @@
       "resegmented_group_count": 50,
       "seam_preserving_group_count": 9,
       "false_positive_resegmentations_at_10": 9,
-      "latency_seconds": 0.017015018995152786,
+      "latency_seconds": 0.017054263997124508,
       "baseline_exact": {
         "raw_candidate_count": 17,
         "group_count": 6,
         "resegmented_group_count": 5,
-        "latency_seconds": 0.0008833499960019253
+        "latency_seconds": 0.0009916510025504977
       },
       "top_candidate": "some others",
       "top_candidate_cost": 3.814815,
