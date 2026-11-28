@@ -48,3 +48,29 @@ def test_open_syllable_near_vowels_are_not_rhymes():
 def test_exact_pairs_remain_perfect():
     assert classification("cat", "hat") == "perfect"
     assert classification("be", "me") == "perfect"
+
+
+def test_shared_terminal_frame_is_repetition_not_rhyme():
+    # Two distinct lines that both end in the same multi-word frame are a
+    # refrain variant, not a rhyme event: the shared words are repetition.
+    from lyric_engine.analyzer import analyze_rhymes
+
+    lyrics = "I see no changes, that's just the way it is\nBut things changed, that's the way it is\nA cat in a hat\nA dog wearing a hat is bad"
+    result = analyze_rhymes(lyrics)
+    line_pairs = {
+        tuple(sorted((pair["a"]["line"], pair["b"]["line"])))
+        for pair in result["rhymes"]
+    }
+    assert (0, 1) not in line_pairs
+
+
+def test_unrelated_endings_still_generate_pairs():
+    from lyric_engine.analyzer import analyze_rhymes
+
+    lyrics = "The cat sat on the mat\nHe wore a big red hat\nThe dog ran fast today\nI have nothing more to say"
+    result = analyze_rhymes(lyrics)
+    line_pairs = {
+        tuple(sorted((pair["a"]["line"], pair["b"]["line"])))
+        for pair in result["rhymes"]
+    }
+    assert (0, 1) in line_pairs or (2, 3) in line_pairs

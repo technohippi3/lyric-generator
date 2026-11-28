@@ -243,6 +243,24 @@ def _line_report(line: str, index: int, resolver: PronunciationResolver) -> dict
     }
 
 
+def _shared_terminal_frame_length(text_a: str, text_b: str) -> int:
+    """Length of the longest common word suffix of two lines.
+
+    Two lines that end in the same multi-word phrase are repetition, not
+    rhyme: any apparent rhyme between their endings is an artifact of the
+    repeated frame rather than craft. Punctuation and case are normalized.
+    """
+
+    def words(text: str) -> list[str]:
+        return [token.strip(".,!?;:\"()'\"") for token in text.lower().split() if token.strip(".,!?;:\"()'\"")]
+
+    wa, wb = words(text_a), words(text_b)
+    length = 0
+    while length < min(len(wa), len(wb)) and wa[-1 - length] == wb[-1 - length]:
+        length += 1
+    return length
+
+
 def _rhyme_pair(a: dict, b: dict, scope: str, resolver: PronunciationResolver | None = None) -> dict | None:
     # Shared leading tokens (identical words or function words) are trimmed
     # before scoring. They lie before the anchor so they never affect tail
@@ -329,6 +347,8 @@ def analyze_rhymes(lyrics: str, resolver: PronunciationResolver | None = None, m
     for i, a in enumerate(end_units):
         for b in end_units[i + 1 :]:
             if a["line"] == b["line"] or a["kind"] != b["kind"] or (end_window is not None and abs(a["line"] - b["line"]) > end_window):
+                continue
+            if _shared_terminal_frame_length(lines[a["line"]]["text"], lines[b["line"]]["text"]) >= 2:
                 continue
             pair = _rhyme_pair(a, b, "end", resolver)
             if pair and pair["rhyme_strength"] >= min_strength and not pair["trivial_inflectional_echo"]:

@@ -21,7 +21,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
 
-from lyric_engine.analyzer import _line_report, _rhyme_pair
+from lyric_engine.analyzer import _line_report, _rhyme_pair, _shared_terminal_frame_length
 from lyric_engine.pronunciation import PronunciationResolver
 
 FIXTURE = Path("benchmarks/fixtures/rhyme_label_sample.json")
@@ -51,6 +51,11 @@ def rescore(pairs: list[dict], resolver) -> dict[str, dict]:
         scope = row.get("scope", "end")
         pair = None
         if scope == "end" and row.get("text_a") and row.get("text_b"):
+            if _shared_terminal_frame_length(row["text_a"], row["text_b"]) >= 2:
+                # Production skips these line pairs entirely: shared terminal
+                # frames are repetition, not rhyme.
+                out[row["pair_id"]] = {"detected": False, "classification": "repetition", "strength": 0.0, "width": 0}
+                continue
             candidates = []
             units_a = _end_candidates(row["text_a"], row.get("line_a", 0), resolver)
             units_b = _end_candidates(row["text_b"], row.get("line_b", 1), resolver)
