@@ -74,3 +74,24 @@ def test_unrelated_endings_still_generate_pairs():
         for pair in result["rhymes"]
     }
     assert (0, 1) in line_pairs or (2, 3) in line_pairs
+
+
+def test_trailing_parenthetical_backing_vocals_not_endings():
+    # The backing-vocal echo in parentheses is not the line's ending: the
+    # lead vocal ends at "the way it is", and once it does the two lines
+    # share a terminal frame, so they are repetition rather than rhyme.
+    from lyric_engine.analyzer import _line_report, analyze_rhymes
+    from lyric_engine.pronunciation import PronunciationResolver
+
+    line = "That's just the way it is (that's just the way it is for us)"
+    report = _line_report(line, 0, PronunciationResolver())
+    assert report["end_word"] == "is"
+    assert report["text"] == line
+
+    lyrics = "But things changed, that's the way it is\nThat's just the way it is (that's just the way it is for us)\nThe cat wore a hat\nI saw a bat"
+    result = analyze_rhymes(lyrics)
+    line_pairs = {
+        tuple(sorted((pair["a"]["line"], pair["b"]["line"])))
+        for pair in result["rhymes"]
+    }
+    assert (0, 1) not in line_pairs

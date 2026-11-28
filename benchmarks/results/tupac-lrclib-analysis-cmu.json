@@ -1,120 +1,838 @@
 {
   "source": "lrclib",
   "artist_query": "2Pac/Tupac",
-  "songs_analyzed": 2,
-  "failures": [
-    {
-      "query": "2Pac Dear Mama",
-      "error": "IndexError: list index out of range"
-    },
-    {
-      "query": "2Pac Changes",
-      "error": "IndexError: list index out of range"
-    },
-    {
-      "query": "2Pac I Get Around",
-      "error": "IndexError: list index out of range"
-    },
-    {
-      "query": "2Pac Trapped",
-      "error": "IndexError: list index out of range"
-    },
-    {
-      "query": "2Pac Keep Ya Head Up",
-      "error": "IndexError: list index out of range"
-    },
-    {
-      "query": "2Pac Hail Mary",
-      "error": "IndexError: list index out of range"
-    },
-    {
-      "query": "2Pac California Love",
-      "error": "IndexError: list index out of range"
-    },
-    {
-      "query": "2Pac Life Goes On",
-      "error": "IndexError: list index out of range"
-    },
-    {
-      "query": "2Pac Hit Em Up",
-      "error": "IndexError: list index out of range"
-    },
-    {
-      "query": "2Pac Me Against the World",
-      "error": "IndexError: list index out of range"
-    },
-    {
-      "query": "2Pac So Many Tears",
-      "error": "IndexError: list index out of range"
-    },
-    {
-      "query": "2Pac Ghetto Gospel",
-      "error": "IndexError: list index out of range"
-    }
-  ],
+  "songs_analyzed": 14,
+  "failures": [],
   "aggregate_dimensions": {
     "end_rhyme_density": {
-      "mean": 0.24788930581613505,
-      "min": 0.2073170731707317,
-      "max": 0.28846153846153844,
-      "n": 2
+      "mean": 0.2715874891064731,
+      "min": 0.2,
+      "max": 0.3170731707317073,
+      "n": 14
     },
     "end_rhyme_participation": {
-      "mean": 0.5795028142589118,
-      "min": 0.524390243902439,
-      "max": 0.6346153846153846,
-      "n": 2
+      "mean": 0.6398842742158733,
+      "min": 0.4588235294117647,
+      "max": 0.7704918032786885,
+      "n": 14
     },
     "end_rhyme_grouping": {
-      "mean": 3.0288461538461537,
-      "min": 2.75,
-      "max": 3.3076923076923075,
-      "n": 2
+      "mean": 3.0057442557442555,
+      "min": 2.3076923076923075,
+      "max": 3.9166666666666665,
+      "n": 14
     },
     "multisyllabic_rhyme": {
-      "mean": 1.0232558139534884,
-      "min": 1,
-      "max": 1.0465116279069768,
-      "n": 2
+      "mean": 1.1804047605911612,
+      "min": 0.918918918918919,
+      "max": 1.6415094339622642,
+      "n": 14
     },
     "internal_rhyme_density": {
-      "mean": 0.8384146341463414,
-      "min": 0.75,
+      "mean": 0.7116020898685556,
+      "min": 0.4153846153846154,
       "max": 0.926829268292683,
-      "n": 2
+      "n": 14
     },
     "sound_texture_density": {
-      "mean": 0.40478424015009384,
-      "min": 0.34615384615384615,
-      "max": 0.4634146341463415,
-      "n": 2
+      "mean": 0.4746172544489692,
+      "min": 0.2692307692307692,
+      "max": 0.8688524590163934,
+      "n": 14
     },
     "internal_sound_texture_density": {
-      "mean": 1.0766885553470917,
-      "min": 1.0192307692307692,
-      "max": 1.1341463414634145,
-      "n": 2
+      "mean": 1.0470974044010053,
+      "min": 0.4819277108433735,
+      "max": 1.7439024390243902,
+      "n": 14
     },
     "slant_control": {
-      "mean": 0.8317558863636363,
-      "min": 0.827211,
-      "max": 0.8363007727272727,
-      "n": 2
+      "mean": 0.8551614290179916,
+      "min": 0.8201892580645161,
+      "max": 0.8807686470588235,
+      "n": 14
     },
     "echo_cheapness": {
-      "mean": 0.0251414204902577,
-      "min": 0.023255813953488372,
-      "max": 0.02702702702702703,
-      "n": 2
+      "mean": 0.047394299253974224,
+      "min": 0.0,
+      "max": 0.18867924528301888,
+      "n": 14
     },
     "structural_consistency": {
-      "mean": 0.6826651380765902,
-      "min": 0.671180268500887,
-      "max": 0.6941500076522935,
-      "n": 2
+      "mean": 0.6644588958705274,
+      "min": 0.556987388145378,
+      "max": 0.7558028681242137,
+      "n": 14
     }
   },
   "songs": [
+    {
+      "id": "2pac-dear-mama",
+      "line_count": 85,
+      "coverage": {
+        "known_word_rate": 0.9971469329529244,
+        "lexical_coverage": 0.9757489300998573,
+        "end_word_coverage": 0.9882352941176471,
+        "end_word_lexical_coverage": 0.9647058823529412,
+        "g2p_active": false,
+        "known_tokens": 699,
+        "lexical_tokens": 684,
+        "repaired_tokens": 15,
+        "g2p_predicted_tokens": 0,
+        "total_tokens": 701,
+        "analysis_confidence": "high",
+        "unknown_words": [
+          "17",
+          "slangin"
+        ]
+      },
+      "dimensions": {
+        "end_rhyme_density": {
+          "raw": 0.3026315789473684,
+          "unit": "greedy_nonoverlapping_end_rhyme_links_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 23,
+          "raw_pair_events": 39
+        },
+        "end_rhyme_participation": {
+          "raw": 0.6842105263157895,
+          "unit": "fraction_of_lines_participating_in_end_rhyme",
+          "percentile": null,
+          "status": "experimental",
+          "participating_lines": 52
+        },
+        "end_rhyme_grouping": {
+          "raw": 2.4761904761904763,
+          "unit": "mean_rhyme_group_size_in_lines",
+          "percentile": null,
+          "status": "experimental",
+          "max_group_size": 6,
+          "group_count": 21
+        },
+        "multisyllabic_rhyme": {
+          "raw": 1.1282051282051282,
+          "unit": "mean_correspondence_width_in_nuclei_over_end_rhyme_events",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 9,
+          "fraction_width_2plus": 0.23076923076923078,
+          "fraction_width_3plus": 0.05128205128205128
+        },
+        "internal_rhyme_density": {
+          "raw": 0.4868421052631579,
+          "unit": "greedy_nonoverlapping_internal_rhyme_links_per_line",
+          "percentile": null,
+          "status": "not_ready",
+          "supporting_events": 37,
+          "raw_pair_events": 47
+        },
+        "sound_texture_density": {
+          "raw": 0.5394736842105263,
+          "unit": "end_assonance_or_consonance_events_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 41
+        },
+        "internal_sound_texture_density": {
+          "raw": 0.6710526315789473,
+          "unit": "internal_assonance_or_consonance_events_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 51
+        },
+        "slant_control": {
+          "raw": 0.855383037037037,
+          "unit": "mean_uncalibrated_slant_strength",
+          "percentile": null,
+          "status": "uncalibrated",
+          "supporting_events": 27
+        },
+        "echo_cheapness": {
+          "raw": 0.02564102564102564,
+          "unit": "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 1
+        },
+        "structural_consistency": {
+          "raw": 0.7458612464851955,
+          "unit": "inverse_syllable_count_coefficient_of_variation",
+          "percentile": null,
+          "status": "lyric_only_metrical_consistency",
+          "mean_syllables": 10.48235294117647,
+          "syllable_stdev": 2.6639721103728338
+        },
+        "soundplay_density": {
+          "raw": null,
+          "unit": "validated_soundplay_events_per_line",
+          "percentile": null,
+          "status": "not_ready"
+        },
+        "semantic_bridge_density": {
+          "raw": null,
+          "unit": "validated_semantic_bridge_events_per_line",
+          "percentile": null,
+          "status": "not_ready"
+        }
+      },
+      "top_findings": [
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            11,
+            12
+          ],
+          "spans": [
+            {
+              "line": 11,
+              "text": "same drama"
+            },
+            {
+              "line": 12,
+              "text": "blame mama"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: same drama / blame mama",
+          "evidence": {
+            "classification": "multisyllabic_perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 3,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "ama"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.81,
+            "interest_rank": 1
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            69,
+            74
+          ],
+          "spans": [
+            {
+              "line": 69,
+              "text": "i reminisce"
+            },
+            {
+              "line": 74,
+              "text": "little kid"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: i reminisce / little kid",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.86,
+            "correspondence_width": 3,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.823,
+            "interest": 0.789,
+            "interest_rank": 2
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            25,
+            26
+          ],
+          "spans": [
+            {
+              "line": 25,
+              "text": "was committed"
+            },
+            {
+              "line": 26,
+              "text": "did it"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: was committed / did it",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.955,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8752,
+            "interest": 0.7232,
+            "interest_rank": 3
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            57,
+            58
+          ],
+          "spans": [
+            {
+              "line": 57,
+              "text": "was given"
+            },
+            {
+              "line": 58,
+              "text": "every thanksgivin"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: was given / every thanksgivin",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.94,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "n"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.867,
+            "interest": 0.721,
+            "interest_rank": 4
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            54,
+            55
+          ],
+          "spans": [
+            {
+              "line": 54,
+              "text": "work late"
+            },
+            {
+              "line": 55,
+              "text": "hot plate"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: work late / hot plate",
+          "evidence": {
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": true,
+            "shared_orthographic_suffix": "late"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.61,
+            "interest_rank": 5
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            16,
+            17,
+            86,
+            87
+          ],
+          "spans": [
+            {
+              "line": 16,
+              "text": "hey"
+            },
+            {
+              "line": 17,
+              "text": "day"
+            },
+            {
+              "line": 86,
+              "text": "away"
+            },
+            {
+              "line": 87,
+              "text": "day"
+            }
+          ],
+          "headline": "Exact rhyme chain across 4 line endings: away / day / hey",
+          "evidence": {
+            "tail": [
+              "EY1"
+            ],
+            "chain_length": 4,
+            "distinct_words": 3,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.51,
+            "interest_rank": 6
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            4,
+            5
+          ],
+          "spans": [
+            {
+              "line": 4,
+              "text": "face"
+            },
+            {
+              "line": 5,
+              "text": "place"
+            }
+          ],
+          "headline": "Exact rhyme chain across 2 line endings: face / place",
+          "evidence": {
+            "tail": [
+              "EY1",
+              "S"
+            ],
+            "chain_length": 2,
+            "distinct_words": 2,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.44,
+            "interest_rank": 7
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            13,
+            14
+          ],
+          "spans": [
+            {
+              "line": 13,
+              "text": "hell"
+            },
+            {
+              "line": 14,
+              "text": "cell"
+            }
+          ],
+          "headline": "Exact rhyme chain across 2 line endings: cell / hell",
+          "evidence": {
+            "tail": [
+              "EH1",
+              "L"
+            ],
+            "chain_length": 2,
+            "distinct_words": 2,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.44,
+            "interest_rank": 8
+          }
+        }
+      ],
+      "track": "2Pac - Dear Mama",
+      "artist": "2Pac",
+      "lrclib_id": 10302703,
+      "title_match_score": 1.0
+    },
+    {
+      "id": "2pac-changes",
+      "line_count": 99,
+      "coverage": {
+        "known_word_rate": 0.9851258581235698,
+        "lexical_coverage": 0.9759725400457666,
+        "end_word_coverage": 1.0,
+        "end_word_lexical_coverage": 1.0,
+        "g2p_active": false,
+        "known_tokens": 861,
+        "lexical_tokens": 853,
+        "repaired_tokens": 8,
+        "g2p_predicted_tokens": 0,
+        "total_tokens": 874,
+        "analysis_confidence": "high",
+        "unknown_words": [
+          "aww",
+          "cr"
+        ]
+      },
+      "dimensions": {
+        "end_rhyme_density": {
+          "raw": 0.3058823529411765,
+          "unit": "greedy_nonoverlapping_end_rhyme_links_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 26,
+          "raw_pair_events": 53
+        },
+        "end_rhyme_participation": {
+          "raw": 0.7529411764705882,
+          "unit": "fraction_of_lines_participating_in_end_rhyme",
+          "percentile": null,
+          "status": "experimental",
+          "participating_lines": 64
+        },
+        "end_rhyme_grouping": {
+          "raw": 3.2,
+          "unit": "mean_rhyme_group_size_in_lines",
+          "percentile": null,
+          "status": "experimental",
+          "max_group_size": 8,
+          "group_count": 20
+        },
+        "multisyllabic_rhyme": {
+          "raw": 1.150943396226415,
+          "unit": "mean_correspondence_width_in_nuclei_over_end_rhyme_events",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 17,
+          "fraction_width_2plus": 0.32075471698113206,
+          "fraction_width_3plus": 0.03773584905660377
+        },
+        "internal_rhyme_density": {
+          "raw": 0.6823529411764706,
+          "unit": "greedy_nonoverlapping_internal_rhyme_links_per_line",
+          "percentile": null,
+          "status": "not_ready",
+          "supporting_events": 58,
+          "raw_pair_events": 87
+        },
+        "sound_texture_density": {
+          "raw": 0.3411764705882353,
+          "unit": "end_assonance_or_consonance_events_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 29
+        },
+        "internal_sound_texture_density": {
+          "raw": 1.223529411764706,
+          "unit": "internal_assonance_or_consonance_events_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 104
+        },
+        "slant_control": {
+          "raw": 0.8618329318181818,
+          "unit": "mean_uncalibrated_slant_strength",
+          "percentile": null,
+          "status": "uncalibrated",
+          "supporting_events": 44
+        },
+        "echo_cheapness": {
+          "raw": 0.03773584905660377,
+          "unit": "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 2
+        },
+        "structural_consistency": {
+          "raw": 0.6810071736175005,
+          "unit": "inverse_syllable_count_coefficient_of_variation",
+          "percentile": null,
+          "status": "lyric_only_metrical_consistency",
+          "mean_syllables": 10.06060606060606,
+          "syllable_stdev": 3.2092611623936307
+        },
+        "soundplay_density": {
+          "raw": null,
+          "unit": "validated_soundplay_events_per_line",
+          "percentile": null,
+          "status": "not_ready"
+        },
+        "semantic_bridge_density": {
+          "raw": null,
+          "unit": "validated_semantic_bridge_events_per_line",
+          "percentile": null,
+          "status": "not_ready"
+        }
+      },
+      "top_findings": [
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            12,
+            13
+          ],
+          "spans": [
+            {
+              "line": 12,
+              "text": "huey said"
+            },
+            {
+              "line": 13,
+              "text": "huey's dead"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: huey said / huey's dead",
+          "evidence": {
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 3,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "d"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.81,
+            "interest_rank": 1
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            79,
+            80
+          ],
+          "spans": [
+            {
+              "line": 79,
+              "text": "little peace"
+            },
+            {
+              "line": 80,
+              "text": "middle east"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: little peace / middle east",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.9125,
+            "correspondence_width": 3,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8519,
+            "interest": 0.7969,
+            "interest_rank": 2
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            19,
+            20
+          ],
+          "spans": [
+            {
+              "line": 19,
+              "text": "to be"
+            },
+            {
+              "line": 20,
+              "text": "to me"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: to be / to me",
+          "evidence": {
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "e"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.73,
+            "interest_rank": 3
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            37,
+            38
+          ],
+          "spans": [
+            {
+              "line": 37,
+              "text": "racist faces"
+            },
+            {
+              "line": 38,
+              "text": "to races"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: racist faces / to races",
+          "evidence": {
+            "classification": "multisyllabic_perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": true,
+            "shared_orthographic_suffix": "aces"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.61,
+            "interest_rank": 4
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            41,
+            42
+          ],
+          "spans": [
+            {
+              "line": 41,
+              "text": "acting right"
+            },
+            {
+              "line": 42,
+              "text": "cr tonight"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: acting right / cr tonight",
+          "evidence": {
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": true,
+            "shared_orthographic_suffix": "ight"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.61,
+            "interest_rank": 5
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            37,
+            38
+          ],
+          "spans": [
+            {
+              "line": 37,
+              "text": "faces"
+            },
+            {
+              "line": 38,
+              "text": "races"
+            }
+          ],
+          "headline": "Exact rhyme chain across 2 line endings: faces / races",
+          "evidence": {
+            "tail": [
+              "EY1",
+              "S",
+              "AH0",
+              "Z"
+            ],
+            "chain_length": 2,
+            "distinct_words": 2,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.58,
+            "interest_rank": 6
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            52,
+            53,
+            83,
+            84
+          ],
+          "spans": [
+            {
+              "line": 52,
+              "text": "do"
+            },
+            {
+              "line": 53,
+              "text": "you"
+            },
+            {
+              "line": 83,
+              "text": "do"
+            },
+            {
+              "line": 84,
+              "text": "you"
+            }
+          ],
+          "headline": "Exact rhyme chain across 4 line endings: do / you",
+          "evidence": {
+            "tail": [
+              "UW1"
+            ],
+            "chain_length": 4,
+            "distinct_words": 2,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.44,
+            "interest_rank": 7
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            3,
+            95,
+            97
+          ],
+          "spans": [
+            {
+              "line": 3,
+              "text": "black"
+            },
+            {
+              "line": 95,
+              "text": "back"
+            },
+            {
+              "line": 97,
+              "text": "back"
+            }
+          ],
+          "headline": "Exact rhyme chain across 3 line endings: back / black",
+          "evidence": {
+            "tail": [
+              "AE1",
+              "K"
+            ],
+            "chain_length": 3,
+            "distinct_words": 2,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.44,
+            "interest_rank": 8
+          }
+        }
+      ],
+      "track": "2Pac - Changes ft. Talent",
+      "artist": "2Pac",
+      "lrclib_id": 36316979,
+      "title_match_score": 1.0
+    },
     {
       "id": "2pac-brenda-s-got-a-baby",
       "line_count": 66,
@@ -177,11 +895,11 @@
           "raw_pair_events": 49
         },
         "sound_texture_density": {
-          "raw": 0.34615384615384615,
+          "raw": 0.2692307692307692,
           "unit": "end_assonance_or_consonance_events_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 18
+          "supporting_events": 14
         },
         "internal_sound_texture_density": {
           "raw": 1.0192307692307692,
@@ -514,6 +1232,1989 @@
       "title_match_score": 1.0
     },
     {
+      "id": "2pac-i-get-around",
+      "line_count": 100,
+      "coverage": {
+        "known_word_rate": 0.96,
+        "lexical_coverage": 0.9466666666666667,
+        "end_word_coverage": 0.97,
+        "end_word_lexical_coverage": 0.95,
+        "g2p_active": false,
+        "known_tokens": 576,
+        "lexical_tokens": 568,
+        "repaired_tokens": 8,
+        "g2p_predicted_tokens": 0,
+        "total_tokens": 600,
+        "analysis_confidence": "high",
+        "unknown_words": [
+          "2pacalypse",
+          "aint",
+          "aww",
+          "brotha",
+          "clowned",
+          "couldnt",
+          "cuz",
+          "ehh",
+          "everday",
+          "everybodys",
+          "groupy",
+          "gs",
+          "hahaha",
+          "jockin",
+          "majorly",
+          "quicky",
+          "sangin",
+          "tha",
+          "whatcha"
+        ]
+      },
+      "dimensions": {
+        "end_rhyme_density": {
+          "raw": 0.21686746987951808,
+          "unit": "greedy_nonoverlapping_end_rhyme_links_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 18,
+          "raw_pair_events": 58
+        },
+        "end_rhyme_participation": {
+          "raw": 0.5783132530120482,
+          "unit": "fraction_of_lines_participating_in_end_rhyme",
+          "percentile": null,
+          "status": "experimental",
+          "participating_lines": 48
+        },
+        "end_rhyme_grouping": {
+          "raw": 3.4285714285714284,
+          "unit": "mean_rhyme_group_size_in_lines",
+          "percentile": null,
+          "status": "experimental",
+          "max_group_size": 7,
+          "group_count": 14
+        },
+        "multisyllabic_rhyme": {
+          "raw": 0.9827586206896551,
+          "unit": "mean_correspondence_width_in_nuclei_over_end_rhyme_events",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 6,
+          "fraction_width_2plus": 0.10344827586206896,
+          "fraction_width_3plus": 0.017241379310344827
+        },
+        "internal_rhyme_density": {
+          "raw": 0.5060240963855421,
+          "unit": "greedy_nonoverlapping_internal_rhyme_links_per_line",
+          "percentile": null,
+          "status": "not_ready",
+          "supporting_events": 42,
+          "raw_pair_events": 64
+        },
+        "sound_texture_density": {
+          "raw": 0.7831325301204819,
+          "unit": "end_assonance_or_consonance_events_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 65
+        },
+        "internal_sound_texture_density": {
+          "raw": 0.4819277108433735,
+          "unit": "internal_assonance_or_consonance_events_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 40
+        },
+        "slant_control": {
+          "raw": 0.8473763513513514,
+          "unit": "mean_uncalibrated_slant_strength",
+          "percentile": null,
+          "status": "uncalibrated",
+          "supporting_events": 37
+        },
+        "echo_cheapness": {
+          "raw": 0.05172413793103448,
+          "unit": "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 3
+        },
+        "structural_consistency": {
+          "raw": 0.556987388145378,
+          "unit": "inverse_syllable_count_coefficient_of_variation",
+          "percentile": null,
+          "status": "lyric_only_metrical_consistency",
+          "mean_syllables": 6.68,
+          "syllable_stdev": 2.9593242471888748
+        },
+        "soundplay_density": {
+          "raw": null,
+          "unit": "validated_soundplay_events_per_line",
+          "percentile": null,
+          "status": "not_ready"
+        },
+        "semantic_bridge_density": {
+          "raw": null,
+          "unit": "validated_semantic_bridge_events_per_line",
+          "percentile": null,
+          "status": "not_ready"
+        }
+      },
+      "top_findings": [
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            23,
+            24
+          ],
+          "spans": [
+            {
+              "line": 23,
+              "text": "bye bye"
+            },
+            {
+              "line": 24,
+              "text": "fly guy"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: bye bye / fly guy",
+          "evidence": {
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.73,
+            "interest_rank": 1
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            108,
+            109
+          ],
+          "spans": [
+            {
+              "line": 108,
+              "text": "wrong guy"
+            },
+            {
+              "line": 109,
+              "text": "too fly"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: wrong guy / too fly",
+          "evidence": {
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "y"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.73,
+            "interest_rank": 2
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            109,
+            111
+          ],
+          "spans": [
+            {
+              "line": 109,
+              "text": "too fly"
+            },
+            {
+              "line": 111,
+              "text": "new guy"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: too fly / new guy",
+          "evidence": {
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "y"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.73,
+            "interest_rank": 3
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            26,
+            29
+          ],
+          "spans": [
+            {
+              "line": 26,
+              "text": "don't matter"
+            },
+            {
+              "line": 29,
+              "text": "the ladder"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: don't matter / the ladder",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.955,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "er"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8752,
+            "interest": 0.7232,
+            "interest_rank": 4
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            26,
+            28
+          ],
+          "spans": [
+            {
+              "line": 26,
+              "text": "don't matter"
+            },
+            {
+              "line": 28,
+              "text": "got fatter"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: don't matter / got fatter",
+          "evidence": {
+            "classification": "multisyllabic_perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 3,
+            "morphological_echo": true,
+            "shared_orthographic_suffix": "atter"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.69,
+            "interest_rank": 5
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            23,
+            24,
+            107,
+            108,
+            109,
+            111
+          ],
+          "spans": [
+            {
+              "line": 23,
+              "text": "bye"
+            },
+            {
+              "line": 24,
+              "text": "guy"
+            },
+            {
+              "line": 107,
+              "text": "lie"
+            },
+            {
+              "line": 108,
+              "text": "guy"
+            },
+            {
+              "line": 109,
+              "text": "fly"
+            },
+            {
+              "line": 111,
+              "text": "guy"
+            }
+          ],
+          "headline": "Exact rhyme chain across 6 line endings: bye / fly / guy / lie",
+          "evidence": {
+            "tail": [
+              "AY1"
+            ],
+            "chain_length": 6,
+            "distinct_words": 4,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.58,
+            "interest_rank": 6
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            2,
+            40,
+            52,
+            76,
+            79
+          ],
+          "spans": [
+            {
+              "line": 2,
+              "text": "go"
+            },
+            {
+              "line": 40,
+              "text": "know"
+            },
+            {
+              "line": 52,
+              "text": "know"
+            },
+            {
+              "line": 76,
+              "text": "yo"
+            },
+            {
+              "line": 79,
+              "text": "know"
+            }
+          ],
+          "headline": "Exact rhyme chain across 5 line endings: go / know / yo",
+          "evidence": {
+            "tail": [
+              "OW1"
+            ],
+            "chain_length": 5,
+            "distinct_words": 3,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.51,
+            "interest_rank": 7
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            37,
+            78,
+            112,
+            114
+          ],
+          "spans": [
+            {
+              "line": 37,
+              "text": "down"
+            },
+            {
+              "line": 78,
+              "text": "clown"
+            },
+            {
+              "line": 112,
+              "text": "town"
+            },
+            {
+              "line": 114,
+              "text": "down"
+            }
+          ],
+          "headline": "Exact rhyme chain across 4 line endings: clown / down / town",
+          "evidence": {
+            "tail": [
+              "AW1",
+              "N"
+            ],
+            "chain_length": 4,
+            "distinct_words": 3,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.51,
+            "interest_rank": 8
+          }
+        }
+      ],
+      "track": "2Pac - I Get Around",
+      "artist": "2Pac",
+      "lrclib_id": 30510546,
+      "title_match_score": 1.0
+    },
+    {
+      "id": "2pac-trapped",
+      "line_count": 105,
+      "coverage": {
+        "known_word_rate": 0.9889807162534435,
+        "lexical_coverage": 0.9696969696969697,
+        "end_word_coverage": 1.0,
+        "end_word_lexical_coverage": 1.0,
+        "g2p_active": false,
+        "known_tokens": 718,
+        "lexical_tokens": 704,
+        "repaired_tokens": 14,
+        "g2p_predicted_tokens": 0,
+        "total_tokens": 726,
+        "analysis_confidence": "high",
+        "unknown_words": [
+          "girlies",
+          "harrasses",
+          "harrassing",
+          "homie",
+          "homies",
+          "niggas",
+          "tup"
+        ]
+      },
+      "dimensions": {
+        "end_rhyme_density": {
+          "raw": 0.25,
+          "unit": "greedy_nonoverlapping_end_rhyme_links_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 21,
+          "raw_pair_events": 48
+        },
+        "end_rhyme_participation": {
+          "raw": 0.6309523809523809,
+          "unit": "fraction_of_lines_participating_in_end_rhyme",
+          "percentile": null,
+          "status": "experimental",
+          "participating_lines": 53
+        },
+        "end_rhyme_grouping": {
+          "raw": 3.533333333333333,
+          "unit": "mean_rhyme_group_size_in_lines",
+          "percentile": null,
+          "status": "experimental",
+          "max_group_size": 11,
+          "group_count": 15
+        },
+        "multisyllabic_rhyme": {
+          "raw": 1.2708333333333333,
+          "unit": "mean_correspondence_width_in_nuclei_over_end_rhyme_events",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 16,
+          "fraction_width_2plus": 0.3333333333333333,
+          "fraction_width_3plus": 0.08333333333333333
+        },
+        "internal_rhyme_density": {
+          "raw": 0.6190476190476191,
+          "unit": "greedy_nonoverlapping_internal_rhyme_links_per_line",
+          "percentile": null,
+          "status": "not_ready",
+          "supporting_events": 52,
+          "raw_pair_events": 74
+        },
+        "sound_texture_density": {
+          "raw": 0.27380952380952384,
+          "unit": "end_assonance_or_consonance_events_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 23
+        },
+        "internal_sound_texture_density": {
+          "raw": 0.6547619047619048,
+          "unit": "internal_assonance_or_consonance_events_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 55
+        },
+        "slant_control": {
+          "raw": 0.8424227894736842,
+          "unit": "mean_uncalibrated_slant_strength",
+          "percentile": null,
+          "status": "uncalibrated",
+          "supporting_events": 38
+        },
+        "echo_cheapness": {
+          "raw": 0.041666666666666664,
+          "unit": "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 2
+        },
+        "structural_consistency": {
+          "raw": 0.581019110068698,
+          "unit": "inverse_syllable_count_coefficient_of_variation",
+          "percentile": null,
+          "status": "lyric_only_metrical_consistency",
+          "mean_syllables": 8.285714285714286,
+          "syllable_stdev": 3.471555945145074
+        },
+        "soundplay_density": {
+          "raw": null,
+          "unit": "validated_soundplay_events_per_line",
+          "percentile": null,
+          "status": "not_ready"
+        },
+        "semantic_bridge_density": {
+          "raw": null,
+          "unit": "validated_semantic_bridge_events_per_line",
+          "percentile": null,
+          "status": "not_ready"
+        }
+      },
+      "top_findings": [
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            49,
+            50
+          ],
+          "spans": [
+            {
+              "line": 49,
+              "text": "another casualty"
+            },
+            {
+              "line": 50,
+              "text": "there's brutality"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: another casualty / there's brutality",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.9125,
+            "correspondence_width": 3,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "ty"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8519,
+            "interest": 0.7969,
+            "interest_rank": 1
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            84,
+            88
+          ],
+          "spans": [
+            {
+              "line": 84,
+              "text": "gat again"
+            },
+            {
+              "line": 88,
+              "text": "run away"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: gat again / run away",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.825,
+            "correspondence_width": 3,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8037,
+            "interest": 0.7837,
+            "interest_rank": 2
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            84,
+            89
+          ],
+          "spans": [
+            {
+              "line": 84,
+              "text": "gat again"
+            },
+            {
+              "line": 89,
+              "text": "gun away"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: gat again / gun away",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.825,
+            "correspondence_width": 3,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8037,
+            "interest": 0.7837,
+            "interest_rank": 3
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            109,
+            110
+          ],
+          "spans": [
+            {
+              "line": 109,
+              "text": "prison cell"
+            },
+            {
+              "line": 110,
+              "text": "living hell"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: prison cell / living hell",
+          "evidence": {
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "ell"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.73,
+            "interest_rank": 4
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            0,
+            1
+          ],
+          "spans": [
+            {
+              "line": 0,
+              "text": "of seclusion"
+            },
+            {
+              "line": 1,
+              "text": "a delusion"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: of seclusion / a delusion",
+          "evidence": {
+            "classification": "multisyllabic_perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 3,
+            "morphological_echo": true,
+            "shared_orthographic_suffix": "lusion"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.69,
+            "interest_rank": 5
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            0,
+            1
+          ],
+          "spans": [
+            {
+              "line": 0,
+              "text": "seclusion"
+            },
+            {
+              "line": 1,
+              "text": "delusion"
+            }
+          ],
+          "headline": "Exact rhyme chain across 2 line endings: delusion / seclusion",
+          "evidence": {
+            "tail": [
+              "UW1",
+              "ZH",
+              "AH0",
+              "N"
+            ],
+            "chain_length": 2,
+            "distinct_words": 2,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.58,
+            "interest_rank": 6
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            17,
+            18,
+            51,
+            53
+          ],
+          "spans": [
+            {
+              "line": 17,
+              "text": "name"
+            },
+            {
+              "line": 18,
+              "text": "game"
+            },
+            {
+              "line": 51,
+              "text": "blame"
+            },
+            {
+              "line": 53,
+              "text": "game"
+            }
+          ],
+          "headline": "Exact rhyme chain across 4 line endings: blame / game / name",
+          "evidence": {
+            "tail": [
+              "EY1",
+              "M"
+            ],
+            "chain_length": 4,
+            "distinct_words": 3,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.51,
+            "interest_rank": 7
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            79,
+            88,
+            89,
+            104
+          ],
+          "spans": [
+            {
+              "line": 79,
+              "text": "stay"
+            },
+            {
+              "line": 88,
+              "text": "away"
+            },
+            {
+              "line": 89,
+              "text": "away"
+            },
+            {
+              "line": 104,
+              "text": "today"
+            }
+          ],
+          "headline": "Exact rhyme chain across 4 line endings: away / stay / today",
+          "evidence": {
+            "tail": [
+              "EY1"
+            ],
+            "chain_length": 4,
+            "distinct_words": 3,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.51,
+            "interest_rank": 8
+          }
+        }
+      ],
+      "track": "10 - 2Pac - Trapped",
+      "artist": "2Pac",
+      "lrclib_id": 12631822,
+      "title_match_score": 1.0
+    },
+    {
+      "id": "2pac-keep-ya-head-up",
+      "line_count": 94,
+      "coverage": {
+        "known_word_rate": 0.98661800486618,
+        "lexical_coverage": 0.962287104622871,
+        "end_word_coverage": 0.9787234042553191,
+        "end_word_lexical_coverage": 0.9574468085106383,
+        "g2p_active": false,
+        "known_tokens": 811,
+        "lexical_tokens": 791,
+        "repaired_tokens": 20,
+        "g2p_predicted_tokens": 0,
+        "total_tokens": 822,
+        "analysis_confidence": "high",
+        "unknown_words": [
+          "15",
+          "2pac",
+          "corin",
+          "godson",
+          "holla",
+          "pappy",
+          "rain'll",
+          "things'll"
+        ]
+      },
+      "dimensions": {
+        "end_rhyme_density": {
+          "raw": 0.24390243902439024,
+          "unit": "greedy_nonoverlapping_end_rhyme_links_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 20,
+          "raw_pair_events": 36
+        },
+        "end_rhyme_participation": {
+          "raw": 0.5609756097560976,
+          "unit": "fraction_of_lines_participating_in_end_rhyme",
+          "percentile": null,
+          "status": "experimental",
+          "participating_lines": 46
+        },
+        "end_rhyme_grouping": {
+          "raw": 2.875,
+          "unit": "mean_rhyme_group_size_in_lines",
+          "percentile": null,
+          "status": "experimental",
+          "max_group_size": 6,
+          "group_count": 16
+        },
+        "multisyllabic_rhyme": {
+          "raw": 1.5833333333333333,
+          "unit": "mean_correspondence_width_in_nuclei_over_end_rhyme_events",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 19,
+          "fraction_width_2plus": 0.5277777777777778,
+          "fraction_width_3plus": 0.05555555555555555
+        },
+        "internal_rhyme_density": {
+          "raw": 0.7317073170731707,
+          "unit": "greedy_nonoverlapping_internal_rhyme_links_per_line",
+          "percentile": null,
+          "status": "not_ready",
+          "supporting_events": 60,
+          "raw_pair_events": 80
+        },
+        "sound_texture_density": {
+          "raw": 0.4634146341463415,
+          "unit": "end_assonance_or_consonance_events_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 38
+        },
+        "internal_sound_texture_density": {
+          "raw": 1.3780487804878048,
+          "unit": "internal_assonance_or_consonance_events_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 113
+        },
+        "slant_control": {
+          "raw": 0.86471771875,
+          "unit": "mean_uncalibrated_slant_strength",
+          "percentile": null,
+          "status": "uncalibrated",
+          "supporting_events": 32
+        },
+        "echo_cheapness": {
+          "raw": 0.08333333333333333,
+          "unit": "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 3
+        },
+        "structural_consistency": {
+          "raw": 0.70174275996929,
+          "unit": "inverse_syllable_count_coefficient_of_variation",
+          "percentile": null,
+          "status": "lyric_only_metrical_consistency",
+          "mean_syllables": 10.319148936170214,
+          "syllable_stdev": 3.0777608811679644
+        },
+        "soundplay_density": {
+          "raw": null,
+          "unit": "validated_soundplay_events_per_line",
+          "percentile": null,
+          "status": "not_ready"
+        },
+        "semantic_bridge_density": {
+          "raw": null,
+          "unit": "validated_semantic_bridge_events_per_line",
+          "percentile": null,
+          "status": "not_ready"
+        }
+      },
+      "top_findings": [
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            104,
+            105
+          ],
+          "spans": [
+            {
+              "line": 104,
+              "text": "drivin benz"
+            },
+            {
+              "line": 105,
+              "text": "survivin friends"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: drivin benz / survivin friends",
+          "evidence": {
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 3,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.81,
+            "interest_rank": 1
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            43,
+            44
+          ],
+          "spans": [
+            {
+              "line": 43,
+              "text": "to me"
+            },
+            {
+              "line": 44,
+              "text": "to be"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: to me / to be",
+          "evidence": {
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "e"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.73,
+            "interest_rank": 2
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            101,
+            102
+          ],
+          "spans": [
+            {
+              "line": 101,
+              "text": "and older"
+            },
+            {
+              "line": 102,
+              "text": "his shoulders"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: and older / his shoulders",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.941667,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8679,
+            "interest": 0.7213,
+            "interest_rank": 3
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            92,
+            94
+          ],
+          "spans": [
+            {
+              "line": 92,
+              "text": "dealt this"
+            },
+            {
+              "line": 94,
+              "text": "deal with"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: dealt this / deal with",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.93,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8615,
+            "interest": 0.7195,
+            "interest_rank": 4
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            93,
+            95
+          ],
+          "spans": [
+            {
+              "line": 93,
+              "text": "feelin helpless"
+            },
+            {
+              "line": 95,
+              "text": "lookin fearless"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: feelin helpless / lookin fearless",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.890325,
+            "correspondence_width": 3,
+            "morphological_echo": true,
+            "shared_orthographic_suffix": "less"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8397,
+            "interest": 0.6735,
+            "interest_rank": 5
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            29,
+            30,
+            90
+          ],
+          "spans": [
+            {
+              "line": 29,
+              "text": "one"
+            },
+            {
+              "line": 30,
+              "text": "one"
+            },
+            {
+              "line": 90,
+              "text": "son"
+            }
+          ],
+          "headline": "Exact rhyme chain across 3 line endings: one / son",
+          "evidence": {
+            "tail": [
+              "AH1",
+              "N"
+            ],
+            "chain_length": 3,
+            "distinct_words": 2,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.44,
+            "interest_rank": 6
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            43,
+            44
+          ],
+          "spans": [
+            {
+              "line": 43,
+              "text": "me"
+            },
+            {
+              "line": 44,
+              "text": "be"
+            }
+          ],
+          "headline": "Exact rhyme chain across 2 line endings: be / me",
+          "evidence": {
+            "tail": [
+              "IY1"
+            ],
+            "chain_length": 2,
+            "distinct_words": 2,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.44,
+            "interest_rank": 7
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            45,
+            46
+          ],
+          "spans": [
+            {
+              "line": 45,
+              "text": "tough"
+            },
+            {
+              "line": 46,
+              "text": "enough"
+            }
+          ],
+          "headline": "Exact rhyme chain across 2 line endings: enough / tough",
+          "evidence": {
+            "tail": [
+              "AH1",
+              "F"
+            ],
+            "chain_length": 2,
+            "distinct_words": 2,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.44,
+            "interest_rank": 8
+          }
+        }
+      ],
+      "track": "Keep Ya Head Up",
+      "artist": "2Pac",
+      "lrclib_id": 4972057,
+      "title_match_score": 1.0
+    },
+    {
+      "id": "2pac-hail-mary",
+      "line_count": 124,
+      "coverage": {
+        "known_word_rate": 0.9653679653679653,
+        "lexical_coverage": 0.9231601731601732,
+        "end_word_coverage": 0.9758064516129032,
+        "end_word_lexical_coverage": 0.9274193548387096,
+        "g2p_active": false,
+        "known_tokens": 892,
+        "lexical_tokens": 853,
+        "repaired_tokens": 39,
+        "g2p_predicted_tokens": 0,
+        "total_tokens": 924,
+        "analysis_confidence": "high",
+        "unknown_words": [
+          "12-gauge",
+          "60",
+          "7",
+          "deadin",
+          "killuminati",
+          "makaveli",
+          "mashin",
+          "nigga",
+          "niggas",
+          "outlawz",
+          "shotty",
+          "thug-livin",
+          "thuggin"
+        ]
+      },
+      "dimensions": {
+        "end_rhyme_density": {
+          "raw": 0.2839506172839506,
+          "unit": "greedy_nonoverlapping_end_rhyme_links_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 23,
+          "raw_pair_events": 40
+        },
+        "end_rhyme_participation": {
+          "raw": 0.6296296296296297,
+          "unit": "fraction_of_lines_participating_in_end_rhyme",
+          "percentile": null,
+          "status": "experimental",
+          "participating_lines": 51
+        },
+        "end_rhyme_grouping": {
+          "raw": 2.55,
+          "unit": "mean_rhyme_group_size_in_lines",
+          "percentile": null,
+          "status": "experimental",
+          "max_group_size": 6,
+          "group_count": 20
+        },
+        "multisyllabic_rhyme": {
+          "raw": 1.275,
+          "unit": "mean_correspondence_width_in_nuclei_over_end_rhyme_events",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 12,
+          "fraction_width_2plus": 0.3,
+          "fraction_width_3plus": 0.05
+        },
+        "internal_rhyme_density": {
+          "raw": 0.7283950617283951,
+          "unit": "greedy_nonoverlapping_internal_rhyme_links_per_line",
+          "percentile": null,
+          "status": "not_ready",
+          "supporting_events": 59,
+          "raw_pair_events": 95
+        },
+        "sound_texture_density": {
+          "raw": 0.4444444444444444,
+          "unit": "end_assonance_or_consonance_events_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 36
+        },
+        "internal_sound_texture_density": {
+          "raw": 0.9876543209876543,
+          "unit": "internal_assonance_or_consonance_events_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 80
+        },
+        "slant_control": {
+          "raw": 0.8781666666666667,
+          "unit": "mean_uncalibrated_slant_strength",
+          "percentile": null,
+          "status": "uncalibrated",
+          "supporting_events": 24
+        },
+        "echo_cheapness": {
+          "raw": 0.05,
+          "unit": "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 2
+        },
+        "structural_consistency": {
+          "raw": 0.5916713282932654,
+          "unit": "inverse_syllable_count_coefficient_of_variation",
+          "percentile": null,
+          "status": "lyric_only_metrical_consistency",
+          "mean_syllables": 8.903225806451612,
+          "syllable_stdev": 3.6354423674535075
+        },
+        "soundplay_density": {
+          "raw": null,
+          "unit": "validated_soundplay_events_per_line",
+          "percentile": null,
+          "status": "not_ready"
+        },
+        "semantic_bridge_density": {
+          "raw": null,
+          "unit": "validated_semantic_bridge_events_per_line",
+          "percentile": null,
+          "status": "not_ready"
+        }
+      },
+      "top_findings": [
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            95,
+            96
+          ],
+          "spans": [
+            {
+              "line": 95,
+              "text": "preaching church"
+            },
+            {
+              "line": 96,
+              "text": "eating dirt"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: preaching church / eating dirt",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.88,
+            "correspondence_width": 3,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.834,
+            "interest": 0.792,
+            "interest_rank": 1
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            2,
+            3
+          ],
+          "spans": [
+            {
+              "line": 2,
+              "text": "feel me"
+            },
+            {
+              "line": 3,
+              "text": "quick see"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: feel me / quick see",
+          "evidence": {
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "e"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.73,
+            "interest_rank": 2
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            3,
+            9
+          ],
+          "spans": [
+            {
+              "line": 3,
+              "text": "quick see"
+            },
+            {
+              "line": 9,
+              "text": "with me"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: quick see / with me",
+          "evidence": {
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "e"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.73,
+            "interest_rank": 3
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            20,
+            21
+          ],
+          "spans": [
+            {
+              "line": 20,
+              "text": "he's listening"
+            },
+            {
+              "line": 21,
+              "text": "they glistenin"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: he's listening / they glistenin",
+          "evidence": {
+            "classification": "multisyllabic_perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 3,
+            "morphological_echo": true,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.69,
+            "interest_rank": 4
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            20,
+            21
+          ],
+          "spans": [
+            {
+              "line": 20,
+              "text": "listening"
+            },
+            {
+              "line": 21,
+              "text": "glistenin"
+            }
+          ],
+          "headline": "Exact rhyme chain across 2 line endings: glistenin / listening",
+          "evidence": {
+            "tail": [
+              "IH1",
+              "S",
+              "AH0",
+              "N",
+              "IH0",
+              "NG"
+            ],
+            "chain_length": 2,
+            "distinct_words": 2,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.58,
+            "interest_rank": 5
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            47,
+            48
+          ],
+          "spans": [
+            {
+              "line": 47,
+              "text": "crumble"
+            },
+            {
+              "line": 48,
+              "text": "humble"
+            }
+          ],
+          "headline": "Exact rhyme chain across 2 line endings: crumble / humble",
+          "evidence": {
+            "tail": [
+              "AH1",
+              "M",
+              "B",
+              "AH0",
+              "L"
+            ],
+            "chain_length": 2,
+            "distinct_words": 2,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.58,
+            "interest_rank": 6
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            57,
+            58,
+            83,
+            84
+          ],
+          "spans": [
+            {
+              "line": 57,
+              "text": "drugs"
+            },
+            {
+              "line": 58,
+              "text": "thugs"
+            },
+            {
+              "line": 83,
+              "text": "thugs"
+            },
+            {
+              "line": 84,
+              "text": "slugs"
+            }
+          ],
+          "headline": "Exact rhyme chain across 4 line endings: drugs / slugs / thugs",
+          "evidence": {
+            "tail": [
+              "AH1",
+              "G",
+              "Z"
+            ],
+            "chain_length": 4,
+            "distinct_words": 3,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.51,
+            "interest_rank": 7
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            12,
+            81,
+            82
+          ],
+          "spans": [
+            {
+              "line": 12,
+              "text": "die"
+            },
+            {
+              "line": 81,
+              "text": "high"
+            },
+            {
+              "line": 82,
+              "text": "by"
+            }
+          ],
+          "headline": "Exact rhyme chain across 3 line endings: by / die / high",
+          "evidence": {
+            "tail": [
+              "AY1"
+            ],
+            "chain_length": 3,
+            "distinct_words": 3,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.51,
+            "interest_rank": 8
+          }
+        }
+      ],
+      "track": "Hail Mary",
+      "artist": "2Pac",
+      "lrclib_id": 34297422,
+      "title_match_score": 1.0
+    },
+    {
+      "id": "2pac-california-love",
+      "line_count": 78,
+      "coverage": {
+        "known_word_rate": 0.9734982332155477,
+        "lexical_coverage": 0.9399293286219081,
+        "end_word_coverage": 0.9615384615384616,
+        "end_word_lexical_coverage": 0.9102564102564102,
+        "g2p_active": false,
+        "known_tokens": 551,
+        "lexical_tokens": 532,
+        "repaired_tokens": 19,
+        "g2p_predicted_tokens": 0,
+        "total_tokens": 566,
+        "analysis_confidence": "medium",
+        "unknown_words": [
+          "95",
+          "ballys",
+          "californ-i-a",
+          "chucks",
+          "dre",
+          "eardrum",
+          "fiendin",
+          "flossin",
+          "hoochies",
+          "locs",
+          "oaktown",
+          "ol"
+        ]
+      },
+      "dimensions": {
+        "end_rhyme_density": {
+          "raw": 0.26153846153846155,
+          "unit": "greedy_nonoverlapping_end_rhyme_links_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 17,
+          "raw_pair_events": 37
+        },
+        "end_rhyme_participation": {
+          "raw": 0.6307692307692307,
+          "unit": "fraction_of_lines_participating_in_end_rhyme",
+          "percentile": null,
+          "status": "experimental",
+          "participating_lines": 41
+        },
+        "end_rhyme_grouping": {
+          "raw": 2.9285714285714284,
+          "unit": "mean_rhyme_group_size_in_lines",
+          "percentile": null,
+          "status": "experimental",
+          "max_group_size": 5,
+          "group_count": 14
+        },
+        "multisyllabic_rhyme": {
+          "raw": 0.918918918918919,
+          "unit": "mean_correspondence_width_in_nuclei_over_end_rhyme_events",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 3,
+          "fraction_width_2plus": 0.08108108108108109,
+          "fraction_width_3plus": 0.0
+        },
+        "internal_rhyme_density": {
+          "raw": 0.4153846153846154,
+          "unit": "greedy_nonoverlapping_internal_rhyme_links_per_line",
+          "percentile": null,
+          "status": "not_ready",
+          "supporting_events": 27,
+          "raw_pair_events": 41
+        },
+        "sound_texture_density": {
+          "raw": 0.36923076923076925,
+          "unit": "end_assonance_or_consonance_events_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 24
+        },
+        "internal_sound_texture_density": {
+          "raw": 0.6923076923076923,
+          "unit": "internal_assonance_or_consonance_events_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 45
+        },
+        "slant_control": {
+          "raw": 0.8201892580645161,
+          "unit": "mean_uncalibrated_slant_strength",
+          "percentile": null,
+          "status": "uncalibrated",
+          "supporting_events": 31
+        },
+        "echo_cheapness": {
+          "raw": 0.02702702702702703,
+          "unit": "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 1
+        },
+        "structural_consistency": {
+          "raw": 0.6497664460142274,
+          "unit": "inverse_syllable_count_coefficient_of_variation",
+          "percentile": null,
+          "status": "lyric_only_metrical_consistency",
+          "mean_syllables": 9.205128205128204,
+          "syllable_stdev": 3.2239447661767278
+        },
+        "soundplay_density": {
+          "raw": null,
+          "unit": "validated_soundplay_events_per_line",
+          "percentile": null,
+          "status": "not_ready"
+        },
+        "semantic_bridge_density": {
+          "raw": null,
+          "unit": "validated_semantic_bridge_events_per_line",
+          "percentile": null,
+          "status": "not_ready"
+        }
+      },
+      "top_findings": [
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            13,
+            14
+          ],
+          "spans": [
+            {
+              "line": 13,
+              "text": "hemp be"
+            },
+            {
+              "line": 14,
+              "text": "floor empty"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: hemp be / floor empty",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.945,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8698,
+            "interest": 0.7217,
+            "interest_rank": 1
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            51,
+            53
+          ],
+          "spans": [
+            {
+              "line": 51,
+              "text": "throw grams"
+            },
+            {
+              "line": 53,
+              "text": "slow jam"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: throw grams / slow jam",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.9125,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8519,
+            "interest": 0.7169,
+            "interest_rank": 2
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            42,
+            43
+          ],
+          "spans": [
+            {
+              "line": 42,
+              "text": "california dreamin"
+            },
+            {
+              "line": 43,
+              "text": "hoochies screamin"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: california dreamin / hoochies screamin",
+          "evidence": {
+            "classification": "multisyllabic_perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": true,
+            "shared_orthographic_suffix": "reamin"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.61,
+            "interest_rank": 3
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            42,
+            43
+          ],
+          "spans": [
+            {
+              "line": 42,
+              "text": "dreamin"
+            },
+            {
+              "line": 43,
+              "text": "screamin"
+            }
+          ],
+          "headline": "Exact rhyme chain across 2 line endings: dreamin / screamin",
+          "evidence": {
+            "tail": [
+              "IY1",
+              "M",
+              "IH0",
+              "NG"
+            ],
+            "chain_length": 2,
+            "distinct_words": 2,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.58,
+            "interest_rank": 4
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            22,
+            23,
+            24
+          ],
+          "spans": [
+            {
+              "line": 22,
+              "text": "bay"
+            },
+            {
+              "line": 23,
+              "text": "pay"
+            },
+            {
+              "line": 24,
+              "text": "way"
+            }
+          ],
+          "headline": "Exact rhyme chain across 3 line endings: bay / pay / way",
+          "evidence": {
+            "tail": [
+              "EY1"
+            ],
+            "chain_length": 3,
+            "distinct_words": 3,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.51,
+            "interest_rank": 5
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            4,
+            56,
+            62,
+            88
+          ],
+          "spans": [
+            {
+              "line": 4,
+              "text": "la"
+            },
+            {
+              "line": 56,
+              "text": "la"
+            },
+            {
+              "line": 62,
+              "text": "la"
+            },
+            {
+              "line": 88,
+              "text": "ya"
+            }
+          ],
+          "headline": "Exact rhyme chain across 4 line endings: la / ya",
+          "evidence": {
+            "tail": [
+              "AA1"
+            ],
+            "chain_length": 4,
+            "distinct_words": 2,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.44,
+            "interest_rank": 6
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            9,
+            11
+          ],
+          "spans": [
+            {
+              "line": 9,
+              "text": "west"
+            },
+            {
+              "line": 11,
+              "text": "chest"
+            }
+          ],
+          "headline": "Exact rhyme chain across 2 line endings: chest / west",
+          "evidence": {
+            "tail": [
+              "EH1",
+              "S",
+              "T"
+            ],
+            "chain_length": 2,
+            "distinct_words": 2,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.44,
+            "interest_rank": 7
+          }
+        }
+      ],
+      "track": "California Love - 2Pac, Cocker, Joe",
+      "artist": "2Pac",
+      "lrclib_id": 15937290,
+      "title_match_score": 1.0
+    },
+    {
       "id": "2pac-ambitionz-az-a-ridah",
       "line_count": 103,
       "coverage": {
@@ -548,36 +3249,36 @@
       },
       "dimensions": {
         "end_rhyme_density": {
-          "raw": 0.2073170731707317,
+          "raw": 0.2682926829268293,
           "unit": "greedy_nonoverlapping_end_rhyme_links_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 17,
-          "raw_pair_events": 43
+          "supporting_events": 22,
+          "raw_pair_events": 51
         },
         "end_rhyme_participation": {
-          "raw": 0.524390243902439,
+          "raw": 0.6341463414634146,
           "unit": "fraction_of_lines_participating_in_end_rhyme",
           "percentile": null,
           "status": "experimental",
-          "participating_lines": 43
+          "participating_lines": 52
         },
         "end_rhyme_grouping": {
-          "raw": 3.3076923076923075,
+          "raw": 3.466666666666667,
           "unit": "mean_rhyme_group_size_in_lines",
           "percentile": null,
           "status": "experimental",
-          "max_group_size": 6,
-          "group_count": 13
+          "max_group_size": 9,
+          "group_count": 15
         },
         "multisyllabic_rhyme": {
-          "raw": 1.0465116279069768,
+          "raw": 1.0588235294117647,
           "unit": "mean_correspondence_width_in_nuclei_over_end_rhyme_events",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 10,
-          "fraction_width_2plus": 0.23255813953488372,
-          "fraction_width_3plus": 0.046511627906976744
+          "supporting_events": 12,
+          "fraction_width_2plus": 0.23529411764705882,
+          "fraction_width_3plus": 0.0392156862745098
         },
         "internal_rhyme_density": {
           "raw": 0.926829268292683,
@@ -588,11 +3289,11 @@
           "raw_pair_events": 104
         },
         "sound_texture_density": {
-          "raw": 0.4634146341463415,
+          "raw": 0.43902439024390244,
           "unit": "end_assonance_or_consonance_events_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 38
+          "supporting_events": 36
         },
         "internal_sound_texture_density": {
           "raw": 1.1341463414634145,
@@ -602,18 +3303,18 @@
           "supporting_events": 93
         },
         "slant_control": {
-          "raw": 0.827211,
+          "raw": 0.8341929268292683,
           "unit": "mean_uncalibrated_slant_strength",
           "percentile": null,
           "status": "uncalibrated",
-          "supporting_events": 35
+          "supporting_events": 41
         },
         "echo_cheapness": {
-          "raw": 0.023255813953488372,
+          "raw": 0.058823529411764705,
           "unit": "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 1
+          "supporting_events": 3
         },
         "structural_consistency": {
           "raw": 0.6941500076522935,
@@ -873,24 +3574,24 @@
         {
           "type": "exact_rhyme_chain",
           "lines": [
-            54,
-            55
+            40,
+            41
           ],
           "spans": [
             {
-              "line": 54,
-              "text": "rise"
+              "line": 40,
+              "text": "tight"
             },
             {
-              "line": 55,
-              "text": "despise"
+              "line": 41,
+              "text": "night"
             }
           ],
-          "headline": "Exact rhyme chain across 2 line endings: despise / rise",
+          "headline": "Exact rhyme chain across 2 line endings: night / tight",
           "evidence": {
             "tail": [
               "AY1",
-              "Z"
+              "T"
             ],
             "chain_length": 2,
             "distinct_words": 2,
@@ -907,6 +3608,1845 @@
       "track": "Ambitionz Az A Ridah",
       "artist": "2Pac",
       "lrclib_id": 38055184,
+      "title_match_score": 1.0
+    },
+    {
+      "id": "2pac-life-goes-on",
+      "line_count": 97,
+      "coverage": {
+        "known_word_rate": 0.9890948745910578,
+        "lexical_coverage": 0.9847328244274809,
+        "end_word_coverage": 0.9690721649484536,
+        "end_word_lexical_coverage": 0.9690721649484536,
+        "g2p_active": false,
+        "known_tokens": 907,
+        "lexical_tokens": 903,
+        "repaired_tokens": 4,
+        "g2p_predicted_tokens": 0,
+        "total_tokens": 917,
+        "analysis_confidence": "high",
+        "unknown_words": [
+          "25",
+          "50",
+          "60",
+          "homie",
+          "homies",
+          "hotties",
+          "loc'ed",
+          "ridah",
+          "tatted"
+        ]
+      },
+      "dimensions": {
+        "end_rhyme_density": {
+          "raw": 0.3170731707317073,
+          "unit": "greedy_nonoverlapping_end_rhyme_links_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 26,
+          "raw_pair_events": 52
+        },
+        "end_rhyme_participation": {
+          "raw": 0.7439024390243902,
+          "unit": "fraction_of_lines_participating_in_end_rhyme",
+          "percentile": null,
+          "status": "experimental",
+          "participating_lines": 61
+        },
+        "end_rhyme_grouping": {
+          "raw": 2.772727272727273,
+          "unit": "mean_rhyme_group_size_in_lines",
+          "percentile": null,
+          "status": "experimental",
+          "max_group_size": 9,
+          "group_count": 22
+        },
+        "multisyllabic_rhyme": {
+          "raw": 0.9807692307692307,
+          "unit": "mean_correspondence_width_in_nuclei_over_end_rhyme_events",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 8,
+          "fraction_width_2plus": 0.15384615384615385,
+          "fraction_width_3plus": 0.0
+        },
+        "internal_rhyme_density": {
+          "raw": 0.8658536585365854,
+          "unit": "greedy_nonoverlapping_internal_rhyme_links_per_line",
+          "percentile": null,
+          "status": "not_ready",
+          "supporting_events": 71,
+          "raw_pair_events": 115
+        },
+        "sound_texture_density": {
+          "raw": 0.6585365853658537,
+          "unit": "end_assonance_or_consonance_events_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 54
+        },
+        "internal_sound_texture_density": {
+          "raw": 1.7439024390243902,
+          "unit": "internal_assonance_or_consonance_events_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 143
+        },
+        "slant_control": {
+          "raw": 0.8640160487804878,
+          "unit": "mean_uncalibrated_slant_strength",
+          "percentile": null,
+          "status": "uncalibrated",
+          "supporting_events": 41
+        },
+        "echo_cheapness": {
+          "raw": 0.019230769230769232,
+          "unit": "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 1
+        },
+        "structural_consistency": {
+          "raw": 0.6863990332350971,
+          "unit": "inverse_syllable_count_coefficient_of_variation",
+          "percentile": null,
+          "status": "lyric_only_metrical_consistency",
+          "mean_syllables": 10.97938144329897,
+          "syllable_stdev": 3.443144635099192
+        },
+        "soundplay_density": {
+          "raw": null,
+          "unit": "validated_soundplay_events_per_line",
+          "percentile": null,
+          "status": "not_ready"
+        },
+        "semantic_bridge_density": {
+          "raw": null,
+          "unit": "validated_semantic_bridge_events_per_line",
+          "percentile": null,
+          "status": "not_ready"
+        }
+      },
+      "top_findings": [
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            12,
+            13
+          ],
+          "spans": [
+            {
+              "line": 12,
+              "text": "getting by"
+            },
+            {
+              "line": 13,
+              "text": "nobody cry"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: getting by / nobody cry",
+          "evidence": {
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "y"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.73,
+            "interest_rank": 1
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            22,
+            27
+          ],
+          "spans": [
+            {
+              "line": 22,
+              "text": "ya gone"
+            },
+            {
+              "line": 27,
+              "text": "goes on"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: ya gone / goes on",
+          "evidence": {
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.73,
+            "interest_rank": 2
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            84,
+            86
+          ],
+          "spans": [
+            {
+              "line": 84,
+              "text": "you're gone"
+            },
+            {
+              "line": 86,
+              "text": "goes on"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: you're gone / goes on",
+          "evidence": {
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.73,
+            "interest_rank": 3
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            11,
+            14
+          ],
+          "spans": [
+            {
+              "line": 11,
+              "text": "incoming call"
+            },
+            {
+              "line": 14,
+              "text": "booty calls"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: incoming call / booty calls",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.9125,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8519,
+            "interest": 0.7169,
+            "interest_rank": 4
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            11,
+            15
+          ],
+          "spans": [
+            {
+              "line": 11,
+              "text": "incoming call"
+            },
+            {
+              "line": 15,
+              "text": "you recall"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: incoming call / you recall",
+          "evidence": {
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": true,
+            "shared_orthographic_suffix": "call"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.61,
+            "interest_rank": 5
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            12,
+            13,
+            56,
+            57
+          ],
+          "spans": [
+            {
+              "line": 12,
+              "text": "by"
+            },
+            {
+              "line": 13,
+              "text": "cry"
+            },
+            {
+              "line": 56,
+              "text": "goodbye"
+            },
+            {
+              "line": 57,
+              "text": "die"
+            }
+          ],
+          "headline": "Exact rhyme chain across 4 line endings: by / cry / die / goodbye",
+          "evidence": {
+            "tail": [
+              "AY1"
+            ],
+            "chain_length": 4,
+            "distinct_words": 4,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.58,
+            "interest_rank": 6
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            25,
+            26
+          ],
+          "spans": [
+            {
+              "line": 25,
+              "text": "last"
+            },
+            {
+              "line": 26,
+              "text": "passed"
+            }
+          ],
+          "headline": "Exact rhyme chain across 2 line endings: last / passed",
+          "evidence": {
+            "tail": [
+              "AE1",
+              "S",
+              "T"
+            ],
+            "chain_length": 2,
+            "distinct_words": 2,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.44,
+            "interest_rank": 7
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            39,
+            40
+          ],
+          "spans": [
+            {
+              "line": 39,
+              "text": "hell"
+            },
+            {
+              "line": 40,
+              "text": "l"
+            }
+          ],
+          "headline": "Exact rhyme chain across 2 line endings: hell / l",
+          "evidence": {
+            "tail": [
+              "EH1",
+              "L"
+            ],
+            "chain_length": 2,
+            "distinct_words": 2,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.44,
+            "interest_rank": 8
+          }
+        }
+      ],
+      "track": "Life Goes On",
+      "artist": "2Pac",
+      "lrclib_id": 16702988,
+      "title_match_score": 1.0
+    },
+    {
+      "id": "2pac-hit-em-up",
+      "line_count": 105,
+      "coverage": {
+        "known_word_rate": 0.9657142857142857,
+        "lexical_coverage": 0.9348571428571428,
+        "end_word_coverage": 0.9619047619047619,
+        "end_word_lexical_coverage": 0.9333333333333333,
+        "g2p_active": false,
+        "known_tokens": 845,
+        "lexical_tokens": 818,
+        "repaired_tokens": 27,
+        "g2p_predicted_tokens": 0,
+        "total_tokens": 875,
+        "analysis_confidence": "high",
+        "unknown_words": [
+          "15-shot",
+          "2pac",
+          "ak",
+          "alize",
+          "boppin",
+          "bummy",
+          "ceas",
+          "coked",
+          "ey",
+          "fo",
+          "gank",
+          "gats",
+          "glocks",
+          "gots",
+          "homie",
+          "i'ma",
+          "jers",
+          "loc",
+          "nigga",
+          "niggas",
+          "outlawz",
+          "sherm",
+          "tryna"
+        ]
+      },
+      "dimensions": {
+        "end_rhyme_density": {
+          "raw": 0.2828282828282828,
+          "unit": "greedy_nonoverlapping_end_rhyme_links_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 28,
+          "raw_pair_events": 57
+        },
+        "end_rhyme_participation": {
+          "raw": 0.6363636363636364,
+          "unit": "fraction_of_lines_participating_in_end_rhyme",
+          "percentile": null,
+          "status": "experimental",
+          "participating_lines": 63
+        },
+        "end_rhyme_grouping": {
+          "raw": 2.625,
+          "unit": "mean_rhyme_group_size_in_lines",
+          "percentile": null,
+          "status": "experimental",
+          "max_group_size": 7,
+          "group_count": 24
+        },
+        "multisyllabic_rhyme": {
+          "raw": 1.1403508771929824,
+          "unit": "mean_correspondence_width_in_nuclei_over_end_rhyme_events",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 10,
+          "fraction_width_2plus": 0.17543859649122806,
+          "fraction_width_3plus": 0.03508771929824561
+        },
+        "internal_rhyme_density": {
+          "raw": 0.8181818181818182,
+          "unit": "greedy_nonoverlapping_internal_rhyme_links_per_line",
+          "percentile": null,
+          "status": "not_ready",
+          "supporting_events": 81,
+          "raw_pair_events": 133
+        },
+        "sound_texture_density": {
+          "raw": 0.47474747474747475,
+          "unit": "end_assonance_or_consonance_events_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 47
+        },
+        "internal_sound_texture_density": {
+          "raw": 1.6565656565656566,
+          "unit": "internal_assonance_or_consonance_events_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 164
+        },
+        "slant_control": {
+          "raw": 0.8678647727272727,
+          "unit": "mean_uncalibrated_slant_strength",
+          "percentile": null,
+          "status": "uncalibrated",
+          "supporting_events": 44
+        },
+        "echo_cheapness": {
+          "raw": 0.05263157894736842,
+          "unit": "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 3
+        },
+        "structural_consistency": {
+          "raw": 0.6862641547355806,
+          "unit": "inverse_syllable_count_coefficient_of_variation",
+          "percentile": null,
+          "status": "lyric_only_metrical_consistency",
+          "mean_syllables": 9.647619047619047,
+          "syllable_stdev": 3.0268039166938743
+        },
+        "soundplay_density": {
+          "raw": null,
+          "unit": "validated_soundplay_events_per_line",
+          "percentile": null,
+          "status": "not_ready"
+        },
+        "semantic_bridge_density": {
+          "raw": null,
+          "unit": "validated_semantic_bridge_events_per_line",
+          "percentile": null,
+          "status": "not_ready"
+        }
+      },
+      "top_findings": [
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            60,
+            61
+          ],
+          "spans": [
+            {
+              "line": 60,
+              "text": "ready power"
+            },
+            {
+              "line": 61,
+              "text": "eddie bauer"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: ready power / eddie bauer",
+          "evidence": {
+            "classification": "multisyllabic_perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 4,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "er"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.89,
+            "interest_rank": 1
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            72,
+            73
+          ],
+          "spans": [
+            {
+              "line": 72,
+              "text": "mouths open"
+            },
+            {
+              "line": 73,
+              "text": "clouds hopin"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: mouths open / clouds hopin",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.836975,
+            "correspondence_width": 3,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "n"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8103,
+            "interest": 0.7855,
+            "interest_rank": 2
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            28,
+            29
+          ],
+          "spans": [
+            {
+              "line": 28,
+              "text": "real g's"
+            },
+            {
+              "line": 29,
+              "text": "f peace"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: real g's / f peace",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.955,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8752,
+            "interest": 0.7232,
+            "interest_rank": 3
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            108,
+            109
+          ],
+          "spans": [
+            {
+              "line": 108,
+              "text": "style taker"
+            },
+            {
+              "line": 109,
+              "text": "a faker"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: style taker / a faker",
+          "evidence": {
+            "classification": "multisyllabic_perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": true,
+            "shared_orthographic_suffix": "aker"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.61,
+            "interest_rank": 4
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            111,
+            113
+          ],
+          "spans": [
+            {
+              "line": 111,
+              "text": "the paper"
+            },
+            {
+              "line": 113,
+              "text": "the caper"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: the paper / the caper",
+          "evidence": {
+            "classification": "multisyllabic_perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": true,
+            "shared_orthographic_suffix": "aper"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.61,
+            "interest_rank": 5
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            75,
+            76,
+            77
+          ],
+          "spans": [
+            {
+              "line": 75,
+              "text": "high"
+            },
+            {
+              "line": 76,
+              "text": "fly"
+            },
+            {
+              "line": 77,
+              "text": "die"
+            }
+          ],
+          "headline": "Exact rhyme chain across 3 line endings: die / fly / high",
+          "evidence": {
+            "tail": [
+              "AY1"
+            ],
+            "chain_length": 3,
+            "distinct_words": 3,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.51,
+            "interest_rank": 6
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            18,
+            19,
+            31
+          ],
+          "spans": [
+            {
+              "line": 18,
+              "text": "wife"
+            },
+            {
+              "line": 19,
+              "text": "life"
+            },
+            {
+              "line": 31,
+              "text": "life"
+            }
+          ],
+          "headline": "Exact rhyme chain across 3 line endings: life / wife",
+          "evidence": {
+            "tail": [
+              "AY1",
+              "F"
+            ],
+            "chain_length": 3,
+            "distinct_words": 2,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.44,
+            "interest_rank": 7
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            16,
+            17
+          ],
+          "spans": [
+            {
+              "line": 16,
+              "text": "claim"
+            },
+            {
+              "line": 17,
+              "text": "game"
+            }
+          ],
+          "headline": "Exact rhyme chain across 2 line endings: claim / game",
+          "evidence": {
+            "tail": [
+              "EY1",
+              "M"
+            ],
+            "chain_length": 2,
+            "distinct_words": 2,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.44,
+            "interest_rank": 8
+          }
+        }
+      ],
+      "track": "Hit \u2019em Up",
+      "artist": "2Pac",
+      "lrclib_id": 9886809,
+      "title_match_score": 1.0
+    },
+    {
+      "id": "2pac-me-against-the-world",
+      "line_count": 98,
+      "coverage": {
+        "known_word_rate": 0.9908256880733946,
+        "lexical_coverage": 0.9475753604193972,
+        "end_word_coverage": 0.9693877551020408,
+        "end_word_lexical_coverage": 0.8367346938775511,
+        "g2p_active": false,
+        "known_tokens": 756,
+        "lexical_tokens": 723,
+        "repaired_tokens": 33,
+        "g2p_predicted_tokens": 0,
+        "total_tokens": 763,
+        "analysis_confidence": "medium",
+        "unknown_words": [
+          "25",
+          "blurried",
+          "ever'day",
+          "homies",
+          "illin",
+          "klacka",
+          "pervin"
+        ]
+      },
+      "dimensions": {
+        "end_rhyme_density": {
+          "raw": 0.2,
+          "unit": "greedy_nonoverlapping_end_rhyme_links_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 17,
+          "raw_pair_events": 53
+        },
+        "end_rhyme_participation": {
+          "raw": 0.4588235294117647,
+          "unit": "fraction_of_lines_participating_in_end_rhyme",
+          "percentile": null,
+          "status": "experimental",
+          "participating_lines": 39
+        },
+        "end_rhyme_grouping": {
+          "raw": 3.25,
+          "unit": "mean_rhyme_group_size_in_lines",
+          "percentile": null,
+          "status": "experimental",
+          "max_group_size": 14,
+          "group_count": 12
+        },
+        "multisyllabic_rhyme": {
+          "raw": 1.6415094339622642,
+          "unit": "mean_correspondence_width_in_nuclei_over_end_rhyme_events",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 35,
+          "fraction_width_2plus": 0.660377358490566,
+          "fraction_width_3plus": 0.09433962264150944
+        },
+        "internal_rhyme_density": {
+          "raw": 0.9058823529411765,
+          "unit": "greedy_nonoverlapping_internal_rhyme_links_per_line",
+          "percentile": null,
+          "status": "not_ready",
+          "supporting_events": 77,
+          "raw_pair_events": 133
+        },
+        "sound_texture_density": {
+          "raw": 0.27058823529411763,
+          "unit": "end_assonance_or_consonance_events_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 23
+        },
+        "internal_sound_texture_density": {
+          "raw": 0.8235294117647058,
+          "unit": "internal_assonance_or_consonance_events_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 70
+        },
+        "slant_control": {
+          "raw": 0.8658925294117648,
+          "unit": "mean_uncalibrated_slant_strength",
+          "percentile": null,
+          "status": "uncalibrated",
+          "supporting_events": 51
+        },
+        "echo_cheapness": {
+          "raw": 0.18867924528301888,
+          "unit": "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 10
+        },
+        "structural_consistency": {
+          "raw": 0.6389857572401043,
+          "unit": "inverse_syllable_count_coefficient_of_variation",
+          "percentile": null,
+          "status": "lyric_only_metrical_consistency",
+          "mean_syllables": 10.142857142857142,
+          "syllable_stdev": 3.6617158908503704
+        },
+        "soundplay_density": {
+          "raw": null,
+          "unit": "validated_soundplay_events_per_line",
+          "percentile": null,
+          "status": "not_ready"
+        },
+        "semantic_bridge_density": {
+          "raw": null,
+          "unit": "validated_semantic_bridge_events_per_line",
+          "percentile": null,
+          "status": "not_ready"
+        }
+      },
+      "top_findings": [
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            12,
+            13
+          ],
+          "spans": [
+            {
+              "line": 12,
+              "text": "makin millions"
+            },
+            {
+              "line": 13,
+              "text": "abandoned buildings"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: makin millions / abandoned buildings",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.825725,
+            "correspondence_width": 4,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "s"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8041,
+            "interest": 0.8639,
+            "interest_rank": 1
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            73,
+            79
+          ],
+          "spans": [
+            {
+              "line": 73,
+              "text": "extra stressin"
+            },
+            {
+              "line": 79,
+              "text": "asks-es questions"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: extra stressin / asks-es questions",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.779475,
+            "correspondence_width": 4,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.7787,
+            "interest": 0.8569,
+            "interest_rank": 2
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            73,
+            77
+          ],
+          "spans": [
+            {
+              "line": 73,
+              "text": "extra stressin"
+            },
+            {
+              "line": 77,
+              "text": "without possessions"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: extra stressin / without possessions",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.775308,
+            "correspondence_width": 3,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.7764,
+            "interest": 0.7763,
+            "interest_rank": 3
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            77,
+            79
+          ],
+          "spans": [
+            {
+              "line": 77,
+              "text": "without possessions"
+            },
+            {
+              "line": 79,
+              "text": "asks-es questions"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: without possessions / asks-es questions",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.93875,
+            "correspondence_width": 3,
+            "morphological_echo": true,
+            "shared_orthographic_suffix": "ions"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8663,
+            "interest": 0.6808,
+            "interest_rank": 4
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            75,
+            79
+          ],
+          "spans": [
+            {
+              "line": 75,
+              "text": "this suppression"
+            },
+            {
+              "line": 79,
+              "text": "asks-es questions"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: this suppression / asks-es questions",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.895,
+            "correspondence_width": 3,
+            "morphological_echo": true,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8423,
+            "interest": 0.6742,
+            "interest_rank": 5
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            48,
+            49
+          ],
+          "spans": [
+            {
+              "line": 48,
+              "text": "thievin"
+            },
+            {
+              "line": 49,
+              "text": "grieving"
+            }
+          ],
+          "headline": "Exact rhyme chain across 2 line endings: grieving / thievin",
+          "evidence": {
+            "tail": [
+              "IY1",
+              "V",
+              "IH0",
+              "NG"
+            ],
+            "chain_length": 2,
+            "distinct_words": 2,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.58,
+            "interest_rank": 6
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            52,
+            53
+          ],
+          "spans": [
+            {
+              "line": 52,
+              "text": "workin"
+            },
+            {
+              "line": 53,
+              "text": "smirking"
+            }
+          ],
+          "headline": "Exact rhyme chain across 2 line endings: smirking / workin",
+          "evidence": {
+            "tail": [
+              "ER1",
+              "K",
+              "IH0",
+              "NG"
+            ],
+            "chain_length": 2,
+            "distinct_words": 2,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.58,
+            "interest_rank": 7
+          }
+        }
+      ],
+      "track": "Me Against The World",
+      "artist": "2Pac",
+      "lrclib_id": 10646979,
+      "title_match_score": 1.0
+    },
+    {
+      "id": "2pac-so-many-tears",
+      "line_count": 66,
+      "coverage": {
+        "known_word_rate": 0.9933774834437086,
+        "lexical_coverage": 0.9850993377483444,
+        "end_word_coverage": 1.0,
+        "end_word_lexical_coverage": 1.0,
+        "g2p_active": false,
+        "known_tokens": 600,
+        "lexical_tokens": 595,
+        "repaired_tokens": 5,
+        "g2p_predicted_tokens": 0,
+        "total_tokens": 604,
+        "analysis_confidence": "high",
+        "unknown_words": [
+          "drive-bys",
+          "homies",
+          "nigga",
+          "tatted"
+        ]
+      },
+      "dimensions": {
+        "end_rhyme_density": {
+          "raw": 0.29508196721311475,
+          "unit": "greedy_nonoverlapping_end_rhyme_links_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 18,
+          "raw_pair_events": 51
+        },
+        "end_rhyme_participation": {
+          "raw": 0.7704918032786885,
+          "unit": "fraction_of_lines_participating_in_end_rhyme",
+          "percentile": null,
+          "status": "experimental",
+          "participating_lines": 47
+        },
+        "end_rhyme_grouping": {
+          "raw": 3.9166666666666665,
+          "unit": "mean_rhyme_group_size_in_lines",
+          "percentile": null,
+          "status": "experimental",
+          "max_group_size": 9,
+          "group_count": 12
+        },
+        "multisyllabic_rhyme": {
+          "raw": 1.0784313725490196,
+          "unit": "mean_correspondence_width_in_nuclei_over_end_rhyme_events",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 14,
+          "fraction_width_2plus": 0.27450980392156865,
+          "fraction_width_3plus": 0.0
+        },
+        "internal_rhyme_density": {
+          "raw": 0.8524590163934426,
+          "unit": "greedy_nonoverlapping_internal_rhyme_links_per_line",
+          "percentile": null,
+          "status": "not_ready",
+          "supporting_events": 52,
+          "raw_pair_events": 75
+        },
+        "sound_texture_density": {
+          "raw": 0.8688524590163934,
+          "unit": "end_assonance_or_consonance_events_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 53
+        },
+        "internal_sound_texture_density": {
+          "raw": 1.2131147540983607,
+          "unit": "internal_assonance_or_consonance_events_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 74
+        },
+        "slant_control": {
+          "raw": 0.8531355555555555,
+          "unit": "mean_uncalibrated_slant_strength",
+          "percentile": null,
+          "status": "uncalibrated",
+          "supporting_events": 45
+        },
+        "echo_cheapness": {
+          "raw": 0.0,
+          "unit": "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 0
+        },
+        "structural_consistency": {
+          "raw": 0.7558028681242137,
+          "unit": "inverse_syllable_count_coefficient_of_variation",
+          "percentile": null,
+          "status": "lyric_only_metrical_consistency",
+          "mean_syllables": 11.5,
+          "syllable_stdev": 2.808267016571543
+        },
+        "soundplay_density": {
+          "raw": null,
+          "unit": "validated_soundplay_events_per_line",
+          "percentile": null,
+          "status": "not_ready"
+        },
+        "semantic_bridge_density": {
+          "raw": null,
+          "unit": "validated_semantic_bridge_events_per_line",
+          "percentile": null,
+          "status": "not_ready"
+        }
+      },
+      "top_findings": [
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            41,
+            47
+          ],
+          "spans": [
+            {
+              "line": 41,
+              "text": "near me"
+            },
+            {
+              "line": 47,
+              "text": "break free"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: near me / break free",
+          "evidence": {
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "e"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.73,
+            "interest_rank": 1
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            43,
+            44
+          ],
+          "spans": [
+            {
+              "line": 43,
+              "text": "nothing left"
+            },
+            {
+              "line": 44,
+              "text": "couldn't rest"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: nothing left / couldn't rest",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.94,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "t"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.867,
+            "interest": 0.721,
+            "interest_rank": 2
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            67,
+            69
+          ],
+          "spans": [
+            {
+              "line": 67,
+              "text": "getting crazy"
+            },
+            {
+              "line": 69,
+              "text": "wanting babies"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: getting crazy / wanting babies",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.9125,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8519,
+            "interest": 0.7169,
+            "interest_rank": 3
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            67,
+            70
+          ],
+          "spans": [
+            {
+              "line": 67,
+              "text": "getting crazy"
+            },
+            {
+              "line": 70,
+              "text": "always shady"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: getting crazy / always shady",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.905,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "y"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8478,
+            "interest": 0.7157,
+            "interest_rank": 4
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            22,
+            30
+          ],
+          "spans": [
+            {
+              "line": 22,
+              "text": "many tears"
+            },
+            {
+              "line": 30,
+              "text": "living well"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: many tears / living well",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.8775,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8326,
+            "interest": 0.7116,
+            "interest_rank": 5
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            32,
+            61,
+            62,
+            63
+          ],
+          "spans": [
+            {
+              "line": 32,
+              "text": "die"
+            },
+            {
+              "line": 61,
+              "text": "die"
+            },
+            {
+              "line": 62,
+              "text": "by"
+            },
+            {
+              "line": 63,
+              "text": "high"
+            }
+          ],
+          "headline": "Exact rhyme chain across 4 line endings: by / die / high",
+          "evidence": {
+            "tail": [
+              "AY1"
+            ],
+            "chain_length": 4,
+            "distinct_words": 3,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.51,
+            "interest_rank": 6
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            9,
+            10,
+            44
+          ],
+          "spans": [
+            {
+              "line": 9,
+              "text": "rest"
+            },
+            {
+              "line": 10,
+              "text": "chest"
+            },
+            {
+              "line": 44,
+              "text": "rest"
+            }
+          ],
+          "headline": "Exact rhyme chain across 3 line endings: chest / rest",
+          "evidence": {
+            "tail": [
+              "EH1",
+              "S",
+              "T"
+            ],
+            "chain_length": 3,
+            "distinct_words": 2,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.44,
+            "interest_rank": 7
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            49,
+            50,
+            65
+          ],
+          "spans": [
+            {
+              "line": 49,
+              "text": "flame"
+            },
+            {
+              "line": 50,
+              "text": "game"
+            },
+            {
+              "line": 65,
+              "text": "game"
+            }
+          ],
+          "headline": "Exact rhyme chain across 3 line endings: flame / game",
+          "evidence": {
+            "tail": [
+              "EY1",
+              "M"
+            ],
+            "chain_length": 3,
+            "distinct_words": 2,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.44,
+            "interest_rank": 8
+          }
+        }
+      ],
+      "track": "So Many Tears",
+      "artist": "2Pac",
+      "lrclib_id": 1916981,
+      "title_match_score": 1.0
+    },
+    {
+      "id": "2pac-ghetto-gospel",
+      "line_count": 59,
+      "coverage": {
+        "known_word_rate": 0.9957716701902748,
+        "lexical_coverage": 0.9894291754756871,
+        "end_word_coverage": 0.9830508474576272,
+        "end_word_lexical_coverage": 0.9830508474576272,
+        "g2p_active": false,
+        "known_tokens": 471,
+        "lexical_tokens": 468,
+        "repaired_tokens": 3,
+        "g2p_predicted_tokens": 0,
+        "total_tokens": 473,
+        "analysis_confidence": "high",
+        "unknown_words": [
+          "homies",
+          "remanence"
+        ]
+      },
+      "dimensions": {
+        "end_rhyme_density": {
+          "raw": 0.2857142857142857,
+          "unit": "greedy_nonoverlapping_end_rhyme_links_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 14,
+          "raw_pair_events": 19
+        },
+        "end_rhyme_participation": {
+          "raw": 0.6122448979591837,
+          "unit": "fraction_of_lines_participating_in_end_rhyme",
+          "percentile": null,
+          "status": "experimental",
+          "participating_lines": 30
+        },
+        "end_rhyme_grouping": {
+          "raw": 2.3076923076923075,
+          "unit": "mean_rhyme_group_size_in_lines",
+          "percentile": null,
+          "status": "experimental",
+          "max_group_size": 4,
+          "group_count": 13
+        },
+        "multisyllabic_rhyme": {
+          "raw": 1.3157894736842106,
+          "unit": "mean_correspondence_width_in_nuclei_over_end_rhyme_events",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 5,
+          "fraction_width_2plus": 0.2631578947368421,
+          "fraction_width_3plus": 0.10526315789473684
+        },
+        "internal_rhyme_density": {
+          "raw": 0.673469387755102,
+          "unit": "greedy_nonoverlapping_internal_rhyme_links_per_line",
+          "percentile": null,
+          "status": "not_ready",
+          "supporting_events": 33,
+          "raw_pair_events": 44
+        },
+        "sound_texture_density": {
+          "raw": 0.4489795918367347,
+          "unit": "end_assonance_or_consonance_events_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 22
+        },
+        "internal_sound_texture_density": {
+          "raw": 0.9795918367346939,
+          "unit": "internal_assonance_or_consonance_events_per_line",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 48
+        },
+        "slant_control": {
+          "raw": 0.8807686470588235,
+          "unit": "mean_uncalibrated_slant_strength",
+          "percentile": null,
+          "status": "uncalibrated",
+          "supporting_events": 17
+        },
+        "echo_cheapness": {
+          "raw": 0.0,
+          "unit": "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending",
+          "percentile": null,
+          "status": "experimental",
+          "supporting_events": 0
+        },
+        "structural_consistency": {
+          "raw": 0.661587000105653,
+          "unit": "inverse_syllable_count_coefficient_of_variation",
+          "percentile": null,
+          "status": "lyric_only_metrical_consistency",
+          "mean_syllables": 9.610169491525424,
+          "syllable_stdev": 3.252206287120251
+        },
+        "soundplay_density": {
+          "raw": null,
+          "unit": "validated_soundplay_events_per_line",
+          "percentile": null,
+          "status": "not_ready"
+        },
+        "semantic_bridge_density": {
+          "raw": null,
+          "unit": "validated_semantic_bridge_events_per_line",
+          "percentile": null,
+          "status": "not_ready"
+        }
+      },
+      "top_findings": [
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            47,
+            48
+          ],
+          "spans": [
+            {
+              "line": 47,
+              "text": "role model"
+            },
+            {
+              "line": 48,
+              "text": "own bottles"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: role model / own bottles",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.926667,
+            "correspondence_width": 3,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8597,
+            "interest": 0.799,
+            "interest_rank": 1
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            26,
+            27
+          ],
+          "spans": [
+            {
+              "line": 26,
+              "text": "we're human"
+            },
+            {
+              "line": 27,
+              "text": "it's ruined"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: we're human / it's ruined",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.915,
+            "correspondence_width": 3,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8533,
+            "interest": 0.7972,
+            "interest_rank": 2
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            43,
+            45
+          ],
+          "spans": [
+            {
+              "line": 43,
+              "text": "get discouraged"
+            },
+            {
+              "line": 45,
+              "text": "the courage"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: get discouraged / the courage",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.9125,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8519,
+            "interest": 0.7169,
+            "interest_rank": 3
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            8,
+            13
+          ],
+          "spans": [
+            {
+              "line": 8,
+              "text": "hood days"
+            },
+            {
+              "line": 13,
+              "text": "things change"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: hood days / things change",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.865,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8257,
+            "interest": 0.7097,
+            "interest_rank": 4
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            9,
+            13
+          ],
+          "spans": [
+            {
+              "line": 9,
+              "text": "good days"
+            },
+            {
+              "line": 13,
+              "text": "things change"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: good days / things change",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.865,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8257,
+            "interest": 0.7097,
+            "interest_rank": 5
+          }
+        },
+        {
+          "type": "exact_rhyme_chain",
+          "lines": [
+            49,
+            50,
+            51
+          ],
+          "spans": [
+            {
+              "line": 49,
+              "text": "one"
+            },
+            {
+              "line": 50,
+              "text": "done"
+            },
+            {
+              "line": 51,
+              "text": "one"
+            }
+          ],
+          "headline": "Exact rhyme chain across 3 line endings: done / one",
+          "evidence": {
+            "tail": [
+              "AH1",
+              "N"
+            ],
+            "chain_length": 3,
+            "distinct_words": 2,
+            "classification": "exact_tail_chain"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.44,
+            "interest_rank": 6
+          }
+        }
+      ],
+      "track": "Ghetto Gospel",
+      "artist": "2Pac",
+      "lrclib_id": 2527936,
       "title_match_score": 1.0
     }
   ]

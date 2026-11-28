@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 import statistics
 
 from .lexicon import PronunciationLexicon
@@ -198,6 +199,19 @@ def _suffix_has_real_stems(a: str, b: str, suffix: str) -> bool:
     return len(stem_a) >= 2 and len(stem_b) >= 2
 
 
+def _strip_trailing_parentheticals(line: str) -> str:
+    """Remove trailing parenthesized groups (backing vocals, adlibs) so line
+    endings reflect the lead vocal. The text is kept intact everywhere for
+    display; only ending extraction uses this. If stripping would remove the
+    whole line, the line is left unchanged."""
+    stripped = line
+    while True:
+        shorter = re.sub(r"\s*\([^()]*\)\s*$", "", stripped)
+        if shorter == stripped or not shorter.strip():
+            return stripped
+        stripped = shorter
+
+
 def _line_report(line: str, index: int, resolver: PronunciationResolver) -> dict:
     result = resolver.pronounce(line)
     tokens = []
@@ -228,16 +242,26 @@ def _line_report(line: str, index: int, resolver: PronunciationResolver) -> dict
                 ],
             }
         )
-    tail = rhyme_tail(tuple(phonemes)) if phonemes and tokens and tokens[-1]["known"] else None
+    # LRCLIB-style transcriptions put backing vocals and adlibs in trailing
+    # parentheses. They are sung, but they are not the line's ending for rhyme
+    # purposes: treating them as endings both hides the real end rhyme and
+    # manufactures junk chains on melodic syllables like ooh and ah.
+    ending_text = _strip_trailing_parentheticals(line)
+    end_tokens = [token for token in tokens if token["start"] < len(ending_text)] or tokens
+    end_words = [token["normalized"] for token in end_tokens]
+    end_phonemes = [phoneme for token in end_tokens for phoneme in token["phonemes"]]
+    tail = rhyme_tail(tuple(end_phonemes)) if end_phonemes and end_tokens and end_tokens[-1]["known"] else None
     words = [token["normalized"] for token in tokens]
     return {
         "index": index,
         "text": line,
         "tokens": tokens,
         "words": words,
+        "end_words": end_words,
+        "end_token_known": bool(end_tokens and end_tokens[-1]["known"]),
         "syllables": syllables,
         "phonemes": phonemes,
-        "end_word": words[-1] if words else None,
+        "end_word": end_words[-1] if end_words else None,
         "end_tail": list(tail.phonemes) if tail else [],
         "end_tail_key": list(tail.key) if tail else [],
     }
@@ -252,7 +276,8 @@ def _shared_terminal_frame_length(text_a: str, text_b: str) -> int:
     """
 
     def words(text: str) -> list[str]:
-        return [token.strip(".,!?;:\"()'\"") for token in text.lower().split() if token.strip(".,!?;:\"()'\"")]
+        text = _strip_trailing_parentheticals(text.lower())
+        return [token.strip(".,!?;:\"()'\"") for token in text.split() if token.strip(".,!?;:\"()'\"")]
 
     wa, wb = words(text_a), words(text_b)
     length = 0
@@ -331,16 +356,16 @@ def analyze_rhymes(lyrics: str, resolver: PronunciationResolver | None = None, m
         seen_line_text.add(key)
         active_lines.append(line)
 
+    lines_by_index = {line["index"]: line for line in lines}
     end_units = []
     for line in active_lines:
         # A line whose final word is unresolved cannot end-rhyme: its tail is
         # unknown. Building units anyway would silently score the previous
         # word's tail in two-word endings.
-        end_token = line["tokens"][-1] if line["tokens"] else None
-        if line["end_word"] and end_token and end_token["known"]:
+        if line["end_word"] and line["end_token_known"]:
             end_units.append({"line": line["index"], "span": line["end_word"], "phrase": line["end_word"], "kind": "line_end"})
-            if len(line["words"]) >= 2:
-                phrase = " ".join(line["words"][-2:])
+            if len(line["end_words"]) >= 2:
+                phrase = " ".join(line["end_words"][-2:])
                 end_units.append({"line": line["index"], "span": phrase, "phrase": phrase, "kind": "line_end_two_word"})
 
     rhyme_pairs = []
@@ -348,7 +373,7 @@ def analyze_rhymes(lyrics: str, resolver: PronunciationResolver | None = None, m
         for b in end_units[i + 1 :]:
             if a["line"] == b["line"] or a["kind"] != b["kind"] or (end_window is not None and abs(a["line"] - b["line"]) > end_window):
                 continue
-            if _shared_terminal_frame_length(lines[a["line"]]["text"], lines[b["line"]]["text"]) >= 2:
+            if _shared_terminal_frame_length(lines_by_index[a["line"]]["text"], lines_by_index[b["line"]]["text"]) >= 2:
                 continue
             pair = _rhyme_pair(a, b, "end", resolver)
             if pair and pair["rhyme_strength"] >= min_strength and not pair["trivial_inflectional_echo"]:
