@@ -1,0 +1,995 @@
+{
+  "labeling_instructions": "For each pair, label is_rhyme yes/no/marginal as a performer would use it, plus perceived width in syllables. Do not consult the scoring key until labeling is complete.",
+  "pairs": [
+    {
+      "pair_id": "rl001",
+      "song": "2pac-california-love",
+      "scope": "end",
+      "span_a": "strong ball",
+      "span_b": "other crews",
+      "text_a": "Where cowards die and the strong ball",
+      "text_b": "Flossin' but have caution, we collide with other crews"
+    },
+    {
+      "pair_id": "rl002",
+      "song": "2pac-brenda-s-got-a-baby",
+      "scope": "end",
+      "span_a": "her moms",
+      "span_b": "his arms",
+      "text_a": "Now Brenda really never knew her moms",
+      "text_b": "And her dad was a junkie, puttin' death into his arms"
+    },
+    {
+      "pair_id": "rl003",
+      "song": "2pac-i-get-around",
+      "scope": "end",
+      "span_a": "wrong guy",
+      "span_b": "too fly",
+      "text_a": "You picked the wrong guy",
+      "text_b": "Baby if you're too fly"
+    },
+    {
+      "pair_id": "rl004",
+      "song": "2pac-brenda-s-got-a-baby",
+      "scope": "end",
+      "span_a": "to keep",
+      "span_b": "trash heap",
+      "text_a": "She didn't know what to throw away and what to keep",
+      "text_b": "She wrapped the baby up and threw him in a trash heap"
+    },
+    {
+      "pair_id": "rl005",
+      "song": "2pac-california-love",
+      "scope": "end",
+      "span_a": "no man",
+      "span_b": "back down",
+      "text_a": "It's Westside, so you know the Row won't bow down to no man",
+      "text_b": "From Oakland to Sac-town, the Bay Area and back down"
+    },
+    {
+      "pair_id": "rl006",
+      "song": "2pac-me-against-the-world",
+      "scope": "end",
+      "span_a": "i'm dreamin",
+      "span_b": "with thievin",
+      "text_a": "Pictures of my birth on this Earth is what I'm dreamin'",
+      "text_b": "I'm seein' mo' reasons for me to proceed with thievin'"
+    },
+    {
+      "pair_id": "rl007",
+      "song": "2pac-hail-mary",
+      "scope": "end",
+      "span_a": "you on",
+      "span_b": "til dawn",
+      "text_a": "Needin' work, and I ain't the nigga to put you on",
+      "text_b": "When I was broke, I had to hustle 'til dawn"
+    },
+    {
+      "pair_id": "rl008",
+      "song": "2pac-hit-em-up",
+      "scope": "end",
+      "span_a": "and dropped",
+      "span_b": "and locked",
+      "text_a": "And your pop stars popped and get mopped and dropped",
+      "text_b": "All your fake-ass East Coast props brainstormed and locked"
+    },
+    {
+      "pair_id": "rl009",
+      "song": "2pac-california-love",
+      "scope": "end",
+      "span_a": "it baby",
+      "span_b": "california dreamin",
+      "text_a": "Shake it, shake it, baby",
+      "text_b": "Out on bail, fresh out of jail, California dreamin'"
+    },
+    {
+      "pair_id": "rl010",
+      "song": "2pac-life-goes-on",
+      "scope": "end",
+      "span_a": "ya gone",
+      "span_b": "goes on",
+      "text_a": "Thinking I don't wanna die all alone, but now ya gone",
+      "text_b": "'Cause life goes on"
+    },
+    {
+      "pair_id": "rl011",
+      "song": "2pac-so-many-tears",
+      "scope": "end",
+      "span_a": "the sun",
+      "span_b": "i come",
+      "text_a": "Will I survive 'til the mornin' to see the sun",
+      "text_b": "Please Lord forgive me for my sins, 'cause here I come"
+    },
+    {
+      "pair_id": "rl012",
+      "song": "2pac-i-get-around",
+      "scope": "end",
+      "span_a": "i dip",
+      "span_b": "don't slip",
+      "text_a": "Fingertips on the hips as I dip",
+      "text_b": "Gotta get a tight grip, don't slip"
+    },
+    {
+      "pair_id": "rl013",
+      "song": "2pac-california-love",
+      "scope": "end",
+      "span_a": "and die",
+      "span_b": "that's right",
+      "text_a": "Only in Cali where we riot, not rally, to live and die",
+      "text_b": "In LA, we wearin' Chucks, not Ballys (yeah, that's right)"
+    },
+    {
+      "pair_id": "rl014",
+      "song": "2pac-ghetto-gospel",
+      "scope": "end",
+      "span_a": "it's ruined",
+      "span_b": "ghetto gospel",
+      "text_a": "I hope we see the light before it's ruined",
+      "text_b": "(Ghetto gospel)"
+    },
+    {
+      "pair_id": "rl015",
+      "song": "2pac-ghetto-gospel",
+      "scope": "end",
+      "span_a": "and done",
+      "span_b": "a blunt",
+      "text_a": "And when it's said and done",
+      "text_b": "But am I less holy, 'cause I chose to puff a blunt"
+    },
+    {
+      "pair_id": "rl016",
+      "song": "2pac-dear-mama",
+      "scope": "end",
+      "span_a": "the streets",
+      "span_b": "little kids",
+      "text_a": "17 years old, kicked out on the streets",
+      "text_b": "We was poorer than the other little kids"
+    },
+    {
+      "pair_id": "rl017",
+      "song": "2pac-life-goes-on",
+      "scope": "end",
+      "span_a": "goes on",
+      "span_b": "my jaws",
+      "text_a": "M n\u2014, we the last ones left, but life goes on",
+      "text_b": "As I bail through the empty halls, breath stinkin' in my jaws"
+    },
+    {
+      "pair_id": "rl018",
+      "song": "2pac-changes",
+      "scope": "end",
+      "span_a": "makin changes",
+      "span_b": "distant strangers",
+      "text_a": "We gotta start makin' changes",
+      "text_b": "Learn to see me as a brother instead of two distant strangers"
+    },
+    {
+      "pair_id": "rl019",
+      "song": "2pac-me-against-the-world",
+      "scope": "end",
+      "span_a": "they're illin",
+      "span_b": "cap peelin",
+      "text_a": "Can't reach the children 'cause they're illin'",
+      "text_b": "Addicted to killin' and the appeal from the cap peelin'"
+    },
+    {
+      "pair_id": "rl020",
+      "song": "2pac-california-love",
+      "scope": "end",
+      "span_a": "wild west",
+      "span_b": "your chest",
+      "text_a": "Now let me welcome everybody to the Wild Wild West",
+      "text_b": "The track hits your eardrum like a slug to your chest"
+    },
+    {
+      "pair_id": "rl021",
+      "song": "2pac-trapped",
+      "scope": "end",
+      "span_a": "laid back",
+      "span_b": "attack jack",
+      "text_a": "Work me like a slave while they laid back",
+      "text_b": "I can't hold back, it's time to attack jack"
+    },
+    {
+      "pair_id": "rl022",
+      "song": "2pac-ambitionz-az-a-ridah",
+      "scope": "end",
+      "span_a": "said so",
+      "span_b": "death row",
+      "text_a": "Now it's on and it's on because I said so",
+      "text_b": "Can't trust a bitch in the business so I got with Death Row"
+    },
+    {
+      "pair_id": "rl023",
+      "song": "2pac-ambitionz-az-a-ridah",
+      "scope": "end",
+      "span_a": "to rise",
+      "span_b": "the 9",
+      "text_a": "It was my only wish to rise",
+      "text_b": "When it's time to ride, I was the first off this side, give me the 9"
+    },
+    {
+      "pair_id": "rl024",
+      "song": "2pac-changes",
+      "scope": "end",
+      "span_a": "huey said",
+      "span_b": "huey's dead",
+      "text_a": "It's time to fight back that's what Huey said",
+      "text_b": "Two shots in the dark, now Huey's dead"
+    },
+    {
+      "pair_id": "rl025",
+      "song": "2pac-dear-mama",
+      "scope": "end",
+      "span_a": "you did",
+      "span_b": "i feel",
+      "text_a": "To keep me happy there's no limit to the things you did",
+      "text_b": "There are no words that can express how I feel"
+    },
+    {
+      "pair_id": "rl026",
+      "song": "2pac-so-many-tears",
+      "scope": "end",
+      "span_a": "my chest",
+      "span_b": "he's deceased",
+      "text_a": "Until I got that Thug Life tatted on my chest",
+      "text_b": "No longer with us, he's deceased"
+    },
+    {
+      "pair_id": "rl027",
+      "song": "2pac-me-against-the-world",
+      "scope": "end",
+      "span_a": "that",
+      "span_b": "it",
+      "text_a": "Through every dark night, there's a bright day after that",
+      "text_b": "Keep your head up, and handle it"
+    },
+    {
+      "pair_id": "rl028",
+      "song": "2pac-california-love",
+      "scope": "end",
+      "span_a": "hemp be",
+      "span_b": "servin fiends",
+      "text_a": "We in that sunshine state where the bomb-ass hemp be",
+      "text_b": "Lean mean money-making-machines servin' fiends"
+    },
+    {
+      "pair_id": "rl029",
+      "song": "2pac-hail-mary",
+      "scope": "end",
+      "span_a": "gotta take",
+      "span_b": "the gate",
+      "text_a": "To this shit I don't got be the shit I gotta take",
+      "text_b": "Dealin' with fate, hopin' God don't close the gate"
+    },
+    {
+      "pair_id": "rl030",
+      "song": "2pac-life-goes-on",
+      "scope": "end",
+      "span_a": "incoming call",
+      "span_b": "you recall",
+      "text_a": "Ring, ring, ring, quiet y'all, incoming call",
+      "text_b": "We used to do them as adolescents, do you recall?"
+    },
+    {
+      "pair_id": "rl031",
+      "song": "2pac-changes",
+      "scope": "end",
+      "span_a": "it is",
+      "span_b": "for us",
+      "text_a": "But things changed, that's the way it is",
+      "text_b": "That's just the way it is (that's just the way it is for us)"
+    },
+    {
+      "pair_id": "rl032",
+      "song": "2pac-i-get-around",
+      "scope": "end",
+      "span_a": "don't matter",
+      "span_b": "the ladder",
+      "text_a": "You ask why, it don't matter",
+      "text_b": "Now everybodys looking for the ladder"
+    },
+    {
+      "pair_id": "rl033",
+      "song": "2pac-trapped",
+      "scope": "end",
+      "span_a": "in silence",
+      "span_b": "of tyrants",
+      "text_a": "All we know is violence, do the job in silence",
+      "text_b": "Walk the city streets like a rat pack of tyrants"
+    },
+    {
+      "pair_id": "rl034",
+      "song": "2pac-california-love",
+      "scope": "end",
+      "span_a": "back down",
+      "span_b": "that's right",
+      "text_a": "From Oakland to Sac-town, the Bay Area and back down",
+      "text_b": "In the city of good ol' Watts (that's right)"
+    },
+    {
+      "pair_id": "rl035",
+      "song": "2pac-me-against-the-world",
+      "scope": "end",
+      "span_a": "oh ah-ah",
+      "span_b": "world oh-hah",
+      "text_a": "It's just me against the world baby (oh, ah-ah)",
+      "text_b": "It's just me against the world (oh-hah)"
+    },
+    {
+      "pair_id": "rl036",
+      "song": "2pac-hit-em-up",
+      "scope": "end",
+      "span_a": "your knot",
+      "span_b": "and dropped",
+      "text_a": "With a 15-shot cocked Glock to your knot",
+      "text_b": "And your pop stars popped and get mopped and dropped"
+    },
+    {
+      "pair_id": "rl037",
+      "song": "2pac-trapped",
+      "scope": "end",
+      "span_a": "the phone",
+      "span_b": "gat again",
+      "text_a": "Can't use the phone",
+      "text_b": "Ain't scared to use my gat again"
+    },
+    {
+      "pair_id": "rl038",
+      "song": "2pac-ghetto-gospel",
+      "scope": "end",
+      "span_a": "get discouraged",
+      "span_b": "role model",
+      "text_a": "Even now I get discouraged",
+      "text_b": "I refuse to be a role model"
+    },
+    {
+      "pair_id": "rl039",
+      "song": "2pac-so-many-tears",
+      "scope": "end",
+      "span_a": "getting crazy",
+      "span_b": "wanting babies",
+      "text_a": "See this Tanqueray influenced me to getting crazy",
+      "text_b": "Disillusioned lately, I've been really wanting babies"
+    },
+    {
+      "pair_id": "rl040",
+      "song": "2pac-hit-em-up",
+      "scope": "end",
+      "span_a": "your jewels",
+      "span_b": "the rules",
+      "text_a": "We keep on comin' while we runnin' for your jewels",
+      "text_b": "Steady gunnin', keep on bustin' at them fools, you know the rules"
+    },
+    {
+      "pair_id": "rl041",
+      "song": "2pac-life-goes-on",
+      "scope": "end",
+      "span_a": "you're gone",
+      "span_b": "goes on",
+      "text_a": "And brothers, miss ya while you're gone",
+      "text_b": "Life goes on"
+    },
+    {
+      "pair_id": "rl042",
+      "song": "2pac-california-love",
+      "scope": "end",
+      "span_a": "shake it",
+      "span_b": "that's right",
+      "text_a": "Shake it, shake it, shake it, shake it",
+      "text_b": "In LA, we wearin' Chucks, not Ballys (yeah, that's right)"
+    },
+    {
+      "pair_id": "rl043",
+      "song": "2pac-california-love",
+      "scope": "end",
+      "span_a": "we do",
+      "span_b": "other crews",
+      "text_a": "Dressed in Locs and Khaki suits, and ride is what we do",
+      "text_b": "Flossin' but have caution, we collide with other crews"
+    },
+    {
+      "pair_id": "rl044",
+      "song": "2pac-ambitionz-az-a-ridah",
+      "scope": "end",
+      "span_a": "bitches bleed",
+      "span_b": "made it",
+      "text_a": "Sure as some bitches bleed",
+      "text_b": "At the time I contemplate the way that God made it"
+    },
+    {
+      "pair_id": "rl045",
+      "song": "2pac-so-many-tears",
+      "scope": "end",
+      "span_a": "to rest",
+      "span_b": "he's deceased",
+      "text_a": "Inside my mind, couldn't find a place to rest",
+      "text_b": "No longer with us, he's deceased"
+    },
+    {
+      "pair_id": "rl046",
+      "song": "2pac-changes",
+      "scope": "end",
+      "span_a": "as kids",
+      "span_b": "it is",
+      "text_a": "I'd love to go back to when we played as kids",
+      "text_b": "But things changed, that's the way it is"
+    },
+    {
+      "pair_id": "rl047",
+      "song": "2pac-hail-mary",
+      "scope": "end",
+      "span_a": "follow me",
+      "span_b": "quick see",
+      "text_a": "(Do you wanna ride or die?) Follow me!",
+      "text_b": "Hail Mary, nigga, run quick, see"
+    },
+    {
+      "pair_id": "rl048",
+      "song": "2pac-hail-mary",
+      "scope": "end",
+      "span_a": "sellin drugs",
+      "span_b": "as thugs",
+      "text_a": "Just me and you on a one-way trip to prison, sellin' drugs",
+      "text_b": "We all wrapped up in this livin', life as thugs"
+    },
+    {
+      "pair_id": "rl049",
+      "song": "2pac-ghetto-gospel",
+      "scope": "end",
+      "span_a": "it sad",
+      "span_b": "all back",
+      "text_a": "Tell me, do you see that old lady, ain't it sad?",
+      "text_b": "Wonder, if they take it all back"
+    },
+    {
+      "pair_id": "rl050",
+      "song": "2pac-hit-em-up",
+      "scope": "end",
+      "span_a": "mouths open",
+      "span_b": "clouds hopin",
+      "text_a": "With your mouths open",
+      "text_b": "Tryna come up off of me, you in the clouds hopin'"
+    },
+    {
+      "pair_id": "rl051",
+      "song": "2pac-california-love",
+      "scope": "end",
+      "span_a": "throw grams",
+      "span_b": "slow jam",
+      "text_a": "Famous because we throw grams",
+      "text_b": "Bumpin' and grindin' like a slow jam"
+    },
+    {
+      "pair_id": "rl052",
+      "song": "2pac-trapped",
+      "scope": "end",
+      "span_a": "cuffed up",
+      "span_b": "get em",
+      "text_a": "Cuffed up",
+      "text_b": "And when I get 'em"
+    },
+    {
+      "pair_id": "rl053",
+      "song": "2pac-keep-ya-head-up",
+      "scope": "end",
+      "span_a": "they own",
+      "span_b": "all alone",
+      "text_a": "And uh, to all the ladies havin' babies on they own",
+      "text_b": "I know it's kinda rough and you're feelin' all alone"
+    },
+    {
+      "pair_id": "rl054",
+      "song": "2pac-hit-em-up",
+      "scope": "end",
+      "span_a": "what's up",
+      "span_b": "i rip",
+      "text_a": "Come on, come on (What's up)",
+      "text_b": "Plus, Puffy tryna see me, weak hearts I rip"
+    },
+    {
+      "pair_id": "rl055",
+      "song": "2pac-ambitionz-az-a-ridah",
+      "scope": "end",
+      "span_a": "me bleed",
+      "span_b": "for it",
+      "text_a": "I'd rather die before they capture me, watch me bleed",
+      "text_b": "Thuggin' for life, and if you right, then nigga die for it"
+    },
+    {
+      "pair_id": "rl056",
+      "song": "2pac-i-get-around",
+      "scope": "end",
+      "span_a": "don't slip",
+      "span_b": "her lips",
+      "text_a": "Gotta get a tight grip, don't slip",
+      "text_b": "I love the way she licks her lips"
+    },
+    {
+      "pair_id": "rl057",
+      "song": "2pac-brenda-s-got-a-baby",
+      "scope": "end",
+      "span_a": "heap bawlin",
+      "span_b": "her callin",
+      "text_a": "Now the baby's in the trash heap, bawlin'",
+      "text_b": "Mama can't help her, but it hurts to hear her callin'"
+    },
+    {
+      "pair_id": "rl058",
+      "song": "2pac-ambitionz-az-a-ridah",
+      "scope": "end",
+      "span_a": "to kill",
+      "span_b": "me bleed",
+      "text_a": "That's what they screamin' as they drill me, but I'm hard to kill",
+      "text_b": "I'd rather die before they capture me, watch me bleed"
+    },
+    {
+      "pair_id": "rl059",
+      "song": "2pac-trapped",
+      "scope": "end",
+      "span_a": "at all",
+      "span_b": "gotta fall",
+      "text_a": "Didn't do a thing at all",
+      "text_b": "I'm tellin' you, one day these suckers gotta fall"
+    },
+    {
+      "pair_id": "rl060",
+      "song": "2pac-brenda-s-got-a-baby",
+      "scope": "end",
+      "span_a": "lose pay",
+      "span_b": "can't complain",
+      "text_a": "Mama say \"You makin' me lose pay",
+      "text_b": "It's payin' the rent, so she really can't complain"
+    },
+    {
+      "pair_id": "rl061",
+      "song": "2pac-i-get-around",
+      "scope": "end",
+      "span_a": "and round",
+      "span_b": "come around",
+      "text_a": "(Round and round)",
+      "text_b": "When we come around"
+    },
+    {
+      "pair_id": "rl062",
+      "song": "2pac-hit-em-up",
+      "scope": "end",
+      "span_a": "your knot",
+      "span_b": "and locked",
+      "text_a": "With a 15-shot cocked Glock to your knot",
+      "text_b": "All your fake-ass East Coast props brainstormed and locked"
+    },
+    {
+      "pair_id": "rl063",
+      "song": "2pac-california-love",
+      "scope": "end",
+      "span_a": "of la",
+      "span_b": "ol watts",
+      "text_a": "In the city of LA",
+      "text_b": "In the city of good ol' Watts"
+    },
+    {
+      "pair_id": "rl064",
+      "song": "2pac-ghetto-gospel",
+      "scope": "end",
+      "span_a": "every one",
+      "span_b": "don't stress",
+      "text_a": "I made mistakes, but learn from every one",
+      "text_b": "If I upset you don't stress"
+    },
+    {
+      "pair_id": "rl065",
+      "song": "2pac-ghetto-gospel",
+      "scope": "end",
+      "span_a": "don't stress",
+      "span_b": "me yet",
+      "text_a": "If I upset you don't stress",
+      "text_b": "Never forget that God isn't finished with me yet"
+    },
+    {
+      "pair_id": "rl066",
+      "song": "2pac-ghetto-gospel",
+      "scope": "end",
+      "span_a": "hood days",
+      "span_b": "things change",
+      "text_a": "If I could recollect before my hood days",
+      "text_b": "And nowadays things change"
+    },
+    {
+      "pair_id": "rl067",
+      "song": "2pac-i-get-around",
+      "scope": "end",
+      "span_a": "and round",
+      "span_b": "get around",
+      "text_a": "(Round and round)",
+      "text_b": "I get around"
+    },
+    {
+      "pair_id": "rl068",
+      "song": "2pac-changes",
+      "scope": "end",
+      "span_a": "bust this",
+      "span_b": "it is",
+      "text_a": "I don't trust this, when they try to rush I bust this",
+      "text_b": "Rat-a-tat-tat-tat-tat, that's the way it is"
+    },
+    {
+      "pair_id": "rl069",
+      "song": "2pac-hit-em-up",
+      "scope": "end",
+      "span_a": "em up",
+      "span_b": "say what",
+      "text_a": "I push packages every hour, I hit 'em up!",
+      "text_b": "Nigga, say what?"
+    },
+    {
+      "pair_id": "rl070",
+      "song": "2pac-california-love",
+      "scope": "end",
+      "span_a": "california dreamin",
+      "span_b": "hoochies screamin",
+      "text_a": "Out on bail, fresh out of jail, California dreamin'",
+      "text_b": "Soon as I step on the scene, I'm hearin' hoochies screamin'"
+    },
+    {
+      "pair_id": "rl071",
+      "song": "2pac-hail-mary",
+      "scope": "end",
+      "span_a": "ain't scared",
+      "span_b": "ain't there",
+      "text_a": "Hell, 'til I reach Hell, I ain't scared",
+      "text_b": "Mama checkin' in my bedroom, I ain't there"
+    },
+    {
+      "pair_id": "rl072",
+      "song": "2pac-so-many-tears",
+      "scope": "end",
+      "span_a": "kids die",
+      "span_b": "walk by",
+      "text_a": "Seen drive-bys takin' lives, little kids die",
+      "text_b": "Wonder why as I walk by"
+    },
+    {
+      "pair_id": "rl073",
+      "song": "2pac-hail-mary",
+      "scope": "end",
+      "span_a": "paragraphs unloaded",
+      "span_b": "bein quoted",
+      "text_a": "Picture paragraphs unloaded",
+      "text_b": "Wise words bein' quoted"
+    },
+    {
+      "pair_id": "rl074",
+      "song": "2pac-california-love",
+      "scope": "end",
+      "span_a": "hemp be",
+      "span_b": "watch me",
+      "text_a": "We in that sunshine state where the bomb-ass hemp be",
+      "text_b": "Now it's '95 and they clock me and watch me"
+    },
+    {
+      "pair_id": "rl075",
+      "song": "2pac-ghetto-gospel",
+      "scope": "end",
+      "span_a": "to em",
+      "span_b": "good men",
+      "text_a": "I stop and stare at the younger my heart goes to 'em",
+      "text_b": "'Cause any day they'll push the button and all good men"
+    },
+    {
+      "pair_id": "rl076",
+      "song": "2pac-changes",
+      "scope": "end",
+      "span_a": "ain't cool",
+      "span_b": "no fool",
+      "text_a": "That's the sound of my tool, you say it ain't cool?",
+      "text_b": "My mama didn't raise no fool"
+    },
+    {
+      "pair_id": "rl077",
+      "song": "2pac-me-against-the-world",
+      "scope": "end",
+      "span_a": "this suppression",
+      "span_b": "your essence",
+      "text_a": "When will I finally get to rest? Through this suppression",
+      "text_b": "Don't ever change, keep your essence"
+    },
+    {
+      "pair_id": "rl078",
+      "song": "2pac-life-goes-on",
+      "scope": "end",
+      "span_a": "we mourn",
+      "span_b": "goes on",
+      "text_a": "You left your n\u2014 on his own, how long we mourn?",
+      "text_b": "Life goes on"
+    },
+    {
+      "pair_id": "rl079",
+      "song": "2pac-brenda-s-got-a-baby",
+      "scope": "end",
+      "span_a": "every day",
+      "span_b": "can't complain",
+      "text_a": "There's social workers here every day\"",
+      "text_b": "It's payin' the rent, so she really can't complain"
+    },
+    {
+      "pair_id": "rl080",
+      "song": "2pac-california-love",
+      "scope": "end",
+      "span_a": "servin fiends",
+      "span_b": "watch me",
+      "text_a": "Lean mean money-making-machines servin' fiends",
+      "text_b": "Now it's '95 and they clock me and watch me"
+    },
+    {
+      "pair_id": "rl081",
+      "song": "2pac-trapped",
+      "scope": "end",
+      "span_a": "prison cell",
+      "span_b": "living hell",
+      "text_a": "Live my life in a prison cell?",
+      "text_b": "I'd rather die than be trapped in a living hell"
+    },
+    {
+      "pair_id": "rl082",
+      "song": "2pac-hit-em-up",
+      "scope": "end",
+      "span_a": "you claim",
+      "span_b": "with game",
+      "text_a": "First off, f- and the clique you claim",
+      "text_b": "Westside when we ride, come equipped with game"
+    },
+    {
+      "pair_id": "rl083",
+      "song": "2pac-changes",
+      "scope": "end",
+      "span_a": "we live",
+      "span_b": "to survive",
+      "text_a": "Let's change the way we eat, let's change the way we live",
+      "text_b": "So it's on us to do what we gotta do, to survive"
+    },
+    {
+      "pair_id": "rl084",
+      "song": "2pac-ghetto-gospel",
+      "scope": "end",
+      "span_a": "looks dreary",
+      "span_b": "it clearly",
+      "text_a": "Told 'em they could get teary the world looks dreary",
+      "text_b": "When you wipe your eyes see it clearly"
+    },
+    {
+      "pair_id": "rl085",
+      "song": "2pac-ghetto-gospel",
+      "scope": "end",
+      "span_a": "better one",
+      "span_b": "don't stress",
+      "text_a": "I bet this brother be a better one",
+      "text_b": "If I upset you don't stress"
+    },
+    {
+      "pair_id": "rl086",
+      "song": "2pac-brenda-s-got-a-baby",
+      "scope": "end",
+      "span_a": "a baby",
+      "span_b": "brenda's family",
+      "text_a": "Brenda's got a baby",
+      "text_b": "\"That's not our problem, that's up to Brenda's family\""
+    },
+    {
+      "pair_id": "rl087",
+      "song": "2pac-ghetto-gospel",
+      "scope": "end",
+      "span_a": "good days",
+      "span_b": "things change",
+      "text_a": "I'd sit and remanence thinkin' of bliss of the good days",
+      "text_b": "And nowadays things change"
+    },
+    {
+      "pair_id": "rl088",
+      "song": "2pac-brenda-s-got-a-baby",
+      "scope": "end",
+      "span_a": "her family",
+      "span_b": "a baby",
+      "text_a": "She tried to hide her pregnancy, from her family",
+      "text_b": "She's twelve years old and she's havin' a baby"
+    },
+    {
+      "pair_id": "rl089",
+      "song": "2pac-ghetto-gospel",
+      "scope": "end",
+      "span_a": "and done",
+      "span_b": "don't stress",
+      "text_a": "And when it's said and done",
+      "text_b": "If I upset you don't stress"
+    },
+    {
+      "pair_id": "rl090",
+      "song": "2pac-california-love",
+      "scope": "end",
+      "span_a": "them greens",
+      "span_b": "watch me",
+      "text_a": "And pimps be on a mission for them greens",
+      "text_b": "Now it's '95 and they clock me and watch me"
+    },
+    {
+      "pair_id": "rl091",
+      "song": "2pac-hail-mary",
+      "scope": "end",
+      "span_a": "this shit",
+      "span_b": "a nut",
+      "text_a": "Some say the game is all corrupt and fucked in this shit",
+      "text_b": "Plus, Mama told me never stop until I bust a nut"
+    },
+    {
+      "pair_id": "rl092",
+      "song": "2pac-hail-mary",
+      "scope": "end",
+      "span_a": "with me",
+      "span_b": "quick see",
+      "text_a": "Come with me!",
+      "text_b": "Hail Mary, nigga, run quick, see"
+    },
+    {
+      "pair_id": "rl093",
+      "song": "2pac-keep-ya-head-up",
+      "scope": "end",
+      "span_a": "and older",
+      "span_b": "his shoulders",
+      "text_a": "And now my son's gettin' older and older",
+      "text_b": "And cold from havin' the world on his shoulders"
+    },
+    {
+      "pair_id": "rl094",
+      "song": "2pac-brenda-s-got-a-baby",
+      "scope": "end",
+      "span_a": "every day",
+      "span_b": "her name",
+      "text_a": "There's social workers here every day\"",
+      "text_b": "Prostitute found slain, and Brenda's her name"
+    },
+    {
+      "pair_id": "rl095",
+      "song": "2pac-california-love",
+      "scope": "end",
+      "span_a": "hemp be",
+      "span_b": "them greens",
+      "text_a": "We in that sunshine state where the bomb-ass hemp be",
+      "text_b": "And pimps be on a mission for them greens"
+    },
+    {
+      "pair_id": "rl096",
+      "song": "2pac-so-many-tears",
+      "scope": "end",
+      "span_a": "near me",
+      "span_b": "break free",
+      "text_a": "I'm suicidal so don't stand near me",
+      "text_b": "I had my mind full of demons trying to break free"
+    },
+    {
+      "pair_id": "rl097",
+      "song": "2pac-so-many-tears",
+      "scope": "end",
+      "span_a": "many tears",
+      "span_b": "living well",
+      "text_a": "Lord, I lost so many peers, and shed so many tears",
+      "text_b": "I spend my time in this cell, ain't living well"
+    },
+    {
+      "pair_id": "rl098",
+      "song": "2pac-hail-mary",
+      "scope": "end",
+      "span_a": "this shit",
+      "span_b": "a nut",
+      "text_a": "Stuck, niggas is lucky if we bust out this shit",
+      "text_b": "Plus, Mama told me never stop until I bust a nut"
+    },
+    {
+      "pair_id": "rl099",
+      "song": "2pac-california-love",
+      "scope": "end",
+      "span_a": "it baby",
+      "span_b": "california dreamin",
+      "text_a": "Shake, shake it, baby",
+      "text_b": "Out on bail, fresh out of jail, California dreamin'"
+    },
+    {
+      "pair_id": "rl100",
+      "song": "2pac-brenda-s-got-a-baby",
+      "scope": "end",
+      "span_a": "own revelation",
+      "span_b": "the temptation",
+      "text_a": "But oh, that's a thought, my own revelation",
+      "text_b": "Do whatever it takes to resist the temptation"
+    },
+    {
+      "pair_id": "rl101",
+      "song": "2pac-hit-em-up",
+      "scope": "end",
+      "span_a": "my style",
+      "span_b": "and smiled",
+      "text_a": "Now it's all about Versace, you copied my style",
+      "text_b": "Five shots couldn't drop me, I took it and smiled"
+    },
+    {
+      "pair_id": "rl102",
+      "song": "2pac-ghetto-gospel",
+      "scope": "end",
+      "span_a": "every one",
+      "span_b": "me yet",
+      "text_a": "I made mistakes, but learn from every one",
+      "text_b": "Never forget that God isn't finished with me yet"
+    },
+    {
+      "pair_id": "rl103",
+      "song": "2pac-keep-ya-head-up",
+      "scope": "end",
+      "span_a": "the rent",
+      "span_b": "the wind",
+      "text_a": "It's hard to be legit and still pay the rent",
+      "text_b": "I try to find my friends, but they're blowin' in the wind"
+    },
+    {
+      "pair_id": "rl104",
+      "song": "2pac-i-get-around",
+      "scope": "end",
+      "span_a": "don't slip",
+      "span_b": "her hips",
+      "text_a": "Gotta get a tight grip, don't slip",
+      "text_b": "Put a little twist in her hips"
+    },
+    {
+      "pair_id": "rl105",
+      "song": "2pac-hit-em-up",
+      "scope": "end",
+      "span_a": "to fly",
+      "span_b": "to die",
+      "text_a": "N- think they learned to fly",
+      "text_b": "But they burn, you deserve to die"
+    },
+    {
+      "pair_id": "rl106",
+      "song": "2pac-ambitionz-az-a-ridah",
+      "scope": "end",
+      "span_a": "to kill",
+      "span_b": "nigga tys",
+      "text_a": "That's what they screamin' as they drill me, but I'm hard to kill",
+      "text_b": "Won't get a chance to do me like they did my nigga Tys"
+    },
+    {
+      "pair_id": "rl107",
+      "song": "2pac-ghetto-gospel",
+      "scope": "end",
+      "span_a": "things change",
+      "span_b": "good men",
+      "text_a": "And nowadays things change",
+      "text_b": "'Cause any day they'll push the button and all good men"
+    },
+    {
+      "pair_id": "rl108",
+      "song": "2pac-me-against-the-world",
+      "scope": "end",
+      "span_a": "a while",
+      "span_b": "shall fall",
+      "text_a": "Had me scared, but left me prepared for a while",
+      "text_b": "Veteran, a villain, a young thug, who one day shall fall"
+    },
+    {
+      "pair_id": "rl109",
+      "song": "2pac-changes",
+      "scope": "end",
+      "span_a": "never change",
+      "span_b": "get paid",
+      "text_a": "But some things will never change",
+      "text_b": "Sellin' cr- to the kid (I gotta get paid)"
+    },
+    {
+      "pair_id": "rl110",
+      "song": "2pac-dear-mama",
+      "scope": "end",
+      "span_a": "was fair",
+      "span_b": "wasn't there",
+      "text_a": "Now, ain't nobody tell us it was fair",
+      "text_b": "No love from my daddy, 'cause the coward wasn't there"
+    }
+  ]
+}

@@ -77,10 +77,19 @@ def _score_rhyme_sequences_at_anchor(a: tuple[str, ...], b: tuple[str, ...], anc
     length_ratio = min(ta.nuclei_count, tb.nuclei_count) / max(ta.nuclei_count, tb.nuclei_count, 1)
     vowel_corr = vowel_alignment.similarity
     consonant_corr = consonant_alignment.similarity
+    # Two empty coda sequences align vacuously at similarity 1.0, which would
+    # give open-syllable pairs a free consonant term. When neither side has
+    # tail consonants there is no consonant evidence either way, so the
+    # consonant weight redistributes onto the vowel term instead of being
+    # credited as correspondence.
+    open_syllable_pair = not consonants(ta.phonemes) and not consonants(tb.phonemes)
     # Stress compatibility gates rhyme quality but cannot by itself create a
     # rhyme: two unrelated stressed monosyllables should remain weak even when
     # their metrical shapes match exactly.
-    raw_strength = 0.52 * vowel_corr + 0.38 * consonant_corr + 0.10 * stress_compat
+    if open_syllable_pair:
+        raw_strength = 0.90 * vowel_corr + 0.10 * stress_compat
+    else:
+        raw_strength = 0.52 * vowel_corr + 0.38 * consonant_corr + 0.10 * stress_compat
     strength = raw_strength * (0.65 + 0.35 * length_ratio)
 
     anchor_vowel_corr = 0.0
@@ -92,7 +101,7 @@ def _score_rhyme_sequences_at_anchor(a: tuple[str, ...], b: tuple[str, ...], anc
         classification = "multisyllabic_perfect"
     elif exact:
         classification = "perfect"
-    elif strength >= 0.68 and anchor_vowel_corr >= 0.7 and consonant_corr >= 0.55:
+    elif strength >= 0.68 and anchor_vowel_corr >= 0.7 and (consonant_corr >= 0.55 if not open_syllable_pair else vowel_corr >= 0.85):
         classification = "slant"
     elif vowel_corr >= 0.78 and consonant_corr < 0.58:
         classification = "assonance"
@@ -108,6 +117,7 @@ def _score_rhyme_sequences_at_anchor(a: tuple[str, ...], b: tuple[str, ...], anc
         "vowel_correspondence": round(vowel_corr, 6),
         "anchor_vowel_correspondence": round(anchor_vowel_corr, 6),
         "consonant_correspondence": round(consonant_corr, 6),
+        "open_syllable_pair": open_syllable_pair,
         "stress_compatibility": round(stress_compat, 6),
         "tail_a": list(ta.phonemes),
         "tail_b": list(tb.phonemes),
@@ -160,6 +170,8 @@ def compare_rhyme(a: str, b: str, resolver: PronunciationResolver | None = None,
     best = comparisons[0] if comparisons else None
     if best is not None:
         best = dict(best)
+        best["a_phonemes"] = list(pron_a[best["a_hypothesis"]].phonemes)
+        best["b_phonemes"] = list(pron_b[best["b_hypothesis"]].phonemes)
         best["repetition"] = repetition
         if repetition and best["classification"] in {"perfect", "multisyllabic_perfect", "slant"}:
             best["novel_rhyme"] = False

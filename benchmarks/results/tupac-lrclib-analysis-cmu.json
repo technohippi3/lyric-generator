@@ -5,51 +5,57 @@
   "failures": [],
   "aggregate_dimensions": {
     "end_rhyme_density": {
-      "mean": 0.22910990082783064,
+      "mean": 0.22495481348288202,
       "min": 0.16923076923076924,
-      "max": 0.25609756097560976,
+      "max": 0.25,
       "n": 14
     },
     "end_rhyme_participation": {
-      "mean": 0.5515905696929714,
+      "mean": 0.5365044642097113,
       "min": 0.4,
-      "max": 0.6097560975609756,
+      "max": 0.5975609756097561,
+      "n": 14
+    },
+    "end_rhyme_grouping": {
+      "mean": 3.2380401136040233,
+      "min": 2.5,
+      "max": 5.142857142857143,
       "n": 14
     },
     "multisyllabic_rhyme": {
-      "mean": 1.534054331153237,
-      "min": 1.1851851851851851,
-      "max": 2,
+      "mean": 1.2553099437926445,
+      "min": 1.054054054054054,
+      "max": 1.7037037037037037,
       "n": 14
     },
     "internal_rhyme_density": {
-      "mean": 0.6783009799138887,
-      "min": 0.4473684210526316,
-      "max": 0.8588235294117647,
+      "mean": 0.6436676381299845,
+      "min": 0.42105263157894735,
+      "max": 0.8470588235294118,
       "n": 14
     },
     "sound_texture_density": {
-      "mean": 0.8050748635975581,
+      "mean": 0.7651096329998653,
       "min": 0.5102040816326531,
       "max": 1.2950819672131149,
       "n": 14
     },
     "internal_sound_texture_density": {
-      "mean": 1.5661527434305573,
-      "min": 0.8795180722891566,
-      "max": 2.524390243902439,
+      "mean": 1.5384831013201798,
+      "min": 0.8554216867469879,
+      "max": 2.5,
       "n": 14
     },
     "slant_control": {
-      "mean": 0.818272095309629,
-      "min": 0.7906027906976745,
-      "max": 0.8431022264150944,
+      "mean": 0.8148839875456558,
+      "min": 0.78913172,
+      "max": 0.84243476,
       "n": 14
     },
     "echo_cheapness": {
-      "mean": 0.1357352553694587,
-      "min": 0.061224489795918366,
-      "max": 0.3333333333333333,
+      "mean": 0.05230630327809729,
+      "min": 0.0,
+      "max": 0.2037037037037037,
       "n": 14
     },
     "structural_consistency": {
@@ -87,31 +93,39 @@
           "percentile": null,
           "status": "experimental",
           "supporting_events": 19,
-          "raw_pair_events": 43
+          "raw_pair_events": 37
         },
         "end_rhyme_participation": {
-          "raw": 0.5921052631578947,
+          "raw": 0.5526315789473685,
           "unit": "fraction_of_lines_participating_in_end_rhyme",
           "percentile": null,
           "status": "experimental",
-          "participating_lines": 45
+          "participating_lines": 42
+        },
+        "end_rhyme_grouping": {
+          "raw": 2.8,
+          "unit": "mean_rhyme_group_size_in_lines",
+          "percentile": null,
+          "status": "experimental",
+          "max_group_size": 5,
+          "group_count": 15
         },
         "multisyllabic_rhyme": {
-          "raw": 1.3488372093023255,
+          "raw": 1.054054054054054,
           "unit": "mean_correspondence_width_in_nuclei_over_end_rhyme_events",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 14,
-          "fraction_width_2plus": 0.32558139534883723,
-          "fraction_width_3plus": 0.06976744186046512
+          "supporting_events": 6,
+          "fraction_width_2plus": 0.16216216216216217,
+          "fraction_width_3plus": 0.05405405405405406
         },
         "internal_rhyme_density": {
-          "raw": 0.4473684210526316,
+          "raw": 0.42105263157894735,
           "unit": "greedy_nonoverlapping_internal_rhyme_links_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 34,
-          "raw_pair_events": 39
+          "supporting_events": 32,
+          "raw_pair_events": 37
         },
         "sound_texture_density": {
           "raw": 0.7368421052631579,
@@ -121,25 +135,25 @@
           "supporting_events": 56
         },
         "internal_sound_texture_density": {
-          "raw": 1.118421052631579,
+          "raw": 1.0921052631578947,
           "unit": "internal_assonance_or_consonance_events_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 85
+          "supporting_events": 83
         },
         "slant_control": {
-          "raw": 0.801563,
+          "raw": 0.78913172,
           "unit": "mean_uncalibrated_slant_strength",
           "percentile": null,
           "status": "uncalibrated",
-          "supporting_events": 31
+          "supporting_events": 25
         },
         "echo_cheapness": {
-          "raw": 0.09302325581395349,
+          "raw": 0.02702702702702703,
           "unit": "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 4
+          "supporting_events": 1
         },
         "structural_consistency": {
           "raw": 0.7458612464851955,
@@ -228,6 +242,37 @@
         {
           "type": "multisyllabic_rhyme",
           "lines": [
+            25,
+            26
+          ],
+          "spans": [
+            {
+              "line": 25,
+              "text": "was committed"
+            },
+            {
+              "line": 26,
+              "text": "did it"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: was committed / did it",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.9316,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8624,
+            "interest": 0.7197,
+            "interest_rank": 3
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
             57,
             58
           ],
@@ -245,74 +290,15 @@
           "evidence": {
             "classification": "slant",
             "rhyme_strength": 0.9088,
-            "correspondence_width": 3,
+            "correspondence_width": 2,
             "morphological_echo": false,
             "shared_orthographic_suffix": "n"
           },
           "display": {
             "highlight_phonemes": true,
             "confidence": 0.8498,
-            "interest": 0.7963,
-            "interest_rank": 3
-          }
-        },
-        {
-          "type": "multisyllabic_rhyme",
-          "lines": [
-            81,
-            82
-          ],
-          "spans": [
-            {
-              "line": 81,
-              "text": "i feel"
-            },
-            {
-              "line": 82,
-              "text": "stayed real"
-            }
-          ],
-          "headline": "Multisyllabic rhyme: i feel / stayed real",
-          "evidence": {
-            "classification": "perfect",
-            "rhyme_strength": 1.0,
-            "correspondence_width": 2,
-            "morphological_echo": false,
-            "shared_orthographic_suffix": "l"
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.9,
-            "interest": 0.73,
+            "interest": 0.7163,
             "interest_rank": 4
-          }
-        },
-        {
-          "type": "internal_rhyme_cluster",
-          "lines": [
-            37
-          ],
-          "spans": [
-            {
-              "line": 37,
-              "text": "away"
-            },
-            {
-              "line": 37,
-              "text": "cry"
-            }
-          ],
-          "headline": "Internal rhyme cluster on line 38: away / cry",
-          "evidence": {
-            "classification": "slant",
-            "rhyme_strength": 0.89964,
-            "cluster_size": 3
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.7998,
-            "interest": 0.6549,
-            "interest_rank": 5
           }
         },
         {
@@ -340,7 +326,7 @@
             "highlight_phonemes": true,
             "confidence": 0.7835,
             "interest": 0.6484,
-            "interest_rank": 6
+            "interest_rank": 5
           }
         },
         {
@@ -371,34 +357,62 @@
             "highlight_phonemes": true,
             "confidence": 0.9,
             "interest": 0.61,
+            "interest_rank": 6
+          }
+        },
+        {
+          "type": "internal_rhyme_cluster",
+          "lines": [
+            3
+          ],
+          "spans": [
+            {
+              "line": 3,
+              "text": "kicked"
+            },
+            {
+              "line": 3,
+              "text": "streets"
+            }
+          ],
+          "headline": "Internal rhyme cluster on line 4: kicked / streets",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.77056,
+            "cluster_size": 2
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.7353,
+            "interest": 0.5841,
             "interest_rank": 7
           }
         },
         {
           "type": "internal_rhyme_cluster",
           "lines": [
-            17
+            7
           ],
           "spans": [
             {
-              "line": 17,
-              "text": "see"
+              "line": 7,
+              "text": "boys"
             },
             {
-              "line": 17,
-              "text": "day"
+              "line": 7,
+              "text": "all"
             }
           ],
-          "headline": "Internal rhyme cluster on line 18: see / day",
+          "headline": "Internal rhyme cluster on line 8: boys / all",
           "evidence": {
             "classification": "slant",
-            "rhyme_strength": 0.85336,
+            "rhyme_strength": 0.76876,
             "cluster_size": 2
           },
           "display": {
             "highlight_phonemes": true,
-            "confidence": 0.7767,
-            "interest": 0.6007,
+            "confidence": 0.7344,
+            "interest": 0.5838,
             "interest_rank": 8
           }
         }
@@ -444,36 +458,44 @@
           "status": "experimental",
           "participating_lines": 45
         },
+        "end_rhyme_grouping": {
+          "raw": 3.4615384615384617,
+          "unit": "mean_rhyme_group_size_in_lines",
+          "percentile": null,
+          "status": "experimental",
+          "max_group_size": 11,
+          "group_count": 13
+        },
         "multisyllabic_rhyme": {
-          "raw": 1.7560975609756098,
+          "raw": 1.4634146341463414,
           "unit": "mean_correspondence_width_in_nuclei_over_end_rhyme_events",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 26,
-          "fraction_width_2plus": 0.6341463414634146,
-          "fraction_width_3plus": 0.12195121951219512
+          "supporting_events": 19,
+          "fraction_width_2plus": 0.4634146341463415,
+          "fraction_width_3plus": 0.0975609756097561
         },
         "internal_rhyme_density": {
-          "raw": 0.6823529411764706,
+          "raw": 0.6588235294117647,
           "unit": "greedy_nonoverlapping_internal_rhyme_links_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 58,
-          "raw_pair_events": 92
+          "supporting_events": 56,
+          "raw_pair_events": 86
         },
         "sound_texture_density": {
-          "raw": 0.8,
+          "raw": 0.7529411764705882,
           "unit": "end_assonance_or_consonance_events_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 68
+          "supporting_events": 64
         },
         "internal_sound_texture_density": {
-          "raw": 1.6588235294117648,
+          "raw": 1.6470588235294117,
           "unit": "internal_assonance_or_consonance_events_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 141
+          "supporting_events": 140
         },
         "slant_control": {
           "raw": 0.8223216363636363,
@@ -483,11 +505,11 @@
           "supporting_events": 33
         },
         "echo_cheapness": {
-          "raw": 0.0975609756097561,
+          "raw": 0.04878048780487805,
           "unit": "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 4
+          "supporting_events": 2
         },
         "structural_consistency": {
           "raw": 0.6810071736175005,
@@ -576,37 +598,6 @@
         {
           "type": "multisyllabic_rhyme",
           "lines": [
-            5,
-            6
-          ],
-          "spans": [
-            {
-              "line": 5,
-              "text": "a negro"
-            },
-            {
-              "line": 6,
-              "text": "a hero"
-            }
-          ],
-          "headline": "Multisyllabic rhyme: a negro / a hero",
-          "evidence": {
-            "classification": "slant",
-            "rhyme_strength": 0.867,
-            "correspondence_width": 3,
-            "morphological_echo": false,
-            "shared_orthographic_suffix": "ro"
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.8269,
-            "interest": 0.79,
-            "interest_rank": 3
-          }
-        },
-        {
-          "type": "multisyllabic_rhyme",
-          "lines": [
             79,
             80
           ],
@@ -632,7 +623,7 @@
             "highlight_phonemes": true,
             "confidence": 0.8269,
             "interest": 0.79,
-            "interest_rank": 4
+            "interest_rank": 3
           }
         },
         {
@@ -663,7 +654,7 @@
             "highlight_phonemes": true,
             "confidence": 0.7641,
             "interest": 0.7729,
-            "interest_rank": 5
+            "interest_rank": 4
           }
         },
         {
@@ -691,7 +682,7 @@
             "highlight_phonemes": true,
             "confidence": 0.85,
             "interest": 0.76,
-            "interest_rank": 6
+            "interest_rank": 5
           }
         },
         {
@@ -719,34 +710,65 @@
             "highlight_phonemes": true,
             "confidence": 0.7955,
             "interest": 0.7382,
+            "interest_rank": 6
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            19,
+            20
+          ],
+          "spans": [
+            {
+              "line": 19,
+              "text": "to be"
+            },
+            {
+              "line": 20,
+              "text": "to me"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: to be / to me",
+          "evidence": {
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "e"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.73,
             "interest_rank": 7
           }
         },
         {
           "type": "internal_rhyme_cluster",
           "lines": [
-            51
+            38
           ],
           "spans": [
             {
-              "line": 51,
-              "text": "try"
+              "line": 38,
+              "text": "misplaced"
             },
             {
-              "line": 51,
-              "text": "way"
+              "line": 38,
+              "text": "hate"
             }
           ],
-          "headline": "Internal rhyme cluster on line 52: try / way",
+          "headline": "Internal rhyme cluster on line 39: misplaced / hate",
           "evidence": {
             "classification": "slant",
-            "rhyme_strength": 0.89964,
+            "rhyme_strength": 0.867,
             "cluster_size": 4
           },
           "display": {
             "highlight_phonemes": true,
-            "confidence": 0.7998,
-            "interest": 0.6999,
+            "confidence": 0.7835,
+            "interest": 0.6934,
             "interest_rank": 8
           }
         }
@@ -783,59 +805,67 @@
           "percentile": null,
           "status": "experimental",
           "supporting_events": 13,
-          "raw_pair_events": 27
+          "raw_pair_events": 25
         },
         "end_rhyme_participation": {
-          "raw": 0.5961538461538461,
+          "raw": 0.5769230769230769,
           "unit": "fraction_of_lines_participating_in_end_rhyme",
           "percentile": null,
           "status": "experimental",
-          "participating_lines": 31
+          "participating_lines": 30
+        },
+        "end_rhyme_grouping": {
+          "raw": 2.5,
+          "unit": "mean_rhyme_group_size_in_lines",
+          "percentile": null,
+          "status": "experimental",
+          "max_group_size": 5,
+          "group_count": 12
         },
         "multisyllabic_rhyme": {
-          "raw": 1.1851851851851851,
+          "raw": 1.08,
           "unit": "mean_correspondence_width_in_nuclei_over_end_rhyme_events",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 7,
-          "fraction_width_2plus": 0.25925925925925924,
-          "fraction_width_3plus": 0.037037037037037035
+          "supporting_events": 5,
+          "fraction_width_2plus": 0.2,
+          "fraction_width_3plus": 0.0
         },
         "internal_rhyme_density": {
-          "raw": 0.5961538461538461,
+          "raw": 0.5576923076923077,
           "unit": "greedy_nonoverlapping_internal_rhyme_links_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 31,
-          "raw_pair_events": 47
+          "supporting_events": 29,
+          "raw_pair_events": 43
         },
         "sound_texture_density": {
-          "raw": 0.8269230769230769,
+          "raw": 0.7692307692307693,
           "unit": "end_assonance_or_consonance_events_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 43
+          "supporting_events": 40
         },
         "internal_sound_texture_density": {
-          "raw": 1.6346153846153846,
+          "raw": 1.5576923076923077,
           "unit": "internal_assonance_or_consonance_events_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 85
+          "supporting_events": 81
         },
         "slant_control": {
-          "raw": 0.8115110833333333,
+          "raw": 0.8035573,
           "unit": "mean_uncalibrated_slant_strength",
           "percentile": null,
           "status": "uncalibrated",
-          "supporting_events": 12
+          "supporting_events": 10
         },
         "echo_cheapness": {
-          "raw": 0.07407407407407407,
+          "raw": 0.04,
           "unit": "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 2
+          "supporting_events": 1
         },
         "structural_consistency": {
           "raw": 0.671180268500887,
@@ -859,37 +889,6 @@
         }
       },
       "top_findings": [
-        {
-          "type": "multisyllabic_rhyme",
-          "lines": [
-            42,
-            43
-          ],
-          "spans": [
-            {
-              "line": 42,
-              "text": "leavin hell"
-            },
-            {
-              "line": 43,
-              "text": "can't complain"
-            }
-          ],
-          "headline": "Multisyllabic rhyme: leavin hell / can't complain",
-          "evidence": {
-            "classification": "slant",
-            "rhyme_strength": 0.73392,
-            "correspondence_width": 3,
-            "morphological_echo": false,
-            "shared_orthographic_suffix": ""
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.7537,
-            "interest": 0.7701,
-            "interest_rank": 1
-          }
-        },
         {
           "type": "internal_rhyme_cluster",
           "lines": [
@@ -915,7 +914,7 @@
             "highlight_phonemes": true,
             "confidence": 0.7848,
             "interest": 0.7339,
-            "interest_rank": 2
+            "interest_rank": 1
           }
         },
         {
@@ -946,7 +945,7 @@
             "highlight_phonemes": true,
             "confidence": 0.9,
             "interest": 0.73,
-            "interest_rank": 3
+            "interest_rank": 2
           }
         },
         {
@@ -977,7 +976,7 @@
             "highlight_phonemes": true,
             "confidence": 0.9,
             "interest": 0.73,
-            "interest_rank": 4
+            "interest_rank": 3
           }
         },
         {
@@ -1005,7 +1004,7 @@
             "highlight_phonemes": true,
             "confidence": 0.8167,
             "interest": 0.7067,
-            "interest_rank": 5
+            "interest_rank": 4
           }
         },
         {
@@ -1026,41 +1025,75 @@
           "headline": "Internal rhyme cluster on line 42: so / now",
           "evidence": {
             "classification": "slant",
-            "rhyme_strength": 0.92668,
+            "rhyme_strength": 0.8731,
             "cluster_size": 4
           },
           "display": {
             "highlight_phonemes": true,
-            "confidence": 0.8133,
-            "interest": 0.7053,
+            "confidence": 0.7865,
+            "interest": 0.6946,
+            "interest_rank": 5
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            42,
+            43
+          ],
+          "spans": [
+            {
+              "line": 42,
+              "text": "leavin hell"
+            },
+            {
+              "line": 43,
+              "text": "can't complain"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: leavin hell / can't complain",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.73392,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.7537,
+            "interest": 0.6901,
             "interest_rank": 6
           }
         },
         {
-          "type": "internal_rhyme_cluster",
+          "type": "multisyllabic_rhyme",
           "lines": [
-            28
+            2,
+            6
           ],
           "spans": [
             {
-              "line": 28,
-              "text": "know"
+              "line": 2,
+              "text": "time brenda"
             },
             {
-              "line": 28,
-              "text": "throw"
+              "line": 6,
+              "text": "brenda's family"
             }
           ],
-          "headline": "Internal rhyme cluster on line 29: know / throw",
+          "headline": "Multisyllabic rhyme: time brenda / brenda's family",
           "evidence": {
-            "classification": "perfect",
-            "rhyme_strength": 1.0,
-            "cluster_size": 3
+            "classification": "slant",
+            "rhyme_strength": 0.71128,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
           },
           "display": {
             "highlight_phonemes": true,
-            "confidence": 0.85,
-            "interest": 0.675,
+            "confidence": 0.7412,
+            "interest": 0.6867,
             "interest_rank": 7
           }
         },
@@ -1161,55 +1194,63 @@
           "percentile": null,
           "status": "experimental",
           "supporting_events": 17,
-          "raw_pair_events": 49
+          "raw_pair_events": 47
         },
         "end_rhyme_participation": {
-          "raw": 0.5421686746987951,
+          "raw": 0.5301204819277109,
           "unit": "fraction_of_lines_participating_in_end_rhyme",
           "percentile": null,
           "status": "experimental",
-          "participating_lines": 45
+          "participating_lines": 44
+        },
+        "end_rhyme_grouping": {
+          "raw": 3.142857142857143,
+          "unit": "mean_rhyme_group_size_in_lines",
+          "percentile": null,
+          "status": "experimental",
+          "max_group_size": 6,
+          "group_count": 14
         },
         "multisyllabic_rhyme": {
-          "raw": 1.469387755102041,
+          "raw": 1.0638297872340425,
           "unit": "mean_correspondence_width_in_nuclei_over_end_rhyme_events",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 23,
-          "fraction_width_2plus": 0.46938775510204084,
-          "fraction_width_3plus": 0.04081632653061224
+          "supporting_events": 7,
+          "fraction_width_2plus": 0.14893617021276595,
+          "fraction_width_3plus": 0.02127659574468085
         },
         "internal_rhyme_density": {
-          "raw": 0.5662650602409639,
+          "raw": 0.5301204819277109,
           "unit": "greedy_nonoverlapping_internal_rhyme_links_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 47,
-          "raw_pair_events": 67
+          "supporting_events": 44,
+          "raw_pair_events": 62
         },
         "sound_texture_density": {
-          "raw": 1.0120481927710843,
+          "raw": 0.9759036144578314,
           "unit": "end_assonance_or_consonance_events_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 84
+          "supporting_events": 81
         },
         "internal_sound_texture_density": {
-          "raw": 0.8795180722891566,
+          "raw": 0.8554216867469879,
           "unit": "internal_assonance_or_consonance_events_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 73
+          "supporting_events": 71
         },
         "slant_control": {
-          "raw": 0.8355321071428571,
+          "raw": 0.8343207307692307,
           "unit": "mean_uncalibrated_slant_strength",
           "percentile": null,
           "status": "uncalibrated",
-          "supporting_events": 28
+          "supporting_events": 26
         },
         "echo_cheapness": {
-          "raw": 0.061224489795918366,
+          "raw": 0.06382978723404255,
           "unit": "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending",
           "percentile": null,
           "status": "experimental",
@@ -1238,37 +1279,6 @@
       },
       "top_findings": [
         {
-          "type": "multisyllabic_rhyme",
-          "lines": [
-            28,
-            29
-          ],
-          "spans": [
-            {
-              "line": 28,
-              "text": "got fatter"
-            },
-            {
-              "line": 29,
-              "text": "the ladder"
-            }
-          ],
-          "headline": "Multisyllabic rhyme: got fatter / the ladder",
-          "evidence": {
-            "classification": "slant",
-            "rhyme_strength": 0.9316,
-            "correspondence_width": 3,
-            "morphological_echo": false,
-            "shared_orthographic_suffix": "er"
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.8624,
-            "interest": 0.7997,
-            "interest_rank": 1
-          }
-        },
-        {
           "type": "internal_rhyme_cluster",
           "lines": [
             90
@@ -1293,97 +1303,7 @@
             "highlight_phonemes": true,
             "confidence": 0.85,
             "interest": 0.76,
-            "interest_rank": 2
-          }
-        },
-        {
-          "type": "internal_rhyme_cluster",
-          "lines": [
-            14
-          ],
-          "spans": [
-            {
-              "line": 14,
-              "text": "hoes"
-            },
-            {
-              "line": 14,
-              "text": "don't"
-            }
-          ],
-          "headline": "Internal rhyme cluster on line 15: hoes / don't",
-          "evidence": {
-            "classification": "slant",
-            "rhyme_strength": 0.8556,
-            "cluster_size": 5
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.7778,
-            "interest": 0.7311,
-            "interest_rank": 3
-          }
-        },
-        {
-          "type": "multisyllabic_rhyme",
-          "lines": [
-            10,
-            11
-          ],
-          "spans": [
-            {
-              "line": 10,
-              "text": "get wreck"
-            },
-            {
-              "line": 11,
-              "text": "they neck"
-            }
-          ],
-          "headline": "Multisyllabic rhyme: get wreck / they neck",
-          "evidence": {
-            "classification": "perfect",
-            "rhyme_strength": 1.0,
-            "correspondence_width": 2,
-            "morphological_echo": false,
-            "shared_orthographic_suffix": "eck"
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.9,
-            "interest": 0.73,
-            "interest_rank": 4
-          }
-        },
-        {
-          "type": "multisyllabic_rhyme",
-          "lines": [
-            10,
-            12
-          ],
-          "spans": [
-            {
-              "line": 10,
-              "text": "get wreck"
-            },
-            {
-              "line": 12,
-              "text": "in check"
-            }
-          ],
-          "headline": "Multisyllabic rhyme: get wreck / in check",
-          "evidence": {
-            "classification": "perfect",
-            "rhyme_strength": 1.0,
-            "correspondence_width": 2,
-            "morphological_echo": false,
-            "shared_orthographic_suffix": "eck"
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.9,
-            "interest": 0.73,
-            "interest_rank": 5
+            "interest_rank": 1
           }
         },
         {
@@ -1414,7 +1334,100 @@
             "highlight_phonemes": true,
             "confidence": 0.9,
             "interest": 0.73,
-            "interest_rank": 6
+            "interest_rank": 2
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            55,
+            57
+          ],
+          "spans": [
+            {
+              "line": 55,
+              "text": "tricks tricks"
+            },
+            {
+              "line": 57,
+              "text": "mix mix"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: tricks tricks / mix mix",
+          "evidence": {
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.73,
+            "interest_rank": 3
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            108,
+            109
+          ],
+          "spans": [
+            {
+              "line": 108,
+              "text": "wrong guy"
+            },
+            {
+              "line": 109,
+              "text": "too fly"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: wrong guy / too fly",
+          "evidence": {
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "y"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.73,
+            "interest_rank": 4
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            109,
+            111
+          ],
+          "spans": [
+            {
+              "line": 109,
+              "text": "too fly"
+            },
+            {
+              "line": 111,
+              "text": "new guy"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: too fly / new guy",
+          "evidence": {
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "y"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.73,
+            "interest_rank": 5
           }
         },
         {
@@ -1442,7 +1455,7 @@
             "highlight_phonemes": true,
             "confidence": 0.85,
             "interest": 0.72,
-            "interest_rank": 7
+            "interest_rank": 6
           }
         },
         {
@@ -1470,6 +1483,34 @@
             "highlight_phonemes": true,
             "confidence": 0.7897,
             "interest": 0.6959,
+            "interest_rank": 7
+          }
+        },
+        {
+          "type": "internal_rhyme_cluster",
+          "lines": [
+            14
+          ],
+          "spans": [
+            {
+              "line": 14,
+              "text": "hoes"
+            },
+            {
+              "line": 14,
+              "text": "don't"
+            }
+          ],
+          "headline": "Internal rhyme cluster on line 15: hoes / don't",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.8556,
+            "cluster_size": 4
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.7778,
+            "interest": 0.6911,
             "interest_rank": 8
           }
         }
@@ -1520,36 +1561,44 @@
           "status": "experimental",
           "participating_lines": 49
         },
+        "end_rhyme_grouping": {
+          "raw": 2.5789473684210527,
+          "unit": "mean_rhyme_group_size_in_lines",
+          "percentile": null,
+          "status": "experimental",
+          "max_group_size": 4,
+          "group_count": 19
+        },
         "multisyllabic_rhyme": {
-          "raw": 1.7352941176470589,
+          "raw": 1.3823529411764706,
           "unit": "mean_correspondence_width_in_nuclei_over_end_rhyme_events",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 20,
-          "fraction_width_2plus": 0.5882352941176471,
-          "fraction_width_3plus": 0.20588235294117646
+          "supporting_events": 13,
+          "fraction_width_2plus": 0.38235294117647056,
+          "fraction_width_3plus": 0.11764705882352941
         },
         "internal_rhyme_density": {
-          "raw": 0.5476190476190477,
+          "raw": 0.5357142857142857,
           "unit": "greedy_nonoverlapping_internal_rhyme_links_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 46,
-          "raw_pair_events": 71
+          "supporting_events": 45,
+          "raw_pair_events": 68
         },
         "sound_texture_density": {
-          "raw": 0.6428571428571429,
+          "raw": 0.6071428571428571,
           "unit": "end_assonance_or_consonance_events_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 54
+          "supporting_events": 51
         },
         "internal_sound_texture_density": {
-          "raw": 1.0833333333333333,
+          "raw": 1.0595238095238095,
           "unit": "internal_assonance_or_consonance_events_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 91
+          "supporting_events": 89
         },
         "slant_control": {
           "raw": 0.8086727916666667,
@@ -1559,11 +1608,11 @@
           "supporting_events": 24
         },
         "echo_cheapness": {
-          "raw": 0.20588235294117646,
+          "raw": 0.058823529411764705,
           "unit": "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 7
+          "supporting_events": 2
         },
         "structural_consistency": {
           "raw": 0.581019110068698,
@@ -1590,39 +1639,70 @@
         {
           "type": "multisyllabic_rhyme",
           "lines": [
-            109,
-            110
+            49,
+            50
           ],
           "spans": [
             {
-              "line": 109,
-              "text": "prison cell"
+              "line": 49,
+              "text": "another casualty"
             },
             {
-              "line": 110,
-              "text": "living hell"
+              "line": 50,
+              "text": "there's brutality"
             }
           ],
-          "headline": "Multisyllabic rhyme: prison cell / living hell",
+          "headline": "Multisyllabic rhyme: another casualty / there's brutality",
           "evidence": {
-            "classification": "perfect",
-            "rhyme_strength": 1.0,
+            "classification": "slant",
+            "rhyme_strength": 0.867,
             "correspondence_width": 3,
             "morphological_echo": false,
-            "shared_orthographic_suffix": "ell"
+            "shared_orthographic_suffix": "ty"
           },
           "display": {
             "highlight_phonemes": true,
-            "confidence": 0.9,
-            "interest": 0.81,
+            "confidence": 0.8269,
+            "interest": 0.79,
             "interest_rank": 1
           }
         },
         {
           "type": "multisyllabic_rhyme",
           "lines": [
+            59,
+            61
+          ],
+          "spans": [
+            {
+              "line": 59,
+              "text": "this society"
+            },
+            {
+              "line": 61,
+              "text": "of equality"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: this society / of equality",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.826787,
+            "correspondence_width": 3,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "ty"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8047,
+            "interest": 0.784,
+            "interest_rank": 2
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
             81,
-            84
+            86
           ],
           "spans": [
             {
@@ -1630,116 +1710,23 @@
               "text": "tappin in"
             },
             {
-              "line": 84,
-              "text": "gat again"
+              "line": 86,
+              "text": "devil's friend"
             }
           ],
-          "headline": "Multisyllabic rhyme: tappin in / gat again",
+          "headline": "Multisyllabic rhyme: tappin in / devil's friend",
           "evidence": {
             "classification": "slant",
-            "rhyme_strength": 0.92252,
-            "correspondence_width": 3,
-            "morphological_echo": false,
-            "shared_orthographic_suffix": "in"
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.8574,
-            "interest": 0.7984,
-            "interest_rank": 2
-          }
-        },
-        {
-          "type": "multisyllabic_rhyme",
-          "lines": [
-            7,
-            8
-          ],
-          "spans": [
-            {
-              "line": 7,
-              "text": "in silence"
-            },
-            {
-              "line": 8,
-              "text": "of tyrants"
-            }
-          ],
-          "headline": "Multisyllabic rhyme: in silence / of tyrants",
-          "evidence": {
-            "classification": "slant",
-            "rhyme_strength": 0.9069,
+            "rhyme_strength": 0.78952,
             "correspondence_width": 3,
             "morphological_echo": false,
             "shared_orthographic_suffix": ""
           },
           "display": {
             "highlight_phonemes": true,
-            "confidence": 0.8488,
-            "interest": 0.796,
+            "confidence": 0.7842,
+            "interest": 0.7784,
             "interest_rank": 3
-          }
-        },
-        {
-          "type": "multisyllabic_rhyme",
-          "lines": [
-            38,
-            45
-          ],
-          "spans": [
-            {
-              "line": 38,
-              "text": "city streets"
-            },
-            {
-              "line": 45,
-              "text": "the concrete"
-            }
-          ],
-          "headline": "Multisyllabic rhyme: city streets / the concrete",
-          "evidence": {
-            "classification": "slant",
-            "rhyme_strength": 0.867,
-            "correspondence_width": 3,
-            "morphological_echo": false,
-            "shared_orthographic_suffix": ""
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.8269,
-            "interest": 0.79,
-            "interest_rank": 4
-          }
-        },
-        {
-          "type": "multisyllabic_rhyme",
-          "lines": [
-            0,
-            1
-          ],
-          "spans": [
-            {
-              "line": 0,
-              "text": "of seclusion"
-            },
-            {
-              "line": 1,
-              "text": "a delusion"
-            }
-          ],
-          "headline": "Multisyllabic rhyme: of seclusion / a delusion",
-          "evidence": {
-            "classification": "multisyllabic_perfect",
-            "rhyme_strength": 1.0,
-            "correspondence_width": 4,
-            "morphological_echo": true,
-            "shared_orthographic_suffix": "lusion"
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.9,
-            "interest": 0.77,
-            "interest_rank": 5
           }
         },
         {
@@ -1767,7 +1754,38 @@
             "highlight_phonemes": true,
             "confidence": 0.7835,
             "interest": 0.7334,
-            "interest_rank": 6
+            "interest_rank": 4
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            63,
+            67
+          ],
+          "spans": [
+            {
+              "line": 63,
+              "text": "laid back"
+            },
+            {
+              "line": 67,
+              "text": "attack jack"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: laid back / attack jack",
+          "evidence": {
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "ack"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.73,
+            "interest_rank": 5
           }
         },
         {
@@ -1795,6 +1813,37 @@
             "highlight_phonemes": true,
             "confidence": 0.85,
             "interest": 0.72,
+            "interest_rank": 6
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            0,
+            1
+          ],
+          "spans": [
+            {
+              "line": 0,
+              "text": "of seclusion"
+            },
+            {
+              "line": 1,
+              "text": "a delusion"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: of seclusion / a delusion",
+          "evidence": {
+            "classification": "multisyllabic_perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 3,
+            "morphological_echo": true,
+            "shared_orthographic_suffix": "lusion"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.69,
             "interest_rank": 7
           }
         },
@@ -1874,36 +1923,44 @@
           "status": "experimental",
           "participating_lines": 49
         },
+        "end_rhyme_grouping": {
+          "raw": 3.769230769230769,
+          "unit": "mean_rhyme_group_size_in_lines",
+          "percentile": null,
+          "status": "experimental",
+          "max_group_size": 8,
+          "group_count": 13
+        },
         "multisyllabic_rhyme": {
-          "raw": 1.5925925925925926,
+          "raw": 1.4259259259259258,
           "unit": "mean_correspondence_width_in_nuclei_over_end_rhyme_events",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 32,
-          "fraction_width_2plus": 0.5925925925925926,
-          "fraction_width_3plus": 0.2037037037037037
+          "supporting_events": 26,
+          "fraction_width_2plus": 0.48148148148148145,
+          "fraction_width_3plus": 0.037037037037037035
         },
         "internal_rhyme_density": {
-          "raw": 0.6951219512195121,
+          "raw": 0.6707317073170732,
           "unit": "greedy_nonoverlapping_internal_rhyme_links_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 57,
-          "raw_pair_events": 87
+          "supporting_events": 55,
+          "raw_pair_events": 85
         },
         "sound_texture_density": {
-          "raw": 0.7682926829268293,
+          "raw": 0.7439024390243902,
           "unit": "end_assonance_or_consonance_events_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 63
+          "supporting_events": 61
         },
         "internal_sound_texture_density": {
-          "raw": 1.6829268292682926,
+          "raw": 1.670731707317073,
           "unit": "internal_assonance_or_consonance_events_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 138
+          "supporting_events": 137
         },
         "slant_control": {
           "raw": 0.83036066,
@@ -1913,11 +1970,11 @@
           "supporting_events": 50
         },
         "echo_cheapness": {
-          "raw": 0.1111111111111111,
+          "raw": 0.05555555555555555,
           "unit": "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 6
+          "supporting_events": 3
         },
         "structural_consistency": {
           "raw": 0.70174275996929,
@@ -1973,37 +2030,6 @@
           }
         },
         {
-          "type": "multisyllabic_rhyme",
-          "lines": [
-            20,
-            22
-          ],
-          "spans": [
-            {
-              "line": 20,
-              "text": "a woman"
-            },
-            {
-              "line": 22,
-              "text": "our women"
-            }
-          ],
-          "headline": "Multisyllabic rhyme: a woman / our women",
-          "evidence": {
-            "classification": "slant",
-            "rhyme_strength": 0.92226,
-            "correspondence_width": 3,
-            "morphological_echo": false,
-            "shared_orthographic_suffix": "n"
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.8572,
-            "interest": 0.7983,
-            "interest_rank": 2
-          }
-        },
-        {
           "type": "internal_rhyme_cluster",
           "lines": [
             30
@@ -2028,7 +2054,7 @@
             "highlight_phonemes": true,
             "confidence": 0.8297,
             "interest": 0.7519,
-            "interest_rank": 3
+            "interest_rank": 2
           }
         },
         {
@@ -2056,7 +2082,100 @@
             "highlight_phonemes": true,
             "confidence": 0.7964,
             "interest": 0.7386,
+            "interest_rank": 3
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            43,
+            44
+          ],
+          "spans": [
+            {
+              "line": 43,
+              "text": "to me"
+            },
+            {
+              "line": 44,
+              "text": "to be"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: to me / to be",
+          "evidence": {
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "e"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.73,
             "interest_rank": 4
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            12,
+            15
+          ],
+          "spans": [
+            {
+              "line": 12,
+              "text": "believe him"
+            },
+            {
+              "line": 15,
+              "text": "see em"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: believe him / see em",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.92252,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "m"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8574,
+            "interest": 0.7184,
+            "interest_rank": 5
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            13,
+            15
+          ],
+          "spans": [
+            {
+              "line": 13,
+              "text": "leave him"
+            },
+            {
+              "line": 15,
+              "text": "see em"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: leave him / see em",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.92252,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "m"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8574,
+            "interest": 0.7184,
+            "interest_rank": 6
           }
         },
         {
@@ -2084,7 +2203,7 @@
             "highlight_phonemes": true,
             "confidence": 0.85,
             "interest": 0.675,
-            "interest_rank": 5
+            "interest_rank": 7
           }
         },
         {
@@ -2112,76 +2231,6 @@
             "highlight_phonemes": true,
             "confidence": 0.85,
             "interest": 0.675,
-            "interest_rank": 6
-          }
-        },
-        {
-          "type": "exact_rhyme_chain",
-          "lines": [
-            29,
-            30,
-            90
-          ],
-          "spans": [
-            {
-              "line": 29,
-              "text": "one"
-            },
-            {
-              "line": 30,
-              "text": "one"
-            },
-            {
-              "line": 90,
-              "text": "son"
-            }
-          ],
-          "headline": "Exact rhyme chain across 3 line endings: one / son",
-          "evidence": {
-            "tail": [
-              "AH1",
-              "N"
-            ],
-            "chain_length": 3,
-            "distinct_words": 2,
-            "classification": "exact_tail_chain"
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.9,
-            "interest": 0.44,
-            "interest_rank": 7
-          }
-        },
-        {
-          "type": "exact_rhyme_chain",
-          "lines": [
-            43,
-            44
-          ],
-          "spans": [
-            {
-              "line": 43,
-              "text": "me"
-            },
-            {
-              "line": 44,
-              "text": "be"
-            }
-          ],
-          "headline": "Exact rhyme chain across 2 line endings: be / me",
-          "evidence": {
-            "tail": [
-              "IY1"
-            ],
-            "chain_length": 2,
-            "distinct_words": 2,
-            "classification": "exact_tail_chain"
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.9,
-            "interest": 0.44,
             "interest_rank": 8
           }
         }
@@ -2224,43 +2273,51 @@
       },
       "dimensions": {
         "end_rhyme_density": {
-          "raw": 0.24691358024691357,
+          "raw": 0.2345679012345679,
           "unit": "greedy_nonoverlapping_end_rhyme_links_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 20,
-          "raw_pair_events": 36
+          "supporting_events": 19,
+          "raw_pair_events": 34
         },
         "end_rhyme_participation": {
-          "raw": 0.6049382716049383,
+          "raw": 0.5679012345679012,
           "unit": "fraction_of_lines_participating_in_end_rhyme",
           "percentile": null,
           "status": "experimental",
-          "participating_lines": 49
+          "participating_lines": 46
+        },
+        "end_rhyme_grouping": {
+          "raw": 2.5555555555555554,
+          "unit": "mean_rhyme_group_size_in_lines",
+          "percentile": null,
+          "status": "experimental",
+          "max_group_size": 6,
+          "group_count": 18
         },
         "multisyllabic_rhyme": {
-          "raw": 1.6111111111111112,
+          "raw": 1.2941176470588236,
           "unit": "mean_correspondence_width_in_nuclei_over_end_rhyme_events",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 19,
-          "fraction_width_2plus": 0.5277777777777778,
-          "fraction_width_3plus": 0.08333333333333333
+          "supporting_events": 11,
+          "fraction_width_2plus": 0.3235294117647059,
+          "fraction_width_3plus": 0.058823529411764705
         },
         "internal_rhyme_density": {
-          "raw": 0.7160493827160493,
+          "raw": 0.6666666666666666,
           "unit": "greedy_nonoverlapping_internal_rhyme_links_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 58,
-          "raw_pair_events": 102
+          "supporting_events": 54,
+          "raw_pair_events": 98
         },
         "sound_texture_density": {
-          "raw": 0.7407407407407407,
+          "raw": 0.6666666666666666,
           "unit": "end_assonance_or_consonance_events_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 60
+          "supporting_events": 54
         },
         "internal_sound_texture_density": {
           "raw": 1.4074074074074074,
@@ -2270,18 +2327,18 @@
           "supporting_events": 114
         },
         "slant_control": {
-          "raw": 0.841382,
+          "raw": 0.8349666666666666,
           "unit": "mean_uncalibrated_slant_strength",
           "percentile": null,
           "status": "uncalibrated",
-          "supporting_events": 20
+          "supporting_events": 18
         },
         "echo_cheapness": {
-          "raw": 0.3333333333333333,
+          "raw": 0.058823529411764705,
           "unit": "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 12
+          "supporting_events": 2
         },
         "structural_consistency": {
           "raw": 0.5916713282932654,
@@ -2337,37 +2394,6 @@
           }
         },
         {
-          "type": "multisyllabic_rhyme",
-          "lines": [
-            20,
-            21
-          ],
-          "spans": [
-            {
-              "line": 20,
-              "text": "he's listening"
-            },
-            {
-              "line": 21,
-              "text": "they glistenin"
-            }
-          ],
-          "headline": "Multisyllabic rhyme: he's listening / they glistenin",
-          "evidence": {
-            "classification": "multisyllabic_perfect",
-            "rhyme_strength": 1.0,
-            "correspondence_width": 4,
-            "morphological_echo": true,
-            "shared_orthographic_suffix": ""
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.9,
-            "interest": 0.77,
-            "interest_rank": 2
-          }
-        },
-        {
           "type": "internal_rhyme_cluster",
           "lines": [
             32
@@ -2392,7 +2418,7 @@
             "highlight_phonemes": true,
             "confidence": 0.85,
             "interest": 0.76,
-            "interest_rank": 3
+            "interest_rank": 2
           }
         },
         {
@@ -2420,7 +2446,7 @@
             "highlight_phonemes": true,
             "confidence": 0.85,
             "interest": 0.76,
-            "interest_rank": 4
+            "interest_rank": 3
           }
         },
         {
@@ -2448,7 +2474,7 @@
             "highlight_phonemes": true,
             "confidence": 0.85,
             "interest": 0.76,
-            "interest_rank": 5
+            "interest_rank": 4
           }
         },
         {
@@ -2476,38 +2502,7 @@
             "highlight_phonemes": true,
             "confidence": 0.85,
             "interest": 0.76,
-            "interest_rank": 6
-          }
-        },
-        {
-          "type": "multisyllabic_rhyme",
-          "lines": [
-            47,
-            48
-          ],
-          "spans": [
-            {
-              "line": 47,
-              "text": "to crumble"
-            },
-            {
-              "line": 48,
-              "text": "be humble"
-            }
-          ],
-          "headline": "Multisyllabic rhyme: to crumble / be humble",
-          "evidence": {
-            "classification": "multisyllabic_perfect",
-            "rhyme_strength": 1.0,
-            "correspondence_width": 3,
-            "morphological_echo": true,
-            "shared_orthographic_suffix": "umble"
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.9,
-            "interest": 0.69,
-            "interest_rank": 7
+            "interest_rank": 5
           }
         },
         {
@@ -2531,13 +2526,75 @@
             "classification": "perfect",
             "rhyme_strength": 1.0,
             "correspondence_width": 2,
-            "morphological_echo": true,
+            "morphological_echo": false,
             "shared_orthographic_suffix": "e"
           },
           "display": {
             "highlight_phonemes": true,
             "confidence": 0.9,
-            "interest": 0.61,
+            "interest": 0.73,
+            "interest_rank": 6
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            3,
+            9
+          ],
+          "spans": [
+            {
+              "line": 3,
+              "text": "quick see"
+            },
+            {
+              "line": 9,
+              "text": "with me"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: quick see / with me",
+          "evidence": {
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "e"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.73,
+            "interest_rank": 7
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            20,
+            21
+          ],
+          "spans": [
+            {
+              "line": 20,
+              "text": "he's listening"
+            },
+            {
+              "line": 21,
+              "text": "they glistenin"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: he's listening / they glistenin",
+          "evidence": {
+            "classification": "multisyllabic_perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 3,
+            "morphological_echo": true,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.69,
             "interest_rank": 8
           }
         }
@@ -2561,7 +2618,7 @@
         "repaired_tokens": 19,
         "g2p_predicted_tokens": 0,
         "total_tokens": 566,
-        "analysis_confidence": "high",
+        "analysis_confidence": "medium",
         "unknown_words": [
           "95",
           "ballys",
@@ -2584,7 +2641,7 @@
           "percentile": null,
           "status": "experimental",
           "supporting_events": 11,
-          "raw_pair_events": 23
+          "raw_pair_events": 20
         },
         "end_rhyme_participation": {
           "raw": 0.4,
@@ -2593,29 +2650,37 @@
           "status": "experimental",
           "participating_lines": 26
         },
+        "end_rhyme_grouping": {
+          "raw": 2.888888888888889,
+          "unit": "mean_rhyme_group_size_in_lines",
+          "percentile": null,
+          "status": "experimental",
+          "max_group_size": 6,
+          "group_count": 9
+        },
         "multisyllabic_rhyme": {
-          "raw": 1.3478260869565217,
+          "raw": 1.15,
           "unit": "mean_correspondence_width_in_nuclei_over_end_rhyme_events",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 11,
-          "fraction_width_2plus": 0.4782608695652174,
+          "supporting_events": 8,
+          "fraction_width_2plus": 0.4,
           "fraction_width_3plus": 0.0
         },
         "internal_rhyme_density": {
-          "raw": 0.5076923076923077,
+          "raw": 0.4461538461538462,
           "unit": "greedy_nonoverlapping_internal_rhyme_links_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 33,
-          "raw_pair_events": 48
+          "supporting_events": 29,
+          "raw_pair_events": 43
         },
         "sound_texture_density": {
-          "raw": 0.676923076923077,
+          "raw": 0.6153846153846154,
           "unit": "end_assonance_or_consonance_events_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 44
+          "supporting_events": 40
         },
         "internal_sound_texture_density": {
           "raw": 0.8923076923076924,
@@ -2625,18 +2690,18 @@
           "supporting_events": 58
         },
         "slant_control": {
-          "raw": 0.8131007647058823,
+          "raw": 0.8044737857142857,
           "unit": "mean_uncalibrated_slant_strength",
           "percentile": null,
           "status": "uncalibrated",
-          "supporting_events": 17
+          "supporting_events": 14
         },
         "echo_cheapness": {
-          "raw": 0.08695652173913043,
+          "raw": 0.05,
           "unit": "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 2
+          "supporting_events": 1
         },
         "structural_consistency": {
           "raw": 0.6497664460142274,
@@ -2691,63 +2756,32 @@
         {
           "type": "multisyllabic_rhyme",
           "lines": [
-            9,
-            11
+            13,
+            20
           ],
           "spans": [
             {
-              "line": 9,
-              "text": "wild west"
+              "line": 13,
+              "text": "hemp be"
             },
             {
-              "line": 11,
-              "text": "your chest"
+              "line": 20,
+              "text": "watch me"
             }
           ],
-          "headline": "Multisyllabic rhyme: wild west / your chest",
+          "headline": "Multisyllabic rhyme: hemp be / watch me",
           "evidence": {
             "classification": "perfect",
             "rhyme_strength": 1.0,
             "correspondence_width": 2,
             "morphological_echo": false,
-            "shared_orthographic_suffix": "est"
+            "shared_orthographic_suffix": "e"
           },
           "display": {
             "highlight_phonemes": true,
             "confidence": 0.9,
             "interest": 0.73,
             "interest_rank": 2
-          }
-        },
-        {
-          "type": "multisyllabic_rhyme",
-          "lines": [
-            22,
-            23
-          ],
-          "spans": [
-            {
-              "line": 22,
-              "text": "the bay"
-            },
-            {
-              "line": 23,
-              "text": "makin pay"
-            }
-          ],
-          "headline": "Multisyllabic rhyme: the bay / makin pay",
-          "evidence": {
-            "classification": "perfect",
-            "rhyme_strength": 1.0,
-            "correspondence_width": 2,
-            "morphological_echo": false,
-            "shared_orthographic_suffix": "ay"
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.9,
-            "interest": 0.73,
-            "interest_rank": 3
           }
         },
         {
@@ -2775,7 +2809,7 @@
             "highlight_phonemes": true,
             "confidence": 0.85,
             "interest": 0.72,
-            "interest_rank": 4
+            "interest_rank": 3
           }
         },
         {
@@ -2806,7 +2840,69 @@
             "highlight_phonemes": true,
             "confidence": 0.854,
             "interest": 0.7175,
+            "interest_rank": 4
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            51,
+            53
+          ],
+          "spans": [
+            {
+              "line": 51,
+              "text": "throw grams"
+            },
+            {
+              "line": 53,
+              "text": "slow jam"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: throw grams / slow jam",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.867,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8269,
+            "interest": 0.71,
             "interest_rank": 5
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            57,
+            63
+          ],
+          "spans": [
+            {
+              "line": 57,
+              "text": "back down"
+            },
+            {
+              "line": 63,
+              "text": "that's right"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: back down / that's right",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.77448,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.776,
+            "interest": 0.6962,
+            "interest_rank": 6
           }
         },
         {
@@ -2834,7 +2930,7 @@
             "highlight_phonemes": true,
             "confidence": 0.7622,
             "interest": 0.6399,
-            "interest_rank": 6
+            "interest_rank": 7
           }
         },
         {
@@ -2862,37 +2958,6 @@
             "highlight_phonemes": true,
             "confidence": 0.755,
             "interest": 0.637,
-            "interest_rank": 7
-          }
-        },
-        {
-          "type": "multisyllabic_rhyme",
-          "lines": [
-            13,
-            20
-          ],
-          "spans": [
-            {
-              "line": 13,
-              "text": "hemp be"
-            },
-            {
-              "line": 20,
-              "text": "watch me"
-            }
-          ],
-          "headline": "Multisyllabic rhyme: hemp be / watch me",
-          "evidence": {
-            "classification": "perfect",
-            "rhyme_strength": 1.0,
-            "correspondence_width": 2,
-            "morphological_echo": true,
-            "shared_orthographic_suffix": "e"
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.9,
-            "interest": 0.61,
             "interest_rank": 8
           }
         }
@@ -2951,36 +3016,44 @@
           "status": "experimental",
           "participating_lines": 36
         },
+        "end_rhyme_grouping": {
+          "raw": 3.6,
+          "unit": "mean_rhyme_group_size_in_lines",
+          "percentile": null,
+          "status": "experimental",
+          "max_group_size": 12,
+          "group_count": 10
+        },
         "multisyllabic_rhyme": {
-          "raw": 1.393939393939394,
+          "raw": 1.3333333333333333,
           "unit": "mean_correspondence_width_in_nuclei_over_end_rhyme_events",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 15,
-          "fraction_width_2plus": 0.45454545454545453,
+          "supporting_events": 12,
+          "fraction_width_2plus": 0.36363636363636365,
           "fraction_width_3plus": 0.030303030303030304
         },
         "internal_rhyme_density": {
-          "raw": 0.8170731707317073,
+          "raw": 0.7560975609756098,
           "unit": "greedy_nonoverlapping_internal_rhyme_links_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 67,
-          "raw_pair_events": 83
+          "supporting_events": 62,
+          "raw_pair_events": 76
         },
         "sound_texture_density": {
-          "raw": 0.7926829268292683,
+          "raw": 0.6951219512195121,
           "unit": "end_assonance_or_consonance_events_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 65
+          "supporting_events": 57
         },
         "internal_sound_texture_density": {
-          "raw": 1.9024390243902438,
+          "raw": 1.8414634146341464,
           "unit": "internal_assonance_or_consonance_events_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 156
+          "supporting_events": 151
         },
         "slant_control": {
           "raw": 0.81336456,
@@ -2990,11 +3063,11 @@
           "supporting_events": 25
         },
         "echo_cheapness": {
-          "raw": 0.15151515151515152,
+          "raw": 0.030303030303030304,
           "unit": "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 5
+          "supporting_events": 1
         },
         "structural_consistency": {
           "raw": 0.6941500076522935,
@@ -3019,30 +3092,33 @@
       },
       "top_findings": [
         {
-          "type": "internal_rhyme_cluster",
+          "type": "multisyllabic_rhyme",
           "lines": [
-            45
+            83,
+            84
           ],
           "spans": [
             {
-              "line": 45,
-              "text": "right"
+              "line": 83,
+              "text": "bitches bleed"
             },
             {
-              "line": 45,
-              "text": "beside"
+              "line": 84,
+              "text": "corrupted seed"
             }
           ],
-          "headline": "Internal rhyme cluster on line 46: right / beside",
+          "headline": "Multisyllabic rhyme: bitches bleed / corrupted seed",
           "evidence": {
-            "classification": "slant",
-            "rhyme_strength": 0.9316,
-            "cluster_size": 6
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 3,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": "eed"
           },
           "display": {
             "highlight_phonemes": true,
-            "confidence": 0.8158,
-            "interest": 0.7463,
+            "confidence": 0.9,
+            "interest": 0.81,
             "interest_rank": 1
           }
         },
@@ -3154,45 +3230,14 @@
           "headline": "Internal rhyme cluster on line 36: now / so",
           "evidence": {
             "classification": "slant",
-            "rhyme_strength": 0.92668,
+            "rhyme_strength": 0.8731,
             "cluster_size": 4
           },
           "display": {
             "highlight_phonemes": true,
-            "confidence": 0.8133,
-            "interest": 0.7053,
+            "confidence": 0.7865,
+            "interest": 0.6946,
             "interest_rank": 5
-          }
-        },
-        {
-          "type": "multisyllabic_rhyme",
-          "lines": [
-            83,
-            84
-          ],
-          "spans": [
-            {
-              "line": 83,
-              "text": "bitches bleed"
-            },
-            {
-              "line": 84,
-              "text": "corrupted seed"
-            }
-          ],
-          "headline": "Multisyllabic rhyme: bitches bleed / corrupted seed",
-          "evidence": {
-            "classification": "perfect",
-            "rhyme_strength": 1.0,
-            "correspondence_width": 3,
-            "morphological_echo": true,
-            "shared_orthographic_suffix": "eed"
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.9,
-            "interest": 0.69,
-            "interest_rank": 6
           }
         },
         {
@@ -3211,6 +3256,34 @@
             }
           ],
           "headline": "Internal rhyme cluster on line 7: now / how",
+          "evidence": {
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "cluster_size": 3
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.85,
+            "interest": 0.675,
+            "interest_rank": 6
+          }
+        },
+        {
+          "type": "internal_rhyme_cluster",
+          "lines": [
+            15
+          ],
+          "spans": [
+            {
+              "line": 15,
+              "text": "scars"
+            },
+            {
+              "line": 15,
+              "text": "cars"
+            }
+          ],
+          "headline": "Internal rhyme cluster on line 16: scars / cars",
           "evidence": {
             "classification": "perfect",
             "rhyme_strength": 1.0,
@@ -3295,64 +3368,72 @@
       },
       "dimensions": {
         "end_rhyme_density": {
-          "raw": 0.25609756097560976,
+          "raw": 0.24390243902439024,
           "unit": "greedy_nonoverlapping_end_rhyme_links_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 21,
-          "raw_pair_events": 55
+          "supporting_events": 20,
+          "raw_pair_events": 54
         },
         "end_rhyme_participation": {
-          "raw": 0.6097560975609756,
+          "raw": 0.5853658536585366,
           "unit": "fraction_of_lines_participating_in_end_rhyme",
           "percentile": null,
           "status": "experimental",
-          "participating_lines": 50
+          "participating_lines": 48
+        },
+        "end_rhyme_grouping": {
+          "raw": 3.4285714285714284,
+          "unit": "mean_rhyme_group_size_in_lines",
+          "percentile": null,
+          "status": "experimental",
+          "max_group_size": 11,
+          "group_count": 14
         },
         "multisyllabic_rhyme": {
-          "raw": 1.5272727272727273,
+          "raw": 1.2777777777777777,
           "unit": "mean_correspondence_width_in_nuclei_over_end_rhyme_events",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 26,
-          "fraction_width_2plus": 0.4727272727272727,
-          "fraction_width_3plus": 0.05454545454545454
+          "supporting_events": 17,
+          "fraction_width_2plus": 0.3148148148148148,
+          "fraction_width_3plus": 0.037037037037037035
         },
         "internal_rhyme_density": {
-          "raw": 0.8536585365853658,
+          "raw": 0.7926829268292683,
           "unit": "greedy_nonoverlapping_internal_rhyme_links_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 70,
-          "raw_pair_events": 108
+          "supporting_events": 65,
+          "raw_pair_events": 102
         },
         "sound_texture_density": {
-          "raw": 0.9024390243902439,
+          "raw": 0.8292682926829268,
           "unit": "end_assonance_or_consonance_events_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 74
+          "supporting_events": 68
         },
         "internal_sound_texture_density": {
-          "raw": 2.524390243902439,
+          "raw": 2.5,
           "unit": "internal_assonance_or_consonance_events_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 207
+          "supporting_events": 205
         },
         "slant_control": {
-          "raw": 0.8172931777777778,
+          "raw": 0.8164734772727272,
           "unit": "mean_uncalibrated_slant_strength",
           "percentile": null,
           "status": "uncalibrated",
-          "supporting_events": 45
+          "supporting_events": 44
         },
         "echo_cheapness": {
-          "raw": 0.07272727272727272,
+          "raw": 0.018518518518518517,
           "unit": "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 4
+          "supporting_events": 1
         },
         "structural_consistency": {
           "raw": 0.6863990332350971,
@@ -3376,37 +3457,6 @@
         }
       },
       "top_findings": [
-        {
-          "type": "multisyllabic_rhyme",
-          "lines": [
-            23,
-            24
-          ],
-          "spans": [
-            {
-              "line": 23,
-              "text": "stinkin memories"
-            },
-            {
-              "line": 24,
-              "text": "drinkin hennessy"
-            }
-          ],
-          "headline": "Multisyllabic rhyme: stinkin memories / drinkin hennessy",
-          "evidence": {
-            "classification": "slant",
-            "rhyme_strength": 0.829533,
-            "correspondence_width": 5,
-            "morphological_echo": false,
-            "shared_orthographic_suffix": ""
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.8062,
-            "interest": 0.9444,
-            "interest_rank": 1
-          }
-        },
         {
           "type": "multisyllabic_rhyme",
           "lines": [
@@ -3435,38 +3485,38 @@
             "highlight_phonemes": true,
             "confidence": 0.9,
             "interest": 0.81,
-            "interest_rank": 2
+            "interest_rank": 1
           }
         },
         {
           "type": "multisyllabic_rhyme",
           "lines": [
-            14,
-            15
+            23,
+            24
           ],
           "spans": [
             {
-              "line": 14,
-              "text": "booty calls"
+              "line": 23,
+              "text": "stinkin memories"
             },
             {
-              "line": 15,
-              "text": "you recall"
+              "line": 24,
+              "text": "drinkin hennessy"
             }
           ],
-          "headline": "Multisyllabic rhyme: booty calls / you recall",
+          "headline": "Multisyllabic rhyme: stinkin memories / drinkin hennessy",
           "evidence": {
             "classification": "slant",
-            "rhyme_strength": 0.867,
+            "rhyme_strength": 0.829533,
             "correspondence_width": 3,
             "morphological_echo": false,
             "shared_orthographic_suffix": ""
           },
           "display": {
             "highlight_phonemes": true,
-            "confidence": 0.8269,
-            "interest": 0.79,
-            "interest_rank": 3
+            "confidence": 0.8062,
+            "interest": 0.7844,
+            "interest_rank": 2
           }
         },
         {
@@ -3494,35 +3544,7 @@
             "highlight_phonemes": true,
             "confidence": 0.85,
             "interest": 0.76,
-            "interest_rank": 4
-          }
-        },
-        {
-          "type": "internal_rhyme_cluster",
-          "lines": [
-            22
-          ],
-          "spans": [
-            {
-              "line": 22,
-              "text": "don't"
-            },
-            {
-              "line": 22,
-              "text": "alone"
-            }
-          ],
-          "headline": "Internal rhyme cluster on line 23: don't / alone",
-          "evidence": {
-            "classification": "perfect",
-            "rhyme_strength": 1.0,
-            "cluster_size": 8
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.85,
-            "interest": 0.76,
-            "interest_rank": 5
+            "interest_rank": 3
           }
         },
         {
@@ -3550,35 +3572,63 @@
             "highlight_phonemes": true,
             "confidence": 0.85,
             "interest": 0.76,
-            "interest_rank": 6
+            "interest_rank": 4
           }
         },
         {
           "type": "internal_rhyme_cluster",
           "lines": [
-            90
+            22
           ],
           "spans": [
             {
-              "line": 90,
-              "text": "lie"
+              "line": 22,
+              "text": "don't"
             },
             {
-              "line": 90,
-              "text": "away"
+              "line": 22,
+              "text": "alone"
             }
           ],
-          "headline": "Internal rhyme cluster on line 91: lie / away",
+          "headline": "Internal rhyme cluster on line 23: don't / alone",
           "evidence": {
-            "classification": "slant",
-            "rhyme_strength": 0.89964,
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
             "cluster_size": 6
           },
           "display": {
             "highlight_phonemes": true,
-            "confidence": 0.7998,
-            "interest": 0.7399,
-            "interest_rank": 7
+            "confidence": 0.85,
+            "interest": 0.76,
+            "interest_rank": 5
+          }
+        },
+        {
+          "type": "internal_rhyme_cluster",
+          "lines": [
+            67
+          ],
+          "spans": [
+            {
+              "line": 67,
+              "text": "cause"
+            },
+            {
+              "line": 67,
+              "text": "goes"
+            }
+          ],
+          "headline": "Internal rhyme cluster on line 68: cause / goes",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.88872,
+            "cluster_size": 6
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.7944,
+            "interest": 0.7377,
+            "interest_rank": 6
           }
         },
         {
@@ -3598,6 +3648,37 @@
             }
           ],
           "headline": "Multisyllabic rhyme: ya gone / goes on",
+          "evidence": {
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.73,
+            "interest_rank": 7
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            84,
+            86
+          ],
+          "spans": [
+            {
+              "line": 84,
+              "text": "you're gone"
+            },
+            {
+              "line": 86,
+              "text": "goes on"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: you're gone / goes on",
           "evidence": {
             "classification": "perfect",
             "rhyme_strength": 1.0,
@@ -3661,43 +3742,51 @@
       },
       "dimensions": {
         "end_rhyme_density": {
-          "raw": 0.23232323232323232,
+          "raw": 0.2222222222222222,
           "unit": "greedy_nonoverlapping_end_rhyme_links_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 23,
-          "raw_pair_events": 43
+          "supporting_events": 22,
+          "raw_pair_events": 39
         },
         "end_rhyme_participation": {
-          "raw": 0.5454545454545454,
+          "raw": 0.5252525252525253,
           "unit": "fraction_of_lines_participating_in_end_rhyme",
           "percentile": null,
           "status": "experimental",
-          "participating_lines": 54
+          "participating_lines": 52
+        },
+        "end_rhyme_grouping": {
+          "raw": 2.736842105263158,
+          "unit": "mean_rhyme_group_size_in_lines",
+          "percentile": null,
+          "status": "experimental",
+          "max_group_size": 8,
+          "group_count": 19
         },
         "multisyllabic_rhyme": {
-          "raw": 1.4186046511627908,
+          "raw": 1.1025641025641026,
           "unit": "mean_correspondence_width_in_nuclei_over_end_rhyme_events",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 15,
-          "fraction_width_2plus": 0.3488372093023256,
-          "fraction_width_3plus": 0.11627906976744186
+          "supporting_events": 9,
+          "fraction_width_2plus": 0.23076923076923078,
+          "fraction_width_3plus": 0.05128205128205128
         },
         "internal_rhyme_density": {
-          "raw": 0.7272727272727273,
+          "raw": 0.696969696969697,
           "unit": "greedy_nonoverlapping_internal_rhyme_links_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 72,
-          "raw_pair_events": 98
+          "supporting_events": 69,
+          "raw_pair_events": 94
         },
         "sound_texture_density": {
-          "raw": 0.7777777777777778,
+          "raw": 0.7373737373737373,
           "unit": "end_assonance_or_consonance_events_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 77
+          "supporting_events": 73
         },
         "internal_sound_texture_density": {
           "raw": 2.1616161616161618,
@@ -3707,18 +3796,18 @@
           "supporting_events": 214
         },
         "slant_control": {
-          "raw": 0.8135306666666666,
+          "raw": 0.8042230769230769,
           "unit": "mean_uncalibrated_slant_strength",
           "percentile": null,
           "status": "uncalibrated",
-          "supporting_events": 30
+          "supporting_events": 26
         },
         "echo_cheapness": {
-          "raw": 0.18604651162790697,
+          "raw": 0.07692307692307693,
           "unit": "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 8
+          "supporting_events": 3
         },
         "structural_consistency": {
           "raw": 0.6862641547355806,
@@ -3776,37 +3865,6 @@
         {
           "type": "multisyllabic_rhyme",
           "lines": [
-            38,
-            39
-          ],
-          "spans": [
-            {
-              "line": 38,
-              "text": "didn't finish"
-            },
-            {
-              "line": 39,
-              "text": "a menace"
-            }
-          ],
-          "headline": "Multisyllabic rhyme: didn't finish / a menace",
-          "evidence": {
-            "classification": "slant",
-            "rhyme_strength": 0.90806,
-            "correspondence_width": 3,
-            "morphological_echo": false,
-            "shared_orthographic_suffix": ""
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.8494,
-            "interest": 0.7962,
-            "interest_rank": 2
-          }
-        },
-        {
-          "type": "multisyllabic_rhyme",
-          "lines": [
             72,
             73
           ],
@@ -3832,7 +3890,7 @@
             "highlight_phonemes": true,
             "confidence": 0.8174,
             "interest": 0.7875,
-            "interest_rank": 3
+            "interest_rank": 2
           }
         },
         {
@@ -3860,7 +3918,7 @@
             "highlight_phonemes": true,
             "confidence": 0.85,
             "interest": 0.76,
-            "interest_rank": 4
+            "interest_rank": 3
           }
         },
         {
@@ -3888,6 +3946,37 @@
             "highlight_phonemes": true,
             "confidence": 0.85,
             "interest": 0.76,
+            "interest_rank": 4
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            28,
+            29
+          ],
+          "spans": [
+            {
+              "line": 28,
+              "text": "real g's"
+            },
+            {
+              "line": 29,
+              "text": "f peace"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: real g's / f peace",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.9316,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8624,
+            "interest": 0.7197,
             "interest_rank": 5
           }
         },
@@ -3920,37 +4009,6 @@
           }
         },
         {
-          "type": "multisyllabic_rhyme",
-          "lines": [
-            111,
-            113
-          ],
-          "spans": [
-            {
-              "line": 111,
-              "text": "the paper"
-            },
-            {
-              "line": 113,
-              "text": "the caper"
-            }
-          ],
-          "headline": "Multisyllabic rhyme: the paper / the caper",
-          "evidence": {
-            "classification": "multisyllabic_perfect",
-            "rhyme_strength": 1.0,
-            "correspondence_width": 3,
-            "morphological_echo": true,
-            "shared_orthographic_suffix": "aper"
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.9,
-            "interest": 0.69,
-            "interest_rank": 7
-          }
-        },
-        {
           "type": "internal_rhyme_cluster",
           "lines": [
             40
@@ -3975,6 +4033,37 @@
             "highlight_phonemes": true,
             "confidence": 0.7575,
             "interest": 0.683,
+            "interest_rank": 7
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            108,
+            109
+          ],
+          "spans": [
+            {
+              "line": 108,
+              "text": "style taker"
+            },
+            {
+              "line": 109,
+              "text": "a faker"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: style taker / a faker",
+          "evidence": {
+            "classification": "multisyllabic_perfect",
+            "rhyme_strength": 1.0,
+            "correspondence_width": 2,
+            "morphological_echo": true,
+            "shared_orthographic_suffix": "aker"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.9,
+            "interest": 0.61,
             "interest_rank": 8
           }
         }
@@ -3998,7 +4087,7 @@
         "repaired_tokens": 33,
         "g2p_predicted_tokens": 0,
         "total_tokens": 763,
-        "analysis_confidence": "high",
+        "analysis_confidence": "medium",
         "unknown_words": [
           "25",
           "blurried",
@@ -4011,64 +4100,72 @@
       },
       "dimensions": {
         "end_rhyme_density": {
-          "raw": 0.2235294117647059,
+          "raw": 0.2,
           "unit": "greedy_nonoverlapping_end_rhyme_links_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 19,
-          "raw_pair_events": 57
+          "supporting_events": 17,
+          "raw_pair_events": 54
         },
         "end_rhyme_participation": {
-          "raw": 0.5411764705882353,
+          "raw": 0.4823529411764706,
           "unit": "fraction_of_lines_participating_in_end_rhyme",
           "percentile": null,
           "status": "experimental",
-          "participating_lines": 46
+          "participating_lines": 41
+        },
+        "end_rhyme_grouping": {
+          "raw": 3.727272727272727,
+          "unit": "mean_rhyme_group_size_in_lines",
+          "percentile": null,
+          "status": "experimental",
+          "max_group_size": 14,
+          "group_count": 11
         },
         "multisyllabic_rhyme": {
-          "raw": 2,
+          "raw": 1.7037037037037037,
           "unit": "mean_correspondence_width_in_nuclei_over_end_rhyme_events",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 45,
-          "fraction_width_2plus": 0.7894736842105263,
-          "fraction_width_3plus": 0.19298245614035087
+          "supporting_events": 39,
+          "fraction_width_2plus": 0.7222222222222222,
+          "fraction_width_3plus": 0.09259259259259259
         },
         "internal_rhyme_density": {
-          "raw": 0.8588235294117647,
+          "raw": 0.8470588235294118,
           "unit": "greedy_nonoverlapping_internal_rhyme_links_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 73,
-          "raw_pair_events": 145
+          "supporting_events": 72,
+          "raw_pair_events": 144
         },
         "sound_texture_density": {
-          "raw": 0.788235294117647,
+          "raw": 0.7764705882352941,
           "unit": "end_assonance_or_consonance_events_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 67
+          "supporting_events": 66
         },
         "internal_sound_texture_density": {
-          "raw": 1.588235294117647,
+          "raw": 1.4941176470588236,
           "unit": "internal_assonance_or_consonance_events_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 135
+          "supporting_events": 127
         },
         "slant_control": {
-          "raw": 0.8431022264150944,
+          "raw": 0.84243476,
           "unit": "mean_uncalibrated_slant_strength",
           "percentile": null,
           "status": "uncalibrated",
-          "supporting_events": 53
+          "supporting_events": 50
         },
         "echo_cheapness": {
-          "raw": 0.24561403508771928,
+          "raw": 0.2037037037037037,
           "unit": "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 14
+          "supporting_events": 11
         },
         "structural_consistency": {
           "raw": 0.6389857572401043,
@@ -4126,31 +4223,31 @@
         {
           "type": "multisyllabic_rhyme",
           "lines": [
-            73,
-            75
+            33,
+            40
           ],
           "spans": [
             {
-              "line": 73,
-              "text": "extra stressin"
+              "line": 33,
+              "text": "world baby"
             },
             {
-              "line": 75,
-              "text": "this suppression"
+              "line": 40,
+              "text": "i'm dreamin"
             }
           ],
-          "headline": "Multisyllabic rhyme: extra stressin / this suppression",
+          "headline": "Multisyllabic rhyme: world baby / i'm dreamin",
           "evidence": {
             "classification": "slant",
-            "rhyme_strength": 0.79658,
-            "correspondence_width": 4,
+            "rhyme_strength": 0.72266,
+            "correspondence_width": 3,
             "morphological_echo": false,
-            "shared_orthographic_suffix": "n"
+            "shared_orthographic_suffix": ""
           },
           "display": {
             "highlight_phonemes": true,
-            "confidence": 0.7881,
-            "interest": 0.8595,
+            "confidence": 0.7475,
+            "interest": 0.7684,
             "interest_rank": 2
           }
         },
@@ -4239,68 +4336,6 @@
           }
         },
         {
-          "type": "multisyllabic_rhyme",
-          "lines": [
-            75,
-            76
-          ],
-          "spans": [
-            {
-              "line": 75,
-              "text": "this suppression"
-            },
-            {
-              "line": 76,
-              "text": "askin questions"
-            }
-          ],
-          "headline": "Multisyllabic rhyme: this suppression / askin questions",
-          "evidence": {
-            "classification": "slant",
-            "rhyme_strength": 0.8404,
-            "correspondence_width": 4,
-            "morphological_echo": true,
-            "shared_orthographic_suffix": ""
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.8122,
-            "interest": 0.7461,
-            "interest_rank": 6
-          }
-        },
-        {
-          "type": "multisyllabic_rhyme",
-          "lines": [
-            75,
-            79
-          ],
-          "spans": [
-            {
-              "line": 75,
-              "text": "this suppression"
-            },
-            {
-              "line": 79,
-              "text": "asks-es questions"
-            }
-          ],
-          "headline": "Multisyllabic rhyme: this suppression / asks-es questions",
-          "evidence": {
-            "classification": "slant",
-            "rhyme_strength": 0.8404,
-            "correspondence_width": 4,
-            "morphological_echo": true,
-            "shared_orthographic_suffix": ""
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.8122,
-            "interest": 0.7461,
-            "interest_rank": 7
-          }
-        },
-        {
           "type": "internal_rhyme_cluster",
           "lines": [
             50
@@ -4325,6 +4360,68 @@
             "highlight_phonemes": true,
             "confidence": 0.8044,
             "interest": 0.7418,
+            "interest_rank": 6
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            77,
+            79
+          ],
+          "spans": [
+            {
+              "line": 77,
+              "text": "without possessions"
+            },
+            {
+              "line": 79,
+              "text": "asks-es questions"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: without possessions / asks-es questions",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.9069,
+            "correspondence_width": 3,
+            "morphological_echo": true,
+            "shared_orthographic_suffix": "ions"
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8488,
+            "interest": 0.676,
+            "interest_rank": 7
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            75,
+            76
+          ],
+          "spans": [
+            {
+              "line": 75,
+              "text": "this suppression"
+            },
+            {
+              "line": 76,
+              "text": "askin questions"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: this suppression / askin questions",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.8404,
+            "correspondence_width": 3,
+            "morphological_echo": true,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8122,
+            "interest": 0.6661,
             "interest_rank": 8
           }
         }
@@ -4372,22 +4469,30 @@
           "status": "experimental",
           "participating_lines": 36
         },
+        "end_rhyme_grouping": {
+          "raw": 5.142857142857143,
+          "unit": "mean_rhyme_group_size_in_lines",
+          "percentile": null,
+          "status": "experimental",
+          "max_group_size": 15,
+          "group_count": 7
+        },
         "multisyllabic_rhyme": {
-          "raw": 1.530612244897959,
+          "raw": 1.163265306122449,
           "unit": "mean_correspondence_width_in_nuclei_over_end_rhyme_events",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 18,
-          "fraction_width_2plus": 0.3673469387755102,
-          "fraction_width_3plus": 0.20408163265306123
+          "supporting_events": 13,
+          "fraction_width_2plus": 0.2653061224489796,
+          "fraction_width_3plus": 0.14285714285714285
         },
         "internal_rhyme_density": {
-          "raw": 0.7868852459016393,
+          "raw": 0.7377049180327869,
           "unit": "greedy_nonoverlapping_internal_rhyme_links_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 48,
-          "raw_pair_events": 59
+          "supporting_events": 45,
+          "raw_pair_events": 56
         },
         "sound_texture_density": {
           "raw": 1.2950819672131149,
@@ -4397,11 +4502,11 @@
           "supporting_events": 79
         },
         "internal_sound_texture_density": {
-          "raw": 2.0655737704918034,
+          "raw": 2.0327868852459017,
           "unit": "internal_assonance_or_consonance_events_per_line",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 126
+          "supporting_events": 124
         },
         "slant_control": {
           "raw": 0.7906027906976745,
@@ -4411,11 +4516,11 @@
           "supporting_events": 43
         },
         "echo_cheapness": {
-          "raw": 0.061224489795918366,
+          "raw": 0.0,
           "unit": "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 3
+          "supporting_events": 0
         },
         "structural_consistency": {
           "raw": 0.7558028681242137,
@@ -4439,68 +4544,6 @@
         }
       },
       "top_findings": [
-        {
-          "type": "multisyllabic_rhyme",
-          "lines": [
-            67,
-            69
-          ],
-          "spans": [
-            {
-              "line": 67,
-              "text": "getting crazy"
-            },
-            {
-              "line": 69,
-              "text": "wanting babies"
-            }
-          ],
-          "headline": "Multisyllabic rhyme: getting crazy / wanting babies",
-          "evidence": {
-            "classification": "slant",
-            "rhyme_strength": 0.867,
-            "correspondence_width": 4,
-            "morphological_echo": false,
-            "shared_orthographic_suffix": ""
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.8269,
-            "interest": 0.87,
-            "interest_rank": 1
-          }
-        },
-        {
-          "type": "multisyllabic_rhyme",
-          "lines": [
-            43,
-            44
-          ],
-          "spans": [
-            {
-              "line": 43,
-              "text": "nothing left"
-            },
-            {
-              "line": 44,
-              "text": "couldn't rest"
-            }
-          ],
-          "headline": "Multisyllabic rhyme: nothing left / couldn't rest",
-          "evidence": {
-            "classification": "slant",
-            "rhyme_strength": 0.9088,
-            "correspondence_width": 3,
-            "morphological_echo": false,
-            "shared_orthographic_suffix": "t"
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.8498,
-            "interest": 0.7963,
-            "interest_rank": 2
-          }
-        },
         {
           "type": "multisyllabic_rhyme",
           "lines": [
@@ -4529,7 +4572,38 @@
             "highlight_phonemes": true,
             "confidence": 0.8269,
             "interest": 0.79,
-            "interest_rank": 3
+            "interest_rank": 1
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            67,
+            69
+          ],
+          "spans": [
+            {
+              "line": 67,
+              "text": "getting crazy"
+            },
+            {
+              "line": 69,
+              "text": "wanting babies"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: getting crazy / wanting babies",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.867,
+            "correspondence_width": 3,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8269,
+            "interest": 0.79,
+            "interest_rank": 2
           }
         },
         {
@@ -4560,7 +4634,7 @@
             "highlight_phonemes": true,
             "confidence": 0.7947,
             "interest": 0.7813,
-            "interest_rank": 4
+            "interest_rank": 3
           }
         },
         {
@@ -4588,35 +4662,7 @@
             "highlight_phonemes": true,
             "confidence": 0.85,
             "interest": 0.76,
-            "interest_rank": 5
-          }
-        },
-        {
-          "type": "internal_rhyme_cluster",
-          "lines": [
-            20
-          ],
-          "spans": [
-            {
-              "line": 20,
-              "text": "years"
-            },
-            {
-              "line": 20,
-              "text": "tears"
-            }
-          ],
-          "headline": "Internal rhyme cluster on line 21: years / tears",
-          "evidence": {
-            "classification": "perfect",
-            "rhyme_strength": 1.0,
-            "cluster_size": 3
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.85,
-            "interest": 0.675,
-            "interest_rank": 6
+            "interest_rank": 4
           }
         },
         {
@@ -4644,6 +4690,62 @@
             "highlight_phonemes": true,
             "confidence": 0.7968,
             "interest": 0.6537,
+            "interest_rank": 5
+          }
+        },
+        {
+          "type": "internal_rhyme_cluster",
+          "lines": [
+            16
+          ],
+          "spans": [
+            {
+              "line": 16,
+              "text": "streets"
+            },
+            {
+              "line": 16,
+              "text": "peace"
+            }
+          ],
+          "headline": "Internal rhyme cluster on line 17: streets / peace",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.867,
+            "cluster_size": 3
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.7835,
+            "interest": 0.6484,
+            "interest_rank": 6
+          }
+        },
+        {
+          "type": "internal_rhyme_cluster",
+          "lines": [
+            20
+          ],
+          "spans": [
+            {
+              "line": 20,
+              "text": "years"
+            },
+            {
+              "line": 20,
+              "text": "tears"
+            }
+          ],
+          "headline": "Internal rhyme cluster on line 21: years / tears",
+          "evidence": {
+            "classification": "perfect",
+            "rhyme_strength": 1.0,
+            "cluster_size": 2
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.85,
+            "interest": 0.63,
             "interest_rank": 7
           }
         },
@@ -4731,14 +4833,22 @@
           "status": "experimental",
           "participating_lines": 27
         },
+        "end_rhyme_grouping": {
+          "raw": 3,
+          "unit": "mean_rhyme_group_size_in_lines",
+          "percentile": null,
+          "status": "experimental",
+          "max_group_size": 9,
+          "group_count": 9
+        },
         "multisyllabic_rhyme": {
-          "raw": 1.56,
+          "raw": 1.08,
           "unit": "mean_correspondence_width_in_nuclei_over_end_rhyme_events",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 11,
-          "fraction_width_2plus": 0.44,
-          "fraction_width_3plus": 0.16
+          "supporting_events": 4,
+          "fraction_width_2plus": 0.16,
+          "fraction_width_3plus": 0.08
         },
         "internal_rhyme_density": {
           "raw": 0.6938775510204082,
@@ -4770,11 +4880,11 @@
           "supporting_events": 23
         },
         "echo_cheapness": {
-          "raw": 0.12,
+          "raw": 0.0,
           "unit": "fraction_of_end_rhymes_with_shared_orthographic_or_grammatical_ending",
           "percentile": null,
           "status": "experimental",
-          "supporting_events": 3
+          "supporting_events": 0
         },
         "structural_consistency": {
           "raw": 0.661587000105653,
@@ -4861,68 +4971,6 @@
           }
         },
         {
-          "type": "multisyllabic_rhyme",
-          "lines": [
-            20,
-            21
-          ],
-          "spans": [
-            {
-              "line": 20,
-              "text": "looks dreary"
-            },
-            {
-              "line": 21,
-              "text": "it clearly"
-            }
-          ],
-          "headline": "Multisyllabic rhyme: looks dreary / it clearly",
-          "evidence": {
-            "classification": "slant",
-            "rhyme_strength": 0.867,
-            "correspondence_width": 3,
-            "morphological_echo": false,
-            "shared_orthographic_suffix": "y"
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.8269,
-            "interest": 0.79,
-            "interest_rank": 3
-          }
-        },
-        {
-          "type": "multisyllabic_rhyme",
-          "lines": [
-            43,
-            45
-          ],
-          "spans": [
-            {
-              "line": 43,
-              "text": "get discouraged"
-            },
-            {
-              "line": 45,
-              "text": "the courage"
-            }
-          ],
-          "headline": "Multisyllabic rhyme: get discouraged / the courage",
-          "evidence": {
-            "classification": "slant",
-            "rhyme_strength": 0.867,
-            "correspondence_width": 3,
-            "morphological_echo": false,
-            "shared_orthographic_suffix": ""
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.8269,
-            "interest": 0.79,
-            "interest_rank": 4
-          }
-        },
-        {
           "type": "internal_rhyme_cluster",
           "lines": [
             18
@@ -4947,7 +4995,7 @@
             "highlight_phonemes": true,
             "confidence": 0.7778,
             "interest": 0.7311,
-            "interest_rank": 5
+            "interest_rank": 3
           }
         },
         {
@@ -4975,38 +5023,7 @@
             "highlight_phonemes": true,
             "confidence": 0.85,
             "interest": 0.72,
-            "interest_rank": 6
-          }
-        },
-        {
-          "type": "multisyllabic_rhyme",
-          "lines": [
-            4,
-            6
-          ],
-          "spans": [
-            {
-              "line": 4,
-              "text": "my hands"
-            },
-            {
-              "line": 6,
-              "text": "of guns"
-            }
-          ],
-          "headline": "Multisyllabic rhyme: my hands / of guns",
-          "evidence": {
-            "classification": "slant",
-            "rhyme_strength": 0.89288,
-            "correspondence_width": 2,
-            "morphological_echo": false,
-            "shared_orthographic_suffix": "s"
-          },
-          "display": {
-            "highlight_phonemes": true,
-            "confidence": 0.8411,
-            "interest": 0.7139,
-            "interest_rank": 7
+            "interest_rank": 4
           }
         },
         {
@@ -5034,6 +5051,96 @@
             "highlight_phonemes": true,
             "confidence": 0.8297,
             "interest": 0.7119,
+            "interest_rank": 5
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            43,
+            45
+          ],
+          "spans": [
+            {
+              "line": 43,
+              "text": "get discouraged"
+            },
+            {
+              "line": 45,
+              "text": "the courage"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: get discouraged / the courage",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.867,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.8269,
+            "interest": 0.71,
+            "interest_rank": 6
+          }
+        },
+        {
+          "type": "multisyllabic_rhyme",
+          "lines": [
+            13,
+            18
+          ],
+          "spans": [
+            {
+              "line": 13,
+              "text": "things change"
+            },
+            {
+              "line": 18,
+              "text": "good men"
+            }
+          ],
+          "headline": "Multisyllabic rhyme: things change / good men",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.74532,
+            "correspondence_width": 2,
+            "morphological_echo": false,
+            "shared_orthographic_suffix": ""
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.7599,
+            "interest": 0.6918,
+            "interest_rank": 7
+          }
+        },
+        {
+          "type": "internal_rhyme_cluster",
+          "lines": [
+            5
+          ],
+          "spans": [
+            {
+              "line": 5,
+              "text": "red"
+            },
+            {
+              "line": 5,
+              "text": "sun"
+            }
+          ],
+          "headline": "Internal rhyme cluster on line 6: red / sun",
+          "evidence": {
+            "classification": "slant",
+            "rhyme_strength": 0.88344,
+            "cluster_size": 3
+          },
+          "display": {
+            "highlight_phonemes": true,
+            "confidence": 0.7917,
+            "interest": 0.6517,
             "interest_rank": 8
           }
         }

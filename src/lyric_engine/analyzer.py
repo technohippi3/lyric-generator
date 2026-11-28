@@ -38,30 +38,72 @@ def _best_phonemes(phrase: str, resolver: PronunciationResolver) -> tuple[str, .
     return tuple(phoneme for hyp in streams[0] for phoneme in hyp.phonemes)
 
 
-def _correspondence_width(a: str, b: str, resolver: PronunciationResolver | None) -> int:
+def _trim_shared_prefix_tokens(a: str, b: str) -> tuple[str, str]:
+    """Drop identical leading tokens and leading function words before width
+    measurement. Repeated words are repetition, not rhyme correspondence, and
+    reduced vowels in shared articles or pronouns match trivially.
+    """
+    ta, tb = a.lower().split(), b.lower().split()
+    while ta and tb and (ta[0] == tb[0] or ta[0] in FUNCTION_WORDS or tb[0] in FUNCTION_WORDS):
+        if ta[0] in FUNCTION_WORDS:
+            ta = ta[1:]
+        elif tb[0] in FUNCTION_WORDS:
+            tb = tb[1:]
+        else:
+            ta, tb = ta[1:], tb[1:]
+    return " ".join(ta) if ta else a, " ".join(tb) if tb else b
+
+
+def _correspondence_width(a: str, b: str, resolver: PronunciationResolver | None, pa: tuple[str, ...] | None = None, pb: tuple[str, ...] | None = None) -> int:
     """Count corresponding vowel nuclei backward from the end of two spans.
 
     Unlike tail nuclei, this measures correspondence across the whole span, so
     a two-word multi like "makin changes / distant strangers" can score wider
-    than a feminine ending such as "thievin / grieving". Alignment substitu-
-    tions below 0.4 count as correspondence; the count stops at the first
-    vowel that does not correspond. This is a heuristic width measure, not a
-    perceptual judgment.
+    than a feminine ending such as "thievin / grieving". A vowel counts only
+    when the vowels themselves match closely and at least one neighbouring
+    aligned consonant within the surrounding syllable region also matches, so
+    open-vowel coincidences in function-word material do not inflate the
+    count. Identical leading tokens are stripped first because repetition is
+    not rhyme correspondence. Alignment substitutions below 0.4 count as
+    correspondence; the count stops at the first vowel that does not
+    correspond. This is a heuristic width measure, not a perceptual judgment.
     """
     from .alignment import align_sequences
-    from .phoneme import is_vowel, phoneme_distance
+    from .phoneme import is_vowel, phoneme_distance, stress_of
 
     resolver = resolver or PronunciationResolver(PronunciationLexicon.default())
-    pa, pb = _best_phonemes(a, resolver), _best_phonemes(b, resolver)
+    if pa is None or pb is None:
+        ta, tb = _trim_shared_prefix_tokens(a, b)
+        pa, pb = _best_phonemes(ta, resolver), _best_phonemes(tb, resolver)
     if not pa or not pb:
         return 0
     alignment = align_sequences(pa, pb)
+    ops = list(alignment.operations)
     width = 0
-    for op in reversed(alignment.operations):
+
+    def has_consonant_support(index: int) -> bool:
+        # Look at the nearest aligned consonant pairs within two positions in
+        # either direction; one close consonant match is enough support.
+        for delta in (-2, -1, 1, 2):
+            neighbour = index + delta
+            if 0 <= neighbour < len(ops):
+                op = ops[neighbour]
+                if op.a is not None and op.b is not None and not is_vowel(op.a) and not is_vowel(op.b):
+                    if phoneme_distance(op.a, op.b) <= 0.4:
+                        return True
+        return False
+
+    for index in range(len(ops) - 1, -1, -1):
+        op = ops[index]
         if op.a is not None and op.b is not None:
             if is_vowel(op.a) and is_vowel(op.b):
                 if phoneme_distance(op.a, op.b) <= 0.4:
-                    width += 1
+                    stressed = (stress_of(op.a) or 0) >= 1 or (stress_of(op.b) or 0) >= 1
+                    if stressed or has_consonant_support(index):
+                        width += 1
+                        continue
+                    # Unstressed vowels without consonant support are neutral:
+                    # they neither extend nor end the correspondence region.
                     continue
                 break
             if not is_vowel(op.a) and not is_vowel(op.b):
@@ -83,27 +125,36 @@ def _correspondence_width(a: str, b: str, resolver: PronunciationResolver | None
 # Families group spellings of the same phonetic ending: -tion/-sion are both
 # /shun/, -ence/-ents share the reduced vowel plus final consonant(s), and so
 # on. The longest match wins.
+# Each family pairs its spellings with the minimum stem length needed before
+# the ending is plausibly a suffix. -ing needs three stem letters because the
+# letter sequence is so often part of the root (king, ring, sing); Latinate
+# endings almost never are, so shorter stems suffice there.
 _CHEAP_ENDING_FAMILIES = (
-    ("ing",),
-    ("tion", "sion", "cion"),
-    ("ence", "ents", "ense"),
-    ("ance", "ants", "anse"),
-    ("ness",),
-    ("less",),
-    ("ment",),
-    ("ly",),
-    # -er/-or/-ar are excluded: they are often part of the root rather than a
-    # productive ending (mother, brother), so orthographic matching cannot
+    (("ing",), 3),
+    (("tion", "sion", "cion"), 1),
+    (("ence", "ents", "ense"), 1),
+    (("ance", "ants", "anse"), 1),
+    (("ness",), 1),
+    (("less",), 1),
+    (("ment",), 1),
+    # Short endings -ly/-ed/-es/-er are excluded: they are so often part of
+    # the root (fly, bed, need, mother) that orthographic matching cannot
     # separate grammatical use from coincidence.
-    ("ed",),
-    ("es", "ez"),
 )
 
 
-def _normalize_ending_form(word: str) -> str:
+def _normalize_ending_form(word: str, lexicon_lookup=None) -> str:
     word = word.lower().strip("'")
     if word.endswith("in'") or (word.endswith("in") and not word.endswith("ing")):
-        return word[: word.rfind("in")] + "ing"
+        rewritten = word[: word.rfind("in")] + "ing"
+        # pain rewritten to "paing" is nonsense: only accept the rewrite when
+        # the implied verb stem exists. With no lexicon available, fall back
+        # to accepting it and let stem-length checks limit the damage.
+        if lexicon_lookup is not None:
+            stem = rewritten[:-3]
+            if not (lexicon_lookup(stem) or lexicon_lookup(stem + "e")):
+                return word
+        return rewritten
     return word
 
 
@@ -112,8 +163,8 @@ def _final_word(span: str) -> str:
     return parts[-1] if parts else span.lower()
 
 
-def _ending_forms(word: str) -> tuple[str, ...]:
-    base = _normalize_ending_form(word)
+def _ending_forms(word: str, lexicon_lookup=None) -> tuple[str, ...]:
+    base = _normalize_ending_form(word, lexicon_lookup)
     forms = [base]
     # Plural and singular forms of the same ending family are equally cheap.
     if base.endswith("s") and len(base) > 1:
@@ -123,21 +174,28 @@ def _ending_forms(word: str) -> tuple[str, ...]:
     return tuple(forms)
 
 
-def _grammatical_ending_echo(a: str, b: str) -> bool:
+def _grammatical_ending_echo(a: str, b: str, lexicon_lookup=None) -> bool:
     wa, wb = _final_word(a), _final_word(b)
     if wa == wb:
         return False
-    for fa in _ending_forms(wa):
-        for fb in _ending_forms(wb):
-            for family in _CHEAP_ENDING_FAMILIES:
+    for fa in _ending_forms(wa, lexicon_lookup):
+        for fb in _ending_forms(wb, lexicon_lookup):
+            for family, min_stem in _CHEAP_ENDING_FAMILIES:
                 hit_a = next((ending for ending in family if fa.endswith(ending)), None)
                 hit_b = next((ending for ending in family if fb.endswith(ending)), None)
                 if hit_a and hit_b:
                     stem_a = fa[: -len(hit_a)]
                     stem_b = fb[: -len(hit_b)]
-                    if stem_a and stem_b and stem_a != stem_b:
+                    if len(stem_a) >= min_stem and len(stem_b) >= min_stem and stem_a != stem_b:
                         return True
     return False
+
+
+
+def _suffix_has_real_stems(a: str, b: str, suffix: str) -> bool:
+    stem_a = a.lower()[: len(a.lower()) - len(suffix)] if suffix else ""
+    stem_b = b.lower()[: len(b.lower()) - len(suffix)] if suffix else ""
+    return len(stem_a) >= 2 and len(stem_b) >= 2
 
 
 def _line_report(line: str, index: int, resolver: PronunciationResolver) -> dict:
@@ -186,16 +244,29 @@ def _line_report(line: str, index: int, resolver: PronunciationResolver) -> dict
 
 
 def _rhyme_pair(a: dict, b: dict, scope: str, resolver: PronunciationResolver | None = None) -> dict | None:
-    comparison = compare_rhyme(a["phrase"], b["phrase"], resolver=resolver, anchor="last_stressed")
+    # Shared leading tokens (identical words or function words) are trimmed
+    # before scoring. They lie before the anchor so they never affect tail
+    # extraction, but if left in place they would inflate correspondence
+    # width with repetition or trivially matching reduced vowels. The
+    # displayed span remains the original.
+    phrase_a, phrase_b = _trim_shared_prefix_tokens(a["phrase"], b["phrase"])
+    comparison = compare_rhyme(phrase_a, phrase_b, resolver=resolver, anchor="last_stressed")
     best = comparison.get("best")
     if not best or best["classification"] == "none":
         return None
     if best["classification"] in {"assonance", "consonance"} and best["rhyme_strength"] < 0.55:
         return None
-    width = _correspondence_width(a["phrase"], b["phrase"], resolver)
+    width = _correspondence_width(
+        phrase_a,
+        phrase_b,
+        resolver,
+        tuple(best.get("a_phonemes") or ()) or None,
+        tuple(best.get("b_phonemes") or ()) or None,
+    )
     suffix = shared_orthographic_suffix(a["span"], b["span"])
     trivial_echo = _trivial_inflectional_echo(a["span"], b["span"])
-    grammatical_echo = _grammatical_ending_echo(a["span"], b["span"])
+    lexicon_lookup = resolver.lexicon.lookup if resolver is not None else None
+    grammatical_echo = _grammatical_ending_echo(a["span"], b["span"], lexicon_lookup)
     return {
         "a": a,
         "b": b,
@@ -210,7 +281,7 @@ def _rhyme_pair(a: dict, b: dict, scope: str, resolver: PronunciationResolver | 
         "nuclei_b": best.get("nuclei_b", 0),
         "novel_rhyme": best.get("novel_rhyme", True),
         "shared_orthographic_suffix": suffix,
-        "morphological_echo": len(suffix) >= 4 or grammatical_echo,
+        "morphological_echo": len(suffix) >= 5 or (len(suffix) >= 4 and _suffix_has_real_stems(a["span"], b["span"], suffix)) or grammatical_echo,
         "trivial_inflectional_echo": trivial_echo,
         "evidence_type": "calculated_observation",
     }
@@ -388,6 +459,29 @@ def analyze_song(lyrics: str, resolver: PronunciationResolver | None = None, min
         used_lines.add(pair["b"]["line"])
         matched_pairs.append(pair)
 
+    # Rhyme group sizes: connected components of lines linked by strong end
+    # rhyme. Group size carries information that non-overlapping density
+    # cannot: a quatrain-long monorhyme reads differently from two couplets.
+    parent: dict[int, int] = {}
+
+    def find(x: int) -> int:
+        parent.setdefault(x, x)
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+
+    def union(x: int, y: int) -> None:
+        parent[find(x)] = find(y)
+
+    for pair in end_rhymes:
+        union(pair["a"]["line"], pair["b"]["line"])
+    groups: dict[int, set[int]] = {}
+    for pair in end_rhymes:
+        for line_index in (pair["a"]["line"], pair["b"]["line"]):
+            groups.setdefault(find(line_index), set()).add(line_index)
+    group_sizes = sorted((len(members) for members in groups.values()), reverse=True)
+
     internal_matched = []
     internal_used: set[tuple[int, str]] = set()
     for pair in sorted(internal, key=lambda item: item["rhyme_strength"], reverse=True):
@@ -413,6 +507,7 @@ def analyze_song(lyrics: str, resolver: PronunciationResolver | None = None, min
     dimensions = {
         "end_rhyme_density": _dimension(len(matched_pairs) / line_count if line_count else 0.0, "greedy_nonoverlapping_end_rhyme_links_per_line", supporting_events=len(matched_pairs), raw_pair_events=len(end_rhymes)),
         "end_rhyme_participation": _dimension(len(end_lines) / line_count if line_count else 0.0, "fraction_of_lines_participating_in_end_rhyme", participating_lines=len(end_lines)),
+        "end_rhyme_grouping": _dimension(statistics.mean(group_sizes) if group_sizes else 0.0, "mean_rhyme_group_size_in_lines", max_group_size=max(group_sizes, default=0), group_count=len(group_sizes)),
         "multisyllabic_rhyme": _dimension(statistics.mean(widths) if widths else 0.0, "mean_correspondence_width_in_nuclei_over_end_rhyme_events", supporting_events=len(multisyllabic), fraction_width_2plus=len(multisyllabic) / len(end_rhymes) if end_rhymes else 0.0, fraction_width_3plus=len(extended_multis) / len(end_rhymes) if end_rhymes else 0.0),
         "internal_rhyme_density": _dimension(len(internal_matched) / line_count if line_count else 0.0, "greedy_nonoverlapping_internal_rhyme_links_per_line", supporting_events=len(internal_matched), raw_pair_events=len(internal)),
         "sound_texture_density": _dimension(len(sound_texture) / line_count if line_count else 0.0, "end_assonance_or_consonance_events_per_line", supporting_events=len(sound_texture)),
@@ -436,7 +531,9 @@ def analyze_song(lyrics: str, resolver: PronunciationResolver | None = None, min
             "display": {"highlight_phonemes": True, "confidence": round(min(0.95, max(0.2, confidence)), 4), "interest": round(interest, 4)},
         })
 
-    for chain in sorted(base["exact_tail_chains"], key=len, reverse=True)[:4]:
+    chain_candidates = sorted(base["exact_tail_chains"], key=len, reverse=True)[:12]
+    chain_rows = []
+    for chain in chain_candidates:
         distinct = sorted({item["end_word"] for item in chain})
         tail_length = max((len(item["tail"]) for item in chain), default=0)
         # Interest rewards distinct rhyming words, not repetitions. A hook
@@ -450,6 +547,9 @@ def analyze_song(lyrics: str, resolver: PronunciationResolver | None = None, min
         # Confidence is evidentiary, not interestingness: exact tail identity
         # is deterministic and trustworthy regardless of how dull the chain is.
         confidence = 0.9
+        chain_rows.append((interest, confidence, chain, distinct))
+    chain_rows.sort(key=lambda row: row[0], reverse=True)
+    for interest, confidence, chain, distinct in chain_rows[:4]:
         add_finding(
             "exact_rhyme_chain",
             f"Exact rhyme chain across {len(chain)} line endings: {' / '.join(distinct[:4])}",
@@ -542,7 +642,7 @@ def analyze_song(lyrics: str, resolver: PronunciationResolver | None = None, min
         if token["known"] and token.get("hypotheses") and token["hypotheses"][0].get("provenance") in {"cmudict", "user_override"} and not token["hypotheses"][0].get("transformations")
     )
     end_lexical_coverage = end_lexical / len(end_tokens) if end_tokens else 0.0
-    effective_coverage = min(lexical_coverage, end_lexical_coverage * 1.15)
+    effective_coverage = min(lexical_coverage, end_lexical_coverage)
     confidence = "high" if effective_coverage >= 0.92 else "medium" if effective_coverage >= 0.75 else "low"
     g2p_active = predicted_tokens > 0
     return {

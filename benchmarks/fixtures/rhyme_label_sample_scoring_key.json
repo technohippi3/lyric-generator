@@ -1,0 +1,662 @@
+[
+  {
+    "pair_id": "rl001",
+    "classification": "slant",
+    "width": 1,
+    "strength": 0.74952
+  },
+  {
+    "pair_id": "rl002",
+    "classification": "slant",
+    "width": 1,
+    "strength": 0.911333
+  },
+  {
+    "pair_id": "rl003",
+    "classification": "perfect",
+    "width": 2,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl004",
+    "classification": "perfect",
+    "width": 1,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl005",
+    "classification": "consonance",
+    "width": 0,
+    "strength": 0.73636
+  },
+  {
+    "pair_id": "rl006",
+    "classification": "slant",
+    "width": 2,
+    "strength": 0.8746
+  },
+  {
+    "pair_id": "rl007",
+    "classification": "perfect",
+    "width": 1,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl008",
+    "classification": "slant",
+    "width": 1,
+    "strength": 0.9088
+  },
+  {
+    "pair_id": "rl009",
+    "classification": "slant",
+    "width": 2,
+    "strength": 0.72266
+  },
+  {
+    "pair_id": "rl010",
+    "classification": "perfect",
+    "width": 2,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl011",
+    "classification": "assonance",
+    "width": 1,
+    "strength": 0.8176
+  },
+  {
+    "pair_id": "rl012",
+    "classification": "perfect",
+    "width": 1,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl013",
+    "classification": "assonance",
+    "width": 1,
+    "strength": 0.734
+  },
+  {
+    "pair_id": "rl014",
+    "classification": "assonance",
+    "width": 2,
+    "strength": 0.739227
+  },
+  {
+    "pair_id": "rl015",
+    "classification": "slant",
+    "width": 1,
+    "strength": 0.867
+  },
+  {
+    "pair_id": "rl016",
+    "classification": "slant",
+    "width": 1,
+    "strength": 0.86556
+  },
+  {
+    "pair_id": "rl017",
+    "classification": "slant",
+    "width": 0,
+    "strength": 0.8556
+  },
+  {
+    "pair_id": "rl018",
+    "classification": "slant",
+    "width": 4,
+    "strength": 0.9324
+  },
+  {
+    "pair_id": "rl019",
+    "classification": "slant",
+    "width": 3,
+    "strength": 0.87578
+  },
+  {
+    "pair_id": "rl020",
+    "classification": "perfect",
+    "width": 1,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl021",
+    "classification": "perfect",
+    "width": 2,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl022",
+    "classification": "perfect",
+    "width": 2,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl023",
+    "classification": "slant",
+    "width": 1,
+    "strength": 0.8556
+  },
+  {
+    "pair_id": "rl024",
+    "classification": "perfect",
+    "width": 3,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl025",
+    "classification": "slant",
+    "width": 1,
+    "strength": 0.78956
+  },
+  {
+    "pair_id": "rl026",
+    "classification": "slant",
+    "width": 0,
+    "strength": 0.85648
+  },
+  {
+    "pair_id": "rl027",
+    "classification": "slant",
+    "width": 1,
+    "strength": 0.88196
+  },
+  {
+    "pair_id": "rl028",
+    "classification": "assonance",
+    "width": 1,
+    "strength": 0.734
+  },
+  {
+    "pair_id": "rl029",
+    "classification": "assonance",
+    "width": 0,
+    "strength": 0.8176
+  },
+  {
+    "pair_id": "rl030",
+    "classification": "perfect",
+    "width": 2,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl031",
+    "classification": "slant",
+    "width": 1,
+    "strength": 0.85412
+  },
+  {
+    "pair_id": "rl032",
+    "classification": "slant",
+    "width": 2,
+    "strength": 0.9316
+  },
+  {
+    "pair_id": "rl033",
+    "classification": "slant",
+    "width": 2,
+    "strength": 0.9069
+  },
+  {
+    "pair_id": "rl034",
+    "classification": "slant",
+    "width": 2,
+    "strength": 0.77448
+  },
+  {
+    "pair_id": "rl035",
+    "classification": "perfect",
+    "width": 2,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl036",
+    "classification": "slant",
+    "width": 1,
+    "strength": 0.867
+  },
+  {
+    "pair_id": "rl037",
+    "classification": "slant",
+    "width": 1,
+    "strength": 0.85128
+  },
+  {
+    "pair_id": "rl038",
+    "classification": "assonance",
+    "width": 1,
+    "strength": 0.73962
+  },
+  {
+    "pair_id": "rl039",
+    "classification": "slant",
+    "width": 3,
+    "strength": 0.867
+  },
+  {
+    "pair_id": "rl040",
+    "classification": "perfect",
+    "width": 1,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl041",
+    "classification": "perfect",
+    "width": 2,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl042",
+    "classification": "consonance",
+    "width": 0,
+    "strength": 0.73584
+  },
+  {
+    "pair_id": "rl043",
+    "classification": "assonance",
+    "width": 1,
+    "strength": 0.734
+  },
+  {
+    "pair_id": "rl044",
+    "classification": "slant",
+    "width": 1,
+    "strength": 0.86556
+  },
+  {
+    "pair_id": "rl045",
+    "classification": "slant",
+    "width": 0,
+    "strength": 0.85648
+  },
+  {
+    "pair_id": "rl046",
+    "classification": "slant",
+    "width": 0,
+    "strength": 0.867
+  },
+  {
+    "pair_id": "rl047",
+    "classification": "perfect",
+    "width": 1,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl048",
+    "classification": "perfect",
+    "width": 1,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl049",
+    "classification": "assonance",
+    "width": 1,
+    "strength": 0.7492
+  },
+  {
+    "pair_id": "rl050",
+    "classification": "slant",
+    "width": 3,
+    "strength": 0.84978
+  },
+  {
+    "pair_id": "rl051",
+    "classification": "slant",
+    "width": 2,
+    "strength": 0.867
+  },
+  {
+    "pair_id": "rl052",
+    "classification": "slant",
+    "width": 2,
+    "strength": 0.81504
+  },
+  {
+    "pair_id": "rl053",
+    "classification": "perfect",
+    "width": 1,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl054",
+    "classification": "slant",
+    "width": 1,
+    "strength": 0.88196
+  },
+  {
+    "pair_id": "rl055",
+    "classification": "slant",
+    "width": 1,
+    "strength": 0.86556
+  },
+  {
+    "pair_id": "rl056",
+    "classification": "slant",
+    "width": 0,
+    "strength": 0.867
+  },
+  {
+    "pair_id": "rl057",
+    "classification": "slant",
+    "width": 2,
+    "strength": 0.9088
+  },
+  {
+    "pair_id": "rl058",
+    "classification": "slant",
+    "width": 1,
+    "strength": 0.78956
+  },
+  {
+    "pair_id": "rl059",
+    "classification": "perfect",
+    "width": 1,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl060",
+    "classification": "assonance",
+    "width": 1,
+    "strength": 0.734
+  },
+  {
+    "pair_id": "rl061",
+    "classification": "perfect",
+    "width": 1,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl062",
+    "classification": "slant",
+    "width": 1,
+    "strength": 0.867
+  },
+  {
+    "pair_id": "rl063",
+    "classification": "assonance",
+    "width": 1,
+    "strength": 0.734
+  },
+  {
+    "pair_id": "rl064",
+    "classification": "assonance",
+    "width": 1,
+    "strength": 0.74664
+  },
+  {
+    "pair_id": "rl065",
+    "classification": "slant",
+    "width": 1,
+    "strength": 0.8556
+  },
+  {
+    "pair_id": "rl066",
+    "classification": "assonance",
+    "width": 2,
+    "strength": 0.7948
+  },
+  {
+    "pair_id": "rl067",
+    "classification": "perfect",
+    "width": 1,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl068",
+    "classification": "slant",
+    "width": 2,
+    "strength": 0.9316
+  },
+  {
+    "pair_id": "rl069",
+    "classification": "assonance",
+    "width": 2,
+    "strength": 0.8176
+  },
+  {
+    "pair_id": "rl070",
+    "classification": "multisyllabic_perfect",
+    "width": 2,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl071",
+    "classification": "slant",
+    "width": 1,
+    "strength": 0.867
+  },
+  {
+    "pair_id": "rl072",
+    "classification": "perfect",
+    "width": 1,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl073",
+    "classification": "slant",
+    "width": 2,
+    "strength": 0.9658
+  },
+  {
+    "pair_id": "rl074",
+    "classification": "perfect",
+    "width": 2,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl075",
+    "classification": "assonance",
+    "width": 0,
+    "strength": 0.8176
+  },
+  {
+    "pair_id": "rl076",
+    "classification": "perfect",
+    "width": 1,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl077",
+    "classification": "slant",
+    "width": 2,
+    "strength": 0.875867
+  },
+  {
+    "pair_id": "rl078",
+    "classification": "slant",
+    "width": 0,
+    "strength": 0.867
+  },
+  {
+    "pair_id": "rl079",
+    "classification": "assonance",
+    "width": 1,
+    "strength": 0.734
+  },
+  {
+    "pair_id": "rl080",
+    "classification": "assonance",
+    "width": 1,
+    "strength": 0.734
+  },
+  {
+    "pair_id": "rl081",
+    "classification": "perfect",
+    "width": 2,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl082",
+    "classification": "perfect",
+    "width": 1,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl083",
+    "classification": "perfect",
+    "width": 1,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl084",
+    "classification": "slant",
+    "width": 1,
+    "strength": 0.867
+  },
+  {
+    "pair_id": "rl085",
+    "classification": "assonance",
+    "width": 1,
+    "strength": 0.74664
+  },
+  {
+    "pair_id": "rl086",
+    "classification": "assonance",
+    "width": 1,
+    "strength": 0.73488
+  },
+  {
+    "pair_id": "rl087",
+    "classification": "assonance",
+    "width": 2,
+    "strength": 0.7948
+  },
+  {
+    "pair_id": "rl088",
+    "classification": "assonance",
+    "width": 2,
+    "strength": 0.73488
+  },
+  {
+    "pair_id": "rl089",
+    "classification": "assonance",
+    "width": 0,
+    "strength": 0.74664
+  },
+  {
+    "pair_id": "rl090",
+    "classification": "assonance",
+    "width": 0,
+    "strength": 0.734
+  },
+  {
+    "pair_id": "rl091",
+    "classification": "slant",
+    "width": 1,
+    "strength": 0.88196
+  },
+  {
+    "pair_id": "rl092",
+    "classification": "perfect",
+    "width": 2,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl093",
+    "classification": "slant",
+    "width": 2,
+    "strength": 0.911333
+  },
+  {
+    "pair_id": "rl094",
+    "classification": "assonance",
+    "width": 1,
+    "strength": 0.734
+  },
+  {
+    "pair_id": "rl095",
+    "classification": "assonance",
+    "width": 0,
+    "strength": 0.734
+  },
+  {
+    "pair_id": "rl096",
+    "classification": "perfect",
+    "width": 2,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl097",
+    "classification": "assonance",
+    "width": 2,
+    "strength": 0.8138
+  },
+  {
+    "pair_id": "rl098",
+    "classification": "slant",
+    "width": 1,
+    "strength": 0.88196
+  },
+  {
+    "pair_id": "rl099",
+    "classification": "slant",
+    "width": 2,
+    "strength": 0.72266
+  },
+  {
+    "pair_id": "rl100",
+    "classification": "multisyllabic_perfect",
+    "width": 2,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl101",
+    "classification": "slant",
+    "width": 1,
+    "strength": 0.867
+  },
+  {
+    "pair_id": "rl102",
+    "classification": "slant",
+    "width": 1,
+    "strength": 0.81504
+  },
+  {
+    "pair_id": "rl103",
+    "classification": "slant",
+    "width": 1,
+    "strength": 0.88832
+  },
+  {
+    "pair_id": "rl104",
+    "classification": "slant",
+    "width": 0,
+    "strength": 0.867
+  },
+  {
+    "pair_id": "rl105",
+    "classification": "perfect",
+    "width": 1,
+    "strength": 1.0
+  },
+  {
+    "pair_id": "rl106",
+    "classification": "slant",
+    "width": 1,
+    "strength": 0.8556
+  },
+  {
+    "pair_id": "rl107",
+    "classification": "slant",
+    "width": 2,
+    "strength": 0.74532
+  },
+  {
+    "pair_id": "rl108",
+    "classification": "slant",
+    "width": 1,
+    "strength": 0.87936
+  },
+  {
+    "pair_id": "rl109",
+    "classification": "slant",
+    "width": 1,
+    "strength": 0.829
+  },
+  {
+    "pair_id": "rl110",
+    "classification": "perfect",
+    "width": 1,
+    "strength": 1.0
+  }
+]
