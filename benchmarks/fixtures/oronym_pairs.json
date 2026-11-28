@@ -1,0 +1,139 @@
+{
+  "metadata": {
+    "name": "compact original oronym benchmark",
+    "notes": "Small development/evaluation fixture of classic-style English phrase resegmentations. It is not a redistribution of the larger third-party attested list."
+  },
+  "pairs": [
+    {
+      "a": "ice cream",
+      "b": "I scream",
+      "category": "exact"
+    },
+    {
+      "a": "a nice",
+      "b": "an ice",
+      "category": "exact"
+    },
+    {
+      "a": "a name",
+      "b": "an aim",
+      "category": "exact"
+    },
+    {
+      "a": "the sky",
+      "b": "this guy",
+      "category": "connected",
+      "processes": [
+        "vowel-reduction",
+        "voicing"
+      ]
+    },
+    {
+      "a": "an ocean",
+      "b": "a notion",
+      "category": "exact"
+    },
+    {
+      "a": "iced ink",
+      "b": "I stink",
+      "category": "exact"
+    },
+    {
+      "a": "gray day",
+      "b": "grade A",
+      "category": "exact"
+    },
+    {
+      "a": "four candles",
+      "b": "fork handles",
+      "category": "connected",
+      "processes": [
+        "h-dropping"
+      ]
+    },
+    {
+      "a": "night rate",
+      "b": "nitrate",
+      "category": "exact"
+    },
+    {
+      "a": "a bee feeder",
+      "b": "a beef eater",
+      "category": "connected",
+      "processes": [
+        "flapping"
+      ]
+    },
+    {
+      "a": "white shoes",
+      "b": "why choose",
+      "category": "connected",
+      "processes": [
+        "affricate-seam"
+      ]
+    },
+    {
+      "a": "cat shit",
+      "b": "catch it",
+      "category": "connected",
+      "processes": [
+        "affricate-seam"
+      ]
+    },
+    {
+      "a": "the stuffy nose",
+      "b": "the stuff he knows",
+      "category": "connected",
+      "processes": [
+        "h-dropping"
+      ]
+    },
+    {
+      "a": "night rain",
+      "b": "night train",
+      "category": "connected",
+      "processes": [
+        "degemination"
+      ]
+    },
+    {
+      "a": "some others",
+      "b": "some mothers",
+      "category": "connected",
+      "processes": [
+        "vowel-reduction",
+        "voicing"
+      ]
+    }
+  ],
+  "acceptable_alternates": {
+    "a beef eater": [
+      "a beefeater"
+    ],
+    "ice cream": [
+      "ice-cream"
+    ]
+  },
+  "negative_controls": [
+    {
+      "text": "the quick brown fox",
+      "notes": "ordinary declarative phrase with no intended oronym in this fixture"
+    },
+    {
+      "text": "machine learning model",
+      "notes": "technical phrase used as a flood control"
+    },
+    {
+      "text": "constant velocity",
+      "notes": "technical phrase used as a flood control"
+    },
+    {
+      "text": "purple keyboard",
+      "notes": "ordinary noun phrase used as a flood control"
+    },
+    {
+      "text": "semantic analysis",
+      "notes": "technical phrase used as a flood control"
+    }
+  ]
+}

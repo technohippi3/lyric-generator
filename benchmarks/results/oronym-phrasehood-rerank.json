@@ -1,0 +1,1167 @@
+{
+  "base": {
+    "cases": 120,
+    "recall_at_10": 0.9083333333333333,
+    "mrr": 0.798611111111111
+  },
+  "profiles": {
+    "fewest_words": {
+      "overall": {
+        "cases": 120,
+        "recall_at_10": 0.9166666666666666,
+        "mrr": 0.8625
+      },
+      "exact": {
+        "cases": 100,
+        "recall_at_10": 1.0,
+        "mrr": 0.95
+      },
+      "connected": {
+        "cases": 20,
+        "recall_at_10": 0.5,
+        "mrr": 0.425
+      },
+      "weights": {
+        "fluency": 0.45,
+        "words": 0.8,
+        "transform": 1.2
+      }
+    },
+    "balanced": {
+      "overall": {
+        "cases": 120,
+        "recall_at_10": 0.9166666666666666,
+        "mrr": 0.8399305555555556
+      },
+      "exact": {
+        "cases": 100,
+        "recall_at_10": 1.0,
+        "mrr": 0.9366666666666668
+      },
+      "connected": {
+        "cases": 20,
+        "recall_at_10": 0.5,
+        "mrr": 0.35625
+      },
+      "weights": {
+        "fluency": 0.6,
+        "words": 0.5,
+        "transform": 1.0
+      }
+    },
+    "commonest_words": {
+      "overall": {
+        "cases": 120,
+        "recall_at_10": 0.9083333333333333,
+        "mrr": 0.81
+      },
+      "exact": {
+        "cases": 100,
+        "recall_at_10": 1.0,
+        "mrr": 0.9166666666666667
+      },
+      "connected": {
+        "cases": 20,
+        "recall_at_10": 0.45,
+        "mrr": 0.27666666666666667
+      },
+      "weights": {
+        "fluency": 0.85,
+        "words": 0.3,
+        "transform": 1.0
+      }
+    }
+  },
+  "base_exact": {
+    "cases": 100,
+    "recall_at_10": 1.0,
+    "mrr": 0.9
+  },
+  "base_connected": {
+    "cases": 20,
+    "recall_at_10": 0.45,
+    "mrr": 0.29166666666666663
+  },
+  "cases": [
+    {
+      "source": "a name",
+      "target": "an aim",
+      "category": "exact",
+      "base_rank": 2,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 2
+    },
+    {
+      "source": "an aim",
+      "target": "a name",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "a nice man",
+      "target": "an ice man",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 2,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "an ice man",
+      "target": "a nice man",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 2,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "a notion",
+      "target": "an ocean",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "an ocean",
+      "target": "a notion",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "append",
+      "target": "up end",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "up end",
+      "target": "append",
+      "category": "exact",
+      "base_rank": 2,
+      "fewest_words_rank": 1,
+      "balanced_rank": 2,
+      "commonest_words_rank": 2
+    },
+    {
+      "source": "bang cat",
+      "target": "bank at",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "bank at",
+      "target": "bang cat",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "be quiet",
+      "target": "beek wyatt",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "beek wyatt",
+      "target": "be quiet",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "bean ice",
+      "target": "be nice",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "be nice",
+      "target": "bean ice",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "bee feeder",
+      "target": "beef eater",
+      "category": "connected",
+      "base_rank": 29,
+      "fewest_words_rank": 2,
+      "balanced_rank": 8,
+      "commonest_words_rank": 22
+    },
+    {
+      "source": "beef eater",
+      "target": "bee feeder",
+      "category": "connected",
+      "base_rank": 3,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 2
+    },
+    {
+      "source": "beer drips",
+      "target": "beard rips",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "beard rips",
+      "target": "beer drips",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "buys ink",
+      "target": "buy zinc",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "buy zinc",
+      "target": "buys ink",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "catch it",
+      "target": "cat shit",
+      "category": "connected",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "cat shit",
+      "target": "catch it",
+      "category": "connected",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "catch ooze",
+      "target": "cat chews",
+      "category": "connected",
+      "base_rank": null,
+      "fewest_words_rank": null,
+      "balanced_rank": null,
+      "commonest_words_rank": null
+    },
+    {
+      "source": "cat chews",
+      "target": "catch ooze",
+      "category": "connected",
+      "base_rank": 2,
+      "fewest_words_rank": 2,
+      "balanced_rank": 2,
+      "commonest_words_rank": 2
+    },
+    {
+      "source": "cato",
+      "target": "kay toe",
+      "category": "exact",
+      "base_rank": 2,
+      "fewest_words_rank": 2,
+      "balanced_rank": 2,
+      "commonest_words_rank": 2
+    },
+    {
+      "source": "kay toe",
+      "target": "cato",
+      "category": "exact",
+      "base_rank": 2,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 2
+    },
+    {
+      "source": "damn pegs",
+      "target": "damp eggs",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "damp eggs",
+      "target": "damn pegs",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "field red",
+      "target": "feel dread",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "feel dread",
+      "target": "field red",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "forced air",
+      "target": "four stair",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "four stair",
+      "target": "forced air",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "form ate",
+      "target": "four mate",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "four mate",
+      "target": "form ate",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "freed annie",
+      "target": "free danny",
+      "category": "exact",
+      "base_rank": 2,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "free danny",
+      "target": "freed annie",
+      "category": "exact",
+      "base_rank": 3,
+      "fewest_words_rank": 1,
+      "balanced_rank": 3,
+      "commonest_words_rank": 3
+    },
+    {
+      "source": "grade a",
+      "target": "gray day",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "gray day",
+      "target": "grade a",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "grasp rice",
+      "target": "grass price",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "grass price",
+      "target": "grasp rice",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "great ape",
+      "target": "grey tape",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "grey tape",
+      "target": "great ape",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "her butter",
+      "target": "herb utter",
+      "category": "exact",
+      "base_rank": 3,
+      "fewest_words_rank": 1,
+      "balanced_rank": 2,
+      "commonest_words_rank": 3
+    },
+    {
+      "source": "herb utter",
+      "target": "her butter",
+      "category": "exact",
+      "base_rank": 3,
+      "fewest_words_rank": 2,
+      "balanced_rank": 2,
+      "commonest_words_rank": 2
+    },
+    {
+      "source": "hiatus",
+      "target": "hy ate us",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "hy ate us",
+      "target": "hiatus",
+      "category": "exact",
+      "base_rank": 2,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "homemaker",
+      "target": "hoe-maker",
+      "category": "connected",
+      "base_rank": null,
+      "fewest_words_rank": null,
+      "balanced_rank": null,
+      "commonest_words_rank": null
+    },
+    {
+      "source": "hoe-maker",
+      "target": "homemaker",
+      "category": "connected",
+      "base_rank": null,
+      "fewest_words_rank": null,
+      "balanced_rank": null,
+      "commonest_words_rank": null
+    },
+    {
+      "source": "i scream",
+      "target": "ice cream",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "ice cream",
+      "target": "i scream",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "i stink",
+      "target": "iced ink",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "iced ink",
+      "target": "i stink",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "it sprays",
+      "target": "it's praise",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "it's praise",
+      "target": "it sprays",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "it swings",
+      "target": "its wings",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "its wings",
+      "target": "it swings",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "keep sticking",
+      "target": "keeps ticking",
+      "category": "exact",
+      "base_rank": 3,
+      "fewest_words_rank": 1,
+      "balanced_rank": 2,
+      "commonest_words_rank": 3
+    },
+    {
+      "source": "keeps ticking",
+      "target": "keep sticking",
+      "category": "exact",
+      "base_rank": 2,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 2
+    },
+    {
+      "source": "known ocean",
+      "target": "no notion",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "no notion",
+      "target": "known ocean",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "lawn chair",
+      "target": "launch air",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "launch air",
+      "target": "lawn chair",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "may cough",
+      "target": "make off",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "make off",
+      "target": "may cough",
+      "category": "exact",
+      "base_rank": 2,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "new deal",
+      "target": "nude eel",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "nude eel",
+      "target": "new deal",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "new direction",
+      "target": "nude erection",
+      "category": "connected",
+      "base_rank": null,
+      "fewest_words_rank": null,
+      "balanced_rank": null,
+      "commonest_words_rank": null
+    },
+    {
+      "source": "nude erection",
+      "target": "new direction",
+      "category": "connected",
+      "base_rank": null,
+      "fewest_words_rank": null,
+      "balanced_rank": null,
+      "commonest_words_rank": null
+    },
+    {
+      "source": "night rate",
+      "target": "nitrate",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "nitrate",
+      "target": "night rate",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "peace talks",
+      "target": "pea stalks",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "pea stalks",
+      "target": "peace talks",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "pinch air",
+      "target": "pin chair",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "pin chair",
+      "target": "pinch air",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "play taught",
+      "target": "plate ought",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "plate ought",
+      "target": "play taught",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "plum pie",
+      "target": "plump eye",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "plump eye",
+      "target": "plum pie",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "scar face",
+      "target": "scarf ace",
+      "category": "exact",
+      "base_rank": 2,
+      "fewest_words_rank": 2,
+      "balanced_rank": 2,
+      "commonest_words_rank": 2
+    },
+    {
+      "source": "scarf ace",
+      "target": "scar face",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 2,
+      "balanced_rank": 2,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "seal eyeing",
+      "target": "see lying",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "see lying",
+      "target": "seal eyeing",
+      "category": "exact",
+      "base_rank": 3,
+      "fewest_words_rank": 1,
+      "balanced_rank": 3,
+      "commonest_words_rank": 3
+    },
+    {
+      "source": "see mabel",
+      "target": "seem able",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "seem able",
+      "target": "see mabel",
+      "category": "exact",
+      "base_rank": 2,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 2
+    },
+    {
+      "source": "see the meat",
+      "target": "see them eat",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "see them eat",
+      "target": "see the meat",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "seize ooze",
+      "target": "see zoos",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "see zoos",
+      "target": "seize ooze",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "sick squid",
+      "target": "six quid",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "six quid",
+      "target": "sick squid",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "slide rule",
+      "target": "sly drool",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "sly drool",
+      "target": "slide rule",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "standards-based",
+      "target": "standard-spaced",
+      "category": "connected",
+      "base_rank": null,
+      "fewest_words_rank": null,
+      "balanced_rank": null,
+      "commonest_words_rank": null
+    },
+    {
+      "source": "standard-spaced",
+      "target": "standards-based",
+      "category": "connected",
+      "base_rank": null,
+      "fewest_words_rank": null,
+      "balanced_rank": null,
+      "commonest_words_rank": null
+    },
+    {
+      "source": "stay dill",
+      "target": "stayed ill",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "stayed ill",
+      "target": "stay dill",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "that's tough",
+      "target": "that stuff",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "that stuff",
+      "target": "that's tough",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "the suns rays meet",
+      "target": "the sons raise meat",
+      "category": "exact",
+      "base_rank": 2,
+      "fewest_words_rank": 2,
+      "balanced_rank": 2,
+      "commonest_words_rank": 2
+    },
+    {
+      "source": "the sons raise meat",
+      "target": "the suns rays meet",
+      "category": "exact",
+      "base_rank": 2,
+      "fewest_words_rank": 2,
+      "balanced_rank": 2,
+      "commonest_words_rank": 2
+    },
+    {
+      "source": "thing call",
+      "target": "think all",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "think all",
+      "target": "thing call",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "tour an",
+      "target": "two ran",
+      "category": "connected",
+      "base_rank": null,
+      "fewest_words_rank": null,
+      "balanced_rank": null,
+      "commonest_words_rank": null
+    },
+    {
+      "source": "two ran",
+      "target": "tour an",
+      "category": "connected",
+      "base_rank": null,
+      "fewest_words_rank": null,
+      "balanced_rank": null,
+      "commonest_words_rank": null
+    },
+    {
+      "source": "tulips",
+      "target": "two lips",
+      "category": "connected",
+      "base_rank": 3,
+      "fewest_words_rank": 1,
+      "balanced_rank": 2,
+      "commonest_words_rank": 3
+    },
+    {
+      "source": "two lips",
+      "target": "tulips",
+      "category": "connected",
+      "base_rank": 6,
+      "fewest_words_rank": 1,
+      "balanced_rank": 2,
+      "commonest_words_rank": 5
+    },
+    {
+      "source": "twenty six ones",
+      "target": "twenty sick swans",
+      "category": "connected",
+      "base_rank": null,
+      "fewest_words_rank": null,
+      "balanced_rank": null,
+      "commonest_words_rank": null
+    },
+    {
+      "source": "twenty sick swans",
+      "target": "twenty six ones",
+      "category": "connected",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "we'll own",
+      "target": "we loan",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "we loan",
+      "target": "we'll own",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "well done other",
+      "target": "weld another",
+      "category": "exact",
+      "base_rank": 3,
+      "fewest_words_rank": 2,
+      "balanced_rank": 2,
+      "commonest_words_rank": 3
+    },
+    {
+      "source": "weld another",
+      "target": "well done other",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 2,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "white shoes",
+      "target": "why choose",
+      "category": "connected",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 2
+    },
+    {
+      "source": "why choose",
+      "target": "white shoes",
+      "category": "connected",
+      "base_rank": 2,
+      "fewest_words_rank": 2,
+      "balanced_rank": 2,
+      "commonest_words_rank": 2
+    },
+    {
+      "source": "yelp at",
+      "target": "yell pat",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "yell pat",
+      "target": "yelp at",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "your crimes",
+      "target": "york rhymes",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "york rhymes",
+      "target": "your crimes",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "youth read",
+      "target": "you thread",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    },
+    {
+      "source": "you thread",
+      "target": "youth read",
+      "category": "exact",
+      "base_rank": 1,
+      "fewest_words_rank": 1,
+      "balanced_rank": 1,
+      "commonest_words_rank": 1
+    }
+  ]
+}

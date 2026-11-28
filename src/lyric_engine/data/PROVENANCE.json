@@ -1,0 +1,8 @@
+{
+  "cmudict": {
+    "source": "https://github.com/cmusphinx/cmudict",
+    "commit": "74790861f652b15e4ac49015a90074ad62a27690",
+    "license_file": "CMUDICT_LICENSE",
+    "notes": "BSD-style license; dictionary contents are treated as source code under the upstream license."
+  }
+}

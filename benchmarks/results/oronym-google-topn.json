@@ -1,0 +1,774 @@
+{
+  "fixture": {
+    "name": "compact original oronym benchmark",
+    "notes": "Small development/evaluation fixture of classic-style English phrase resegmentations. It is not a redistribution of the larger third-party attested list."
+  },
+  "ranking": {
+    "use_transitions": true,
+    "frequency_backend": "external-csv",
+    "unigram_path": "/tmp/lyric-frequency/1grams_english.csv",
+    "bigram_path": "/tmp/lyric-frequency/2grams_english.csv"
+  },
+  "overall": {
+    "cases": 30,
+    "recall_at_10": 0.8333333333333334,
+    "mrr": 0.6666666666666666,
+    "mean_candidate_count": 9.7,
+    "mean_latency_seconds": 0.02158068283291262,
+    "misses": [
+      {
+        "source": "four candles",
+        "expected": "fork handles",
+        "top": [
+          "for candles",
+          "for can tells",
+          "fork and else",
+          "for can dulce",
+          "four can tells"
+        ]
+      },
+      {
+        "source": "a bee feeder",
+        "expected": "a beef eater",
+        "top": [
+          "a beefeater",
+          "uh be feed her",
+          "uh be feet her",
+          "ay be feed her",
+          "uh be feed er"
+        ]
+      },
+      {
+        "source": "a beef eater",
+        "expected": "a bee feeder",
+        "top": [
+          "a beefeater",
+          "uh be feet her",
+          "ay be feet her",
+          "uh be feet er",
+          "a bee feet her"
+        ]
+      },
+      {
+        "source": "catch it",
+        "expected": "cat shit",
+        "top": [
+          "cash it",
+          "kach it",
+          "tkach it",
+          "catch at",
+          "kuch it"
+        ]
+      },
+      {
+        "source": "the stuff he knows",
+        "expected": "the stuffy nose",
+        "top": [
+          "the stuff he nose",
+          "the staff he knows",
+          "the staff he nose",
+          "thus tough he knows",
+          "the stough he knows"
+        ]
+      }
+    ]
+  },
+  "exact": {
+    "cases": 14,
+    "recall_at_10": 1.0,
+    "mrr": 0.8928571428571429,
+    "mean_candidate_count": 9.357142857142858,
+    "mean_latency_seconds": 0.0020276420000300277,
+    "misses": []
+  },
+  "connected": {
+    "cases": 16,
+    "recall_at_10": 0.6875,
+    "mrr": 0.46875,
+    "mean_candidate_count": 10,
+    "mean_latency_seconds": 0.03868959356168489,
+    "misses": [
+      {
+        "source": "four candles",
+        "expected": "fork handles",
+        "top": [
+          "for candles",
+          "for can tells",
+          "fork and else",
+          "for can dulce",
+          "four can tells"
+        ]
+      },
+      {
+        "source": "a bee feeder",
+        "expected": "a beef eater",
+        "top": [
+          "a beefeater",
+          "uh be feed her",
+          "uh be feet her",
+          "ay be feed her",
+          "uh be feed er"
+        ]
+      },
+      {
+        "source": "a beef eater",
+        "expected": "a bee feeder",
+        "top": [
+          "a beefeater",
+          "uh be feet her",
+          "ay be feet her",
+          "uh be feet er",
+          "a bee feet her"
+        ]
+      },
+      {
+        "source": "catch it",
+        "expected": "cat shit",
+        "top": [
+          "cash it",
+          "kach it",
+          "tkach it",
+          "catch at",
+          "kuch it"
+        ]
+      },
+      {
+        "source": "the stuff he knows",
+        "expected": "the stuffy nose",
+        "top": [
+          "the stuff he nose",
+          "the staff he knows",
+          "the staff he nose",
+          "thus tough he knows",
+          "the stough he knows"
+        ]
+      }
+    ]
+  },
+  "cases": [
+    {
+      "pair_index": 0,
+      "direction": "forward",
+      "category": "exact",
+      "source": "ice cream",
+      "expected": "I scream",
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "candidate_count": 9,
+      "latency_seconds": 0.0004274360035196878,
+      "top_readings": [
+        "i scream",
+        "eye scream",
+        "ice-cream",
+        "aye scream",
+        "ay scream"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 0,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "I scream",
+      "expected": "ice cream",
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "candidate_count": 9,
+      "latency_seconds": 0.00024126499920384958,
+      "top_readings": [
+        "ice cream",
+        "eye scream",
+        "ice-cream",
+        "aye scream",
+        "ay scream"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 1,
+      "direction": "forward",
+      "category": "exact",
+      "source": "a nice",
+      "expected": "an ice",
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "candidate_count": 10,
+      "latency_seconds": 0.0007696609973208979,
+      "top_readings": [
+        "an ice",
+        "a niece",
+        "uh nice",
+        "a gneiss",
+        "a nyce"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 1,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "an ice",
+      "expected": "a nice",
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "candidate_count": 10,
+      "latency_seconds": 0.0005140599969308823,
+      "top_readings": [
+        "a nice",
+        "uh nice",
+        "a gneiss",
+        "a nyce",
+        "uhh nice"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 2,
+      "direction": "forward",
+      "category": "exact",
+      "source": "a name",
+      "expected": "an aim",
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "candidate_count": 10,
+      "latency_seconds": 0.0010474450027686544,
+      "top_readings": [
+        "an aim",
+        "uh name",
+        "an a mm",
+        "ay name",
+        "uhh name"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 2,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "an aim",
+      "expected": "a name",
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "candidate_count": 10,
+      "latency_seconds": 0.0008214690024033189,
+      "top_readings": [
+        "a name",
+        "uh name",
+        "an a mm",
+        "uhh name",
+        "an aime"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 3,
+      "direction": "forward",
+      "category": "connected",
+      "source": "the sky",
+      "expected": "this guy",
+      "rank": 2,
+      "reciprocal_rank": 0.5,
+      "found_at_10": true,
+      "candidate_count": 10,
+      "latency_seconds": 0.0014035060012247413,
+      "top_readings": [
+        "thus guy",
+        "this guy",
+        "the skye",
+        "thus sky",
+        "this sky"
+      ],
+      "matched_transformations": [
+        "vowel-unreduction-ih@1",
+        "voicing@3"
+      ]
+    },
+    {
+      "pair_index": 3,
+      "direction": "reverse",
+      "category": "connected",
+      "source": "this guy",
+      "expected": "the sky",
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "candidate_count": 10,
+      "latency_seconds": 0.0012563589989440516,
+      "top_readings": [
+        "the sky",
+        "this high",
+        "this sky",
+        "this chi",
+        "thus guy"
+      ],
+      "matched_transformations": [
+        "vowel-reduction@1",
+        "voicing@3"
+      ]
+    },
+    {
+      "pair_index": 4,
+      "direction": "forward",
+      "category": "exact",
+      "source": "an ocean",
+      "expected": "a notion",
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "candidate_count": 10,
+      "latency_seconds": 0.011036786003387533,
+      "top_readings": [
+        "a notion",
+        "a no shun",
+        "a know shun",
+        "uh notion",
+        "an oh shun"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 4,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "a notion",
+      "expected": "an ocean",
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "candidate_count": 10,
+      "latency_seconds": 0.011550194001756608,
+      "top_readings": [
+        "an ocean",
+        "a no shun",
+        "a know shun",
+        "uh notion",
+        "ay notion"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 5,
+      "direction": "forward",
+      "category": "exact",
+      "source": "iced ink",
+      "expected": "I stink",
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "candidate_count": 8,
+      "latency_seconds": 0.0002981729994644411,
+      "top_readings": [
+        "i stink",
+        "eye stink",
+        "aye stink",
+        "ay stink",
+        "ai stink"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 5,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "I stink",
+      "expected": "iced ink",
+      "rank": 2,
+      "reciprocal_rank": 0.5,
+      "found_at_10": true,
+      "candidate_count": 8,
+      "latency_seconds": 0.0002386699998169206,
+      "top_readings": [
+        "eye stink",
+        "iced ink",
+        "aye stink",
+        "ay stink",
+        "ai stink"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 6,
+      "direction": "forward",
+      "category": "exact",
+      "source": "gray day",
+      "expected": "grade A",
+      "rank": 2,
+      "reciprocal_rank": 0.5,
+      "found_at_10": true,
+      "candidate_count": 9,
+      "latency_seconds": 0.00025171499873977154,
+      "top_readings": [
+        "grey day",
+        "grade a",
+        "graye day",
+        "grade ay",
+        "gray dae"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 6,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "grade A",
+      "expected": "gray day",
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "candidate_count": 10,
+      "latency_seconds": 0.0003679839937831275,
+      "top_readings": [
+        "gray day",
+        "grey day",
+        "graye day",
+        "grade uh",
+        "grade ay"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 7,
+      "direction": "forward",
+      "category": "connected",
+      "source": "four candles",
+      "expected": "fork handles",
+      "rank": null,
+      "reciprocal_rank": 0.0,
+      "found_at_10": false,
+      "candidate_count": 10,
+      "latency_seconds": 0.04913414600014221,
+      "top_readings": [
+        "for candles",
+        "for can tells",
+        "fork and else",
+        "for can dulce",
+        "four can tells"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 7,
+      "direction": "reverse",
+      "category": "connected",
+      "source": "fork handles",
+      "expected": "four candles",
+      "rank": 2,
+      "reciprocal_rank": 0.5,
+      "found_at_10": true,
+      "candidate_count": 10,
+      "latency_seconds": 0.01811964799708221,
+      "top_readings": [
+        "for candles",
+        "four candles",
+        "fork hand else",
+        "for handels",
+        "for handles"
+      ],
+      "matched_transformations": [
+        "h-dropping@4"
+      ]
+    },
+    {
+      "pair_index": 8,
+      "direction": "forward",
+      "category": "exact",
+      "source": "night rate",
+      "expected": "nitrate",
+      "rank": 2,
+      "reciprocal_rank": 0.5,
+      "found_at_10": true,
+      "candidate_count": 9,
+      "latency_seconds": 0.0004726309998659417,
+      "top_readings": [
+        "knight rate",
+        "nitrate",
+        "nite rate",
+        "night rait",
+        "night raitt"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 8,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "nitrate",
+      "expected": "night rate",
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "candidate_count": 9,
+      "latency_seconds": 0.0003494990014587529,
+      "top_readings": [
+        "night rate",
+        "knight rate",
+        "nite rate",
+        "night rait",
+        "night raitt"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 9,
+      "direction": "forward",
+      "category": "connected",
+      "source": "a bee feeder",
+      "expected": "a beef eater",
+      "rank": null,
+      "reciprocal_rank": 0.0,
+      "found_at_10": false,
+      "candidate_count": 10,
+      "latency_seconds": 0.23286310299590696,
+      "top_readings": [
+        "a beefeater",
+        "uh be feed her",
+        "uh be feet her",
+        "ay be feed her",
+        "uh be feed er"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 9,
+      "direction": "reverse",
+      "category": "connected",
+      "source": "a beef eater",
+      "expected": "a bee feeder",
+      "rank": null,
+      "reciprocal_rank": 0.0,
+      "found_at_10": false,
+      "candidate_count": 10,
+      "latency_seconds": 0.1896253240047372,
+      "top_readings": [
+        "a beefeater",
+        "uh be feet her",
+        "ay be feet her",
+        "uh be feet er",
+        "a bee feet her"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 10,
+      "direction": "forward",
+      "category": "connected",
+      "source": "white shoes",
+      "expected": "why choose",
+      "rank": 2,
+      "reciprocal_rank": 0.5,
+      "found_at_10": true,
+      "candidate_count": 10,
+      "latency_seconds": 0.020583101999363862,
+      "top_readings": [
+        "white use",
+        "why choose",
+        "white shoes",
+        "why shoes",
+        "white choose"
+      ],
+      "matched_transformations": [
+        "affricate-seam-collapse@2"
+      ]
+    },
+    {
+      "pair_index": 10,
+      "direction": "reverse",
+      "category": "connected",
+      "source": "why choose",
+      "expected": "white shoes",
+      "rank": 4,
+      "reciprocal_rank": 0.25,
+      "found_at_10": true,
+      "candidate_count": 10,
+      "latency_seconds": 0.013967200997285545,
+      "top_readings": [
+        "white use",
+        "why use",
+        "why choose",
+        "white shoes",
+        "whyte use"
+      ],
+      "matched_transformations": [
+        "affricate-seam-expansion@2"
+      ]
+    },
+    {
+      "pair_index": 11,
+      "direction": "forward",
+      "category": "connected",
+      "source": "cat shit",
+      "expected": "catch it",
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "candidate_count": 10,
+      "latency_seconds": 0.008321246998093557,
+      "top_readings": [
+        "catch it",
+        "cash it",
+        "kach it",
+        "tkach it",
+        "cache it"
+      ],
+      "matched_transformations": [
+        "affricate-seam-collapse@2"
+      ]
+    },
+    {
+      "pair_index": 11,
+      "direction": "reverse",
+      "category": "connected",
+      "source": "catch it",
+      "expected": "cat shit",
+      "rank": null,
+      "reciprocal_rank": 0.0,
+      "found_at_10": false,
+      "candidate_count": 10,
+      "latency_seconds": 0.004759692994412035,
+      "top_readings": [
+        "cash it",
+        "kach it",
+        "tkach it",
+        "catch at",
+        "kuch it"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 12,
+      "direction": "forward",
+      "category": "connected",
+      "source": "the stuffy nose",
+      "expected": "the stuff he knows",
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "candidate_count": 10,
+      "latency_seconds": 0.0327632740008994,
+      "top_readings": [
+        "the stuff he knows",
+        "the stuff he nose",
+        "the stuffy knows",
+        "thus to fee knows",
+        "thus to fee nose"
+      ],
+      "matched_transformations": [
+        "h-insertion-equivalence@6"
+      ]
+    },
+    {
+      "pair_index": 12,
+      "direction": "reverse",
+      "category": "connected",
+      "source": "the stuff he knows",
+      "expected": "the stuffy nose",
+      "rank": null,
+      "reciprocal_rank": 0.0,
+      "found_at_10": false,
+      "candidate_count": 10,
+      "latency_seconds": 0.022623429002123885,
+      "top_readings": [
+        "the stuff he nose",
+        "the staff he knows",
+        "the staff he nose",
+        "thus tough he knows",
+        "the stough he knows"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 13,
+      "direction": "forward",
+      "category": "connected",
+      "source": "night rain",
+      "expected": "night train",
+      "rank": 2,
+      "reciprocal_rank": 0.5,
+      "found_at_10": true,
+      "candidate_count": 10,
+      "latency_seconds": 0.0019026169975404628,
+      "top_readings": [
+        "night reign",
+        "night train",
+        "knight rain",
+        "knight reign",
+        "knight train"
+      ],
+      "matched_transformations": [
+        "gemination-equivalence@2"
+      ]
+    },
+    {
+      "pair_index": 13,
+      "direction": "reverse",
+      "category": "connected",
+      "source": "night train",
+      "expected": "night rain",
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "candidate_count": 10,
+      "latency_seconds": 0.0018130780008505099,
+      "top_readings": [
+        "night rain",
+        "knight train",
+        "night reign",
+        "knight rain",
+        "knight reign"
+      ],
+      "matched_transformations": [
+        "degemination@2"
+      ]
+    },
+    {
+      "pair_index": 14,
+      "direction": "forward",
+      "category": "connected",
+      "source": "some others",
+      "expected": "some mothers",
+      "rank": 4,
+      "reciprocal_rank": 0.25,
+      "found_at_10": true,
+      "candidate_count": 10,
+      "latency_seconds": 0.008556189997761976,
+      "top_readings": [
+        "sum others",
+        "some a thus",
+        "sum a thus",
+        "some mothers",
+        "sum mothers"
+      ],
+      "matched_transformations": [
+        "gemination-equivalence@2"
+      ]
+    },
+    {
+      "pair_index": 14,
+      "direction": "reverse",
+      "category": "connected",
+      "source": "some mothers",
+      "expected": "some others",
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "candidate_count": 10,
+      "latency_seconds": 0.011341580000589602,
+      "top_readings": [
+        "some others",
+        "sum others",
+        "sum mothers",
+        "some mm others",
+        "some mother's"
+      ],
+      "matched_transformations": [
+        "degemination@2"
+      ]
+    }
+  ]
+}

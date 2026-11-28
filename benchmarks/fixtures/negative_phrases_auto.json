@@ -1,0 +1,1098 @@
+{
+  "metadata": {
+    "name": "automatic common-phrase negative controls",
+    "source": "Brown corpus lower-case high-frequency n-grams",
+    "count": 272
+  },
+  "negative_controls": [
+    {
+      "text": "of the",
+      "notes": "automatic brown frequency 9717; length 2"
+    },
+    {
+      "text": "in the",
+      "notes": "automatic brown frequency 6025; length 2"
+    },
+    {
+      "text": "to the",
+      "notes": "automatic brown frequency 3484; length 2"
+    },
+    {
+      "text": "on the",
+      "notes": "automatic brown frequency 2466; length 2"
+    },
+    {
+      "text": "and the",
+      "notes": "automatic brown frequency 2246; length 2"
+    },
+    {
+      "text": "for the",
+      "notes": "automatic brown frequency 1852; length 2"
+    },
+    {
+      "text": "to be",
+      "notes": "automatic brown frequency 1718; length 2"
+    },
+    {
+      "text": "at the",
+      "notes": "automatic brown frequency 1655; length 2"
+    },
+    {
+      "text": "with the",
+      "notes": "automatic brown frequency 1533; length 2"
+    },
+    {
+      "text": "of a",
+      "notes": "automatic brown frequency 1472; length 2"
+    },
+    {
+      "text": "it is",
+      "notes": "automatic brown frequency 1470; length 2"
+    },
+    {
+      "text": "in a",
+      "notes": "automatic brown frequency 1414; length 2"
+    },
+    {
+      "text": "from the",
+      "notes": "automatic brown frequency 1411; length 2"
+    },
+    {
+      "text": "that the",
+      "notes": "automatic brown frequency 1378; length 2"
+    },
+    {
+      "text": "by the",
+      "notes": "automatic brown frequency 1347; length 2"
+    },
+    {
+      "text": "it was",
+      "notes": "automatic brown frequency 1296; length 2"
+    },
+    {
+      "text": "he was",
+      "notes": "automatic brown frequency 1088; length 2"
+    },
+    {
+      "text": "as a",
+      "notes": "automatic brown frequency 980; length 2"
+    },
+    {
+      "text": "with a",
+      "notes": "automatic brown frequency 914; length 2"
+    },
+    {
+      "text": "he had",
+      "notes": "automatic brown frequency 903; length 2"
+    },
+    {
+      "text": "is a",
+      "notes": "automatic brown frequency 867; length 2"
+    },
+    {
+      "text": "of his",
+      "notes": "automatic brown frequency 810; length 2"
+    },
+    {
+      "text": "is the",
+      "notes": "automatic brown frequency 795; length 2"
+    },
+    {
+      "text": "for a",
+      "notes": "automatic brown frequency 791; length 2"
+    },
+    {
+      "text": "was a",
+      "notes": "automatic brown frequency 777; length 2"
+    },
+    {
+      "text": "had been",
+      "notes": "automatic brown frequency 760; length 2"
+    },
+    {
+      "text": "as the",
+      "notes": "automatic brown frequency 749; length 2"
+    },
+    {
+      "text": "one of",
+      "notes": "automatic brown frequency 702; length 2"
+    },
+    {
+      "text": "into the",
+      "notes": "automatic brown frequency 675; length 2"
+    },
+    {
+      "text": "the first",
+      "notes": "automatic brown frequency 662; length 2"
+    },
+    {
+      "text": "to a",
+      "notes": "automatic brown frequency 659; length 2"
+    },
+    {
+      "text": "have been",
+      "notes": "automatic brown frequency 650; length 2"
+    },
+    {
+      "text": "the same",
+      "notes": "automatic brown frequency 628; length 2"
+    },
+    {
+      "text": "in his",
+      "notes": "automatic brown frequency 621; length 2"
+    },
+    {
+      "text": "and a",
+      "notes": "automatic brown frequency 620; length 2"
+    },
+    {
+      "text": "would be",
+      "notes": "automatic brown frequency 607; length 2"
+    },
+    {
+      "text": "will be",
+      "notes": "automatic brown frequency 593; length 2"
+    },
+    {
+      "text": "there was",
+      "notes": "automatic brown frequency 573; length 2"
+    },
+    {
+      "text": "that he",
+      "notes": "automatic brown frequency 568; length 2"
+    },
+    {
+      "text": "has been",
+      "notes": "automatic brown frequency 567; length 2"
+    },
+    {
+      "text": "of this",
+      "notes": "automatic brown frequency 554; length 2"
+    },
+    {
+      "text": "there is",
+      "notes": "automatic brown frequency 553; length 2"
+    },
+    {
+      "text": "out of",
+      "notes": "automatic brown frequency 545; length 2"
+    },
+    {
+      "text": "in this",
+      "notes": "automatic brown frequency 540; length 2"
+    },
+    {
+      "text": "was the",
+      "notes": "automatic brown frequency 529; length 2"
+    },
+    {
+      "text": "is not",
+      "notes": "automatic brown frequency 524; length 2"
+    },
+    {
+      "text": "can be",
+      "notes": "automatic brown frequency 507; length 2"
+    },
+    {
+      "text": "on a",
+      "notes": "automatic brown frequency 482; length 2"
+    },
+    {
+      "text": "may be",
+      "notes": "automatic brown frequency 460; length 2"
+    },
+    {
+      "text": "did not",
+      "notes": "automatic brown frequency 441; length 2"
+    },
+    {
+      "text": "this is",
+      "notes": "automatic brown frequency 433; length 2"
+    },
+    {
+      "text": "they were",
+      "notes": "automatic brown frequency 433; length 2"
+    },
+    {
+      "text": "all the",
+      "notes": "automatic brown frequency 430; length 2"
+    },
+    {
+      "text": "he said",
+      "notes": "automatic brown frequency 422; length 2"
+    },
+    {
+      "text": "when the",
+      "notes": "automatic brown frequency 418; length 2"
+    },
+    {
+      "text": "by a",
+      "notes": "automatic brown frequency 417; length 2"
+    },
+    {
+      "text": "the most",
+      "notes": "automatic brown frequency 417; length 2"
+    },
+    {
+      "text": "the other",
+      "notes": "automatic brown frequency 416; length 2"
+    },
+    {
+      "text": "and he",
+      "notes": "automatic brown frequency 415; length 2"
+    },
+    {
+      "text": "more than",
+      "notes": "automatic brown frequency 413; length 2"
+    },
+    {
+      "text": "the new",
+      "notes": "automatic brown frequency 397; length 2"
+    },
+    {
+      "text": "she was",
+      "notes": "automatic brown frequency 397; length 2"
+    },
+    {
+      "text": "the united",
+      "notes": "automatic brown frequency 393; length 2"
+    },
+    {
+      "text": "united states",
+      "notes": "automatic brown frequency 392; length 2"
+    },
+    {
+      "text": "to do",
+      "notes": "automatic brown frequency 390; length 2"
+    },
+    {
+      "text": "but the",
+      "notes": "automatic brown frequency 388; length 2"
+    },
+    {
+      "text": "in which",
+      "notes": "automatic brown frequency 378; length 2"
+    },
+    {
+      "text": "a few",
+      "notes": "automatic brown frequency 375; length 2"
+    },
+    {
+      "text": "must be",
+      "notes": "automatic brown frequency 372; length 2"
+    },
+    {
+      "text": "through the",
+      "notes": "automatic brown frequency 369; length 2"
+    },
+    {
+      "text": "number of",
+      "notes": "automatic brown frequency 368; length 2"
+    },
+    {
+      "text": "was not",
+      "notes": "automatic brown frequency 366; length 2"
+    },
+    {
+      "text": "over the",
+      "notes": "automatic brown frequency 366; length 2"
+    },
+    {
+      "text": "the world",
+      "notes": "automatic brown frequency 361; length 2"
+    },
+    {
+      "text": "to make",
+      "notes": "automatic brown frequency 354; length 2"
+    },
+    {
+      "text": "when he",
+      "notes": "automatic brown frequency 354; length 2"
+    },
+    {
+      "text": "they are",
+      "notes": "automatic brown frequency 350; length 2"
+    },
+    {
+      "text": "should be",
+      "notes": "automatic brown frequency 343; length 2"
+    },
+    {
+      "text": "of their",
+      "notes": "automatic brown frequency 342; length 2"
+    },
+    {
+      "text": "to have",
+      "notes": "automatic brown frequency 339; length 2"
+    },
+    {
+      "text": "during the",
+      "notes": "automatic brown frequency 339; length 2"
+    },
+    {
+      "text": "and in",
+      "notes": "automatic brown frequency 337; length 2"
+    },
+    {
+      "text": "there are",
+      "notes": "automatic brown frequency 334; length 2"
+    },
+    {
+      "text": "about the",
+      "notes": "automatic brown frequency 330; length 2"
+    },
+    {
+      "text": "that it",
+      "notes": "automatic brown frequency 330; length 2"
+    },
+    {
+      "text": "i was",
+      "notes": "automatic brown frequency 330; length 2"
+    },
+    {
+      "text": "to his",
+      "notes": "automatic brown frequency 324; length 2"
+    },
+    {
+      "text": "of course",
+      "notes": "automatic brown frequency 324; length 2"
+    },
+    {
+      "text": "be a",
+      "notes": "automatic brown frequency 319; length 2"
+    },
+    {
+      "text": "would have",
+      "notes": "automatic brown frequency 316; length 2"
+    },
+    {
+      "text": "he is",
+      "notes": "automatic brown frequency 311; length 2"
+    },
+    {
+      "text": "and his",
+      "notes": "automatic brown frequency 309; length 2"
+    },
+    {
+      "text": "as well",
+      "notes": "automatic brown frequency 307; length 2"
+    },
+    {
+      "text": "of these",
+      "notes": "automatic brown frequency 306; length 2"
+    },
+    {
+      "text": "had to",
+      "notes": "automatic brown frequency 303; length 2"
+    },
+    {
+      "text": "at least",
+      "notes": "automatic brown frequency 302; length 2"
+    },
+    {
+      "text": "a little",
+      "notes": "automatic brown frequency 301; length 2"
+    },
+    {
+      "text": "some of",
+      "notes": "automatic brown frequency 300; length 2"
+    },
+    {
+      "text": "part of",
+      "notes": "automatic brown frequency 300; length 2"
+    },
+    {
+      "text": "she had",
+      "notes": "automatic brown frequency 298; length 2"
+    },
+    {
+      "text": "one of the",
+      "notes": "automatic brown frequency 403; length 3"
+    },
+    {
+      "text": "the united states",
+      "notes": "automatic brown frequency 336; length 3"
+    },
+    {
+      "text": "some of the",
+      "notes": "automatic brown frequency 179; length 3"
+    },
+    {
+      "text": "out of the",
+      "notes": "automatic brown frequency 174; length 3"
+    },
+    {
+      "text": "the fact that",
+      "notes": "automatic brown frequency 167; length 3"
+    },
+    {
+      "text": "the end of",
+      "notes": "automatic brown frequency 149; length 3"
+    },
+    {
+      "text": "part of the",
+      "notes": "automatic brown frequency 144; length 3"
+    },
+    {
+      "text": "there was a",
+      "notes": "automatic brown frequency 142; length 3"
+    },
+    {
+      "text": "it was a",
+      "notes": "automatic brown frequency 142; length 3"
+    },
+    {
+      "text": "it is not",
+      "notes": "automatic brown frequency 136; length 3"
+    },
+    {
+      "text": "there was no",
+      "notes": "automatic brown frequency 132; length 3"
+    },
+    {
+      "text": "to be a",
+      "notes": "automatic brown frequency 132; length 3"
+    },
+    {
+      "text": "of the united",
+      "notes": "automatic brown frequency 129; length 3"
+    },
+    {
+      "text": "there is a",
+      "notes": "automatic brown frequency 128; length 3"
+    },
+    {
+      "text": "a number of",
+      "notes": "automatic brown frequency 123; length 3"
+    },
+    {
+      "text": "in order to",
+      "notes": "automatic brown frequency 120; length 3"
+    },
+    {
+      "text": "most of the",
+      "notes": "automatic brown frequency 114; length 3"
+    },
+    {
+      "text": "it is a",
+      "notes": "automatic brown frequency 113; length 3"
+    },
+    {
+      "text": "members of the",
+      "notes": "automatic brown frequency 110; length 3"
+    },
+    {
+      "text": "end of the",
+      "notes": "automatic brown frequency 108; length 3"
+    },
+    {
+      "text": "it would be",
+      "notes": "automatic brown frequency 107; length 3"
+    },
+    {
+      "text": "of the new",
+      "notes": "automatic brown frequency 107; length 3"
+    },
+    {
+      "text": "the number of",
+      "notes": "automatic brown frequency 104; length 3"
+    },
+    {
+      "text": "the use of",
+      "notes": "automatic brown frequency 104; length 3"
+    },
+    {
+      "text": "there is no",
+      "notes": "automatic brown frequency 104; length 3"
+    },
+    {
+      "text": "he did not",
+      "notes": "automatic brown frequency 103; length 3"
+    },
+    {
+      "text": "at the same",
+      "notes": "automatic brown frequency 103; length 3"
+    },
+    {
+      "text": "on the other",
+      "notes": "automatic brown frequency 99; length 3"
+    },
+    {
+      "text": "that he had",
+      "notes": "automatic brown frequency 98; length 3"
+    },
+    {
+      "text": "and in the",
+      "notes": "automatic brown frequency 94; length 3"
+    },
+    {
+      "text": "the same time",
+      "notes": "automatic brown frequency 93; length 3"
+    },
+    {
+      "text": "it is the",
+      "notes": "automatic brown frequency 90; length 3"
+    },
+    {
+      "text": "it was the",
+      "notes": "automatic brown frequency 90; length 3"
+    },
+    {
+      "text": "in the world",
+      "notes": "automatic brown frequency 90; length 3"
+    },
+    {
+      "text": "he had been",
+      "notes": "automatic brown frequency 90; length 3"
+    },
+    {
+      "text": "that he was",
+      "notes": "automatic brown frequency 89; length 3"
+    },
+    {
+      "text": "in front of",
+      "notes": "automatic brown frequency 89; length 3"
+    },
+    {
+      "text": "in the first",
+      "notes": "automatic brown frequency 88; length 3"
+    },
+    {
+      "text": "side of the",
+      "notes": "automatic brown frequency 88; length 3"
+    },
+    {
+      "text": "because of the",
+      "notes": "automatic brown frequency 87; length 3"
+    },
+    {
+      "text": "of the most",
+      "notes": "automatic brown frequency 82; length 3"
+    },
+    {
+      "text": "the rest of",
+      "notes": "automatic brown frequency 81; length 3"
+    },
+    {
+      "text": "back to the",
+      "notes": "automatic brown frequency 76; length 3"
+    },
+    {
+      "text": "to be the",
+      "notes": "automatic brown frequency 75; length 3"
+    },
+    {
+      "text": "a couple of",
+      "notes": "automatic brown frequency 75; length 3"
+    },
+    {
+      "text": "in which the",
+      "notes": "automatic brown frequency 74; length 3"
+    },
+    {
+      "text": "this is a",
+      "notes": "automatic brown frequency 74; length 3"
+    },
+    {
+      "text": "in the united",
+      "notes": "automatic brown frequency 74; length 3"
+    },
+    {
+      "text": "that it is",
+      "notes": "automatic brown frequency 74; length 3"
+    },
+    {
+      "text": "when he was",
+      "notes": "automatic brown frequency 74; length 3"
+    },
+    {
+      "text": "a matter of",
+      "notes": "automatic brown frequency 74; length 3"
+    },
+    {
+      "text": "he was a",
+      "notes": "automatic brown frequency 73; length 3"
+    },
+    {
+      "text": "at the end",
+      "notes": "automatic brown frequency 72; length 3"
+    },
+    {
+      "text": "of the world",
+      "notes": "automatic brown frequency 71; length 3"
+    },
+    {
+      "text": "that it was",
+      "notes": "automatic brown frequency 70; length 3"
+    },
+    {
+      "text": "the new york",
+      "notes": "automatic brown frequency 70; length 3"
+    },
+    {
+      "text": "in the same",
+      "notes": "automatic brown frequency 70; length 3"
+    },
+    {
+      "text": "in terms of",
+      "notes": "automatic brown frequency 70; length 3"
+    },
+    {
+      "text": "at the time",
+      "notes": "automatic brown frequency 69; length 3"
+    },
+    {
+      "text": "would have been",
+      "notes": "automatic brown frequency 69; length 3"
+    },
+    {
+      "text": "it was not",
+      "notes": "automatic brown frequency 67; length 3"
+    },
+    {
+      "text": "for the first",
+      "notes": "automatic brown frequency 66; length 3"
+    },
+    {
+      "text": "the development of",
+      "notes": "automatic brown frequency 66; length 3"
+    },
+    {
+      "text": "as a result",
+      "notes": "automatic brown frequency 65; length 3"
+    },
+    {
+      "text": "more than a",
+      "notes": "automatic brown frequency 65; length 3"
+    },
+    {
+      "text": "the first time",
+      "notes": "automatic brown frequency 65; length 3"
+    },
+    {
+      "text": "of the state",
+      "notes": "automatic brown frequency 65; length 3"
+    },
+    {
+      "text": "up to the",
+      "notes": "automatic brown frequency 65; length 3"
+    },
+    {
+      "text": "be able to",
+      "notes": "automatic brown frequency 64; length 3"
+    },
+    {
+      "text": "with respect to",
+      "notes": "automatic brown frequency 64; length 3"
+    },
+    {
+      "text": "had to be",
+      "notes": "automatic brown frequency 63; length 3"
+    },
+    {
+      "text": "but it is",
+      "notes": "automatic brown frequency 62; length 3"
+    },
+    {
+      "text": "is to be",
+      "notes": "automatic brown frequency 62; length 3"
+    },
+    {
+      "text": "a group of",
+      "notes": "automatic brown frequency 61; length 3"
+    },
+    {
+      "text": "the basis of",
+      "notes": "automatic brown frequency 61; length 3"
+    },
+    {
+      "text": "so that the",
+      "notes": "automatic brown frequency 61; length 3"
+    },
+    {
+      "text": "this is the",
+      "notes": "automatic brown frequency 61; length 3"
+    },
+    {
+      "text": "would have to",
+      "notes": "automatic brown frequency 60; length 3"
+    },
+    {
+      "text": "the center of",
+      "notes": "automatic brown frequency 60; length 3"
+    },
+    {
+      "text": "in new york",
+      "notes": "automatic brown frequency 60; length 3"
+    },
+    {
+      "text": "and it was",
+      "notes": "automatic brown frequency 60; length 3"
+    },
+    {
+      "text": "in the past",
+      "notes": "automatic brown frequency 59; length 3"
+    },
+    {
+      "text": "a series of",
+      "notes": "automatic brown frequency 59; length 3"
+    },
+    {
+      "text": "in addition to",
+      "notes": "automatic brown frequency 59; length 3"
+    },
+    {
+      "text": "the other hand",
+      "notes": "automatic brown frequency 58; length 3"
+    },
+    {
+      "text": "rest of the",
+      "notes": "automatic brown frequency 58; length 3"
+    },
+    {
+      "text": "is one of",
+      "notes": "automatic brown frequency 57; length 3"
+    },
+    {
+      "text": "per cent of",
+      "notes": "automatic brown frequency 57; length 3"
+    },
+    {
+      "text": "to make a",
+      "notes": "automatic brown frequency 57; length 3"
+    },
+    {
+      "text": "the kind of",
+      "notes": "automatic brown frequency 57; length 3"
+    },
+    {
+      "text": "have to be",
+      "notes": "automatic brown frequency 57; length 3"
+    },
+    {
+      "text": "a lot of",
+      "notes": "automatic brown frequency 57; length 3"
+    },
+    {
+      "text": "on the basis",
+      "notes": "automatic brown frequency 57; length 3"
+    },
+    {
+      "text": "and it is",
+      "notes": "automatic brown frequency 57; length 3"
+    },
+    {
+      "text": "many of the",
+      "notes": "automatic brown frequency 55; length 3"
+    },
+    {
+      "text": "he had to",
+      "notes": "automatic brown frequency 55; length 3"
+    },
+    {
+      "text": "was going to",
+      "notes": "automatic brown frequency 54; length 3"
+    },
+    {
+      "text": "a kind of",
+      "notes": "automatic brown frequency 54; length 3"
+    },
+    {
+      "text": "of the united states",
+      "notes": "automatic brown frequency 111; length 4"
+    },
+    {
+      "text": "at the same time",
+      "notes": "automatic brown frequency 87; length 4"
+    },
+    {
+      "text": "in the united states",
+      "notes": "automatic brown frequency 70; length 4"
+    },
+    {
+      "text": "at the end of",
+      "notes": "automatic brown frequency 63; length 4"
+    },
+    {
+      "text": "one of the most",
+      "notes": "automatic brown frequency 58; length 4"
+    },
+    {
+      "text": "on the other hand",
+      "notes": "automatic brown frequency 58; length 4"
+    },
+    {
+      "text": "on the basis of",
+      "notes": "automatic brown frequency 56; length 4"
+    },
+    {
+      "text": "is one of the",
+      "notes": "automatic brown frequency 44; length 4"
+    },
+    {
+      "text": "for the first time",
+      "notes": "automatic brown frequency 44; length 4"
+    },
+    {
+      "text": "in front of the",
+      "notes": "automatic brown frequency 40; length 4"
+    },
+    {
+      "text": "per cent of the",
+      "notes": "automatic brown frequency 36; length 4"
+    },
+    {
+      "text": "as a result of",
+      "notes": "automatic brown frequency 34; length 4"
+    },
+    {
+      "text": "a member of the",
+      "notes": "automatic brown frequency 31; length 4"
+    },
+    {
+      "text": "the united states of",
+      "notes": "automatic brown frequency 30; length 4"
+    },
+    {
+      "text": "at the time of",
+      "notes": "automatic brown frequency 29; length 4"
+    },
+    {
+      "text": "in the case of",
+      "notes": "automatic brown frequency 29; length 4"
+    },
+    {
+      "text": "was one of the",
+      "notes": "automatic brown frequency 29; length 4"
+    },
+    {
+      "text": "united states of america",
+      "notes": "automatic brown frequency 29; length 4"
+    },
+    {
+      "text": "the united states and",
+      "notes": "automatic brown frequency 28; length 4"
+    },
+    {
+      "text": "in the first place",
+      "notes": "automatic brown frequency 27; length 4"
+    },
+    {
+      "text": "on the part of",
+      "notes": "automatic brown frequency 26; length 4"
+    },
+    {
+      "text": "in addition to the",
+      "notes": "automatic brown frequency 26; length 4"
+    },
+    {
+      "text": "in the form of",
+      "notes": "automatic brown frequency 24; length 4"
+    },
+    {
+      "text": "on the other side",
+      "notes": "automatic brown frequency 24; length 4"
+    },
+    {
+      "text": "government of the united",
+      "notes": "automatic brown frequency 24; length 4"
+    },
+    {
+      "text": "in the face of",
+      "notes": "automatic brown frequency 23; length 4"
+    },
+    {
+      "text": "in the middle of",
+      "notes": "automatic brown frequency 23; length 4"
+    },
+    {
+      "text": "of the new york",
+      "notes": "automatic brown frequency 22; length 4"
+    },
+    {
+      "text": "turned out to be",
+      "notes": "automatic brown frequency 22; length 4"
+    },
+    {
+      "text": "was going to be",
+      "notes": "automatic brown frequency 22; length 4"
+    },
+    {
+      "text": "with respect to the",
+      "notes": "automatic brown frequency 22; length 4"
+    },
+    {
+      "text": "for the most part",
+      "notes": "automatic brown frequency 21; length 4"
+    },
+    {
+      "text": "at the university of",
+      "notes": "automatic brown frequency 20; length 4"
+    },
+    {
+      "text": "of the fact that",
+      "notes": "automatic brown frequency 20; length 4"
+    },
+    {
+      "text": "in the field of",
+      "notes": "automatic brown frequency 20; length 4"
+    },
+    {
+      "text": "as a matter of",
+      "notes": "automatic brown frequency 20; length 4"
+    },
+    {
+      "text": "a large number of",
+      "notes": "automatic brown frequency 20; length 4"
+    },
+    {
+      "text": "in the development of",
+      "notes": "automatic brown frequency 19; length 4"
+    },
+    {
+      "text": "at the beginning of",
+      "notes": "automatic brown frequency 19; length 4"
+    },
+    {
+      "text": "in the light of",
+      "notes": "automatic brown frequency 19; length 4"
+    },
+    {
+      "text": "the way in which",
+      "notes": "automatic brown frequency 18; length 4"
+    },
+    {
+      "text": "but there was no",
+      "notes": "automatic brown frequency 18; length 4"
+    },
+    {
+      "text": "secretary of the treasury",
+      "notes": "automatic brown frequency 18; length 4"
+    },
+    {
+      "text": "the new york times",
+      "notes": "automatic brown frequency 18; length 4"
+    },
+    {
+      "text": "in and out of",
+      "notes": "automatic brown frequency 18; length 4"
+    },
+    {
+      "text": "to the editor of",
+      "notes": "automatic brown frequency 18; length 4"
+    },
+    {
+      "text": "would have to be",
+      "notes": "automatic brown frequency 18; length 4"
+    },
+    {
+      "text": "the government of india",
+      "notes": "automatic brown frequency 18; length 4"
+    },
+    {
+      "text": "that the united states",
+      "notes": "automatic brown frequency 17; length 4"
+    },
+    {
+      "text": "of the united nations",
+      "notes": "automatic brown frequency 17; length 4"
+    },
+    {
+      "text": "it is difficult to",
+      "notes": "automatic brown frequency 17; length 4"
+    },
+    {
+      "text": "it is possible to",
+      "notes": "automatic brown frequency 17; length 4"
+    },
+    {
+      "text": "on the one hand",
+      "notes": "automatic brown frequency 17; length 4"
+    },
+    {
+      "text": "a matter of fact",
+      "notes": "automatic brown frequency 17; length 4"
+    },
+    {
+      "text": "at the expense of",
+      "notes": "automatic brown frequency 16; length 4"
+    },
+    {
+      "text": "that it would be",
+      "notes": "automatic brown frequency 16; length 4"
+    },
+    {
+      "text": "on the side of",
+      "notes": "automatic brown frequency 16; length 4"
+    },
+    {
+      "text": "to the united states",
+      "notes": "automatic brown frequency 16; length 4"
+    },
+    {
+      "text": "a good deal of",
+      "notes": "automatic brown frequency 16; length 4"
+    },
+    {
+      "text": "to be found in",
+      "notes": "automatic brown frequency 16; length 4"
+    },
+    {
+      "text": "a great deal of",
+      "notes": "automatic brown frequency 16; length 4"
+    },
+    {
+      "text": "at the age of",
+      "notes": "automatic brown frequency 16; length 4"
+    },
+    {
+      "text": "the extent to which",
+      "notes": "automatic brown frequency 16; length 4"
+    },
+    {
+      "text": "to the extent that",
+      "notes": "automatic brown frequency 16; length 4"
+    },
+    {
+      "text": "is likely to be",
+      "notes": "automatic brown frequency 16; length 4"
+    },
+    {
+      "text": "for a long time",
+      "notes": "automatic brown frequency 15; length 4"
+    },
+    {
+      "text": "he was going to",
+      "notes": "automatic brown frequency 15; length 4"
+    },
+    {
+      "text": "in the center of",
+      "notes": "automatic brown frequency 15; length 4"
+    },
+    {
+      "text": "the other side of",
+      "notes": "automatic brown frequency 15; length 4"
+    },
+    {
+      "text": "it seems to me",
+      "notes": "automatic brown frequency 15; length 4"
+    },
+    {
+      "text": "the fact that he",
+      "notes": "automatic brown frequency 15; length 4"
+    },
+    {
+      "text": "the basic wage rate",
+      "notes": "automatic brown frequency 15; length 4"
+    },
+    {
+      "text": "will be able to",
+      "notes": "automatic brown frequency 14; length 4"
+    },
+    {
+      "text": "in front of him",
+      "notes": "automatic brown frequency 14; length 4"
+    }
+  ],
+  "pairs": []
+}

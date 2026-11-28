@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lyric-engine"
+version = "0.1.0"
+description = "Phonetic analysis and wordplay retrieval for English lyrics"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+semantic = ["nltk>=3.9", "g2p-en>=2.1", "numpy<2"]
+
+[project.scripts]
+lyric-engine = "lyric_engine.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+lyric_engine = ["data/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,1526 @@
+{
+  "diagnosis_counts": {
+    "absent-from-pronunciation-index": 1,
+    "anchoring-below-threshold": 48,
+    "hit": 50,
+    "ranking-or-final-order-failure": 1
+  },
+  "misses": [
+    {
+      "target": "saving",
+      "engine_rank": null,
+      "semantic_a": 0.4896,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "sting",
+      "engine_rank": null,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "entrenched",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "deep",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "pin",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "grave",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.5904,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "draw",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "burning",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "bounce",
+      "engine_rank": null,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "gushed",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.72,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "broken",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "case",
+      "engine_rank": null,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.087482,
+      "support": 0.087482,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "range",
+      "engine_rank": null,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "parts",
+      "engine_rank": null,
+      "semantic_a": 0.130104,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "groundbreaking",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.5904,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "fret",
+      "engine_rank": null,
+      "semantic_a": 0.72,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "patent",
+      "engine_rank": null,
+      "semantic_a": 0.72,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "see",
+      "engine_rank": null,
+      "semantic_a": 0.72,
+      "semantic_b": 0.106685,
+      "support": 0.106685,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "foot",
+      "engine_rank": null,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "irrational",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "bar",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "snap",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "booked",
+      "engine_rank": null,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "count",
+      "engine_rank": null,
+      "semantic_a": 0.72,
+      "semantic_b": 0.087482,
+      "support": 0.087482,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "spouted",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.5904,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "stand",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "pat",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.5904,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "chills",
+      "engine_rank": null,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": 4,
+      "final_rank_unfiltered": 4,
+      "diagnosis": "ranking-or-final-order-failure"
+    },
+    {
+      "target": "blow",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "down",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "croaked",
+      "engine_rank": null,
+      "semantic_a": 0,
+      "semantic_b": 0,
+      "support": 0,
+      "support_rank_unfiltered": 0,
+      "final_rank_unfiltered": 0,
+      "diagnosis": "absent-from-pronunciation-index"
+    },
+    {
+      "target": "picking",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "zest",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.72,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "boring",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "got",
+      "engine_rank": null,
+      "semantic_a": 0.4896,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "potty",
+      "engine_rank": null,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "grind",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.5904,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "see",
+      "engine_rank": null,
+      "semantic_a": 0.72,
+      "semantic_b": 0.106685,
+      "support": 0.106685,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "possessive",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "bristled",
+      "engine_rank": null,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "ripe",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "integral",
+      "engine_rank": null,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "general",
+      "engine_rank": null,
+      "semantic_a": 0.55,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "stable",
+      "engine_rank": null,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "show",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "register",
+      "engine_rank": null,
+      "semantic_a": 0.72,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "call",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "pipe",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.72,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "fly",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.5904,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "mean",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    }
+  ],
+  "frequency_baseline": {
+    "candidates": 31684,
+    "recall_at_10": 0.0,
+    "recall_at_20": 0.0,
+    "recall_at_50": 0.02,
+    "mrr": 0.0018501264646973849
+  },
+  "polysemy_count_baseline": {
+    "candidates": 31684,
+    "recall_at_10": 0.01,
+    "recall_at_20": 0.01,
+    "recall_at_50": 0.03,
+    "mrr": 0.005416026847121471
+  },
+  "cases": [
+    {
+      "target": "saving",
+      "engine_rank": null,
+      "semantic_a": 0.4896,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "sting",
+      "engine_rank": null,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "entrenched",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "forge",
+      "engine_rank": 4,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "hit",
+      "engine_rank": 3,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "vault",
+      "engine_rank": 2,
+      "semantic_a": 0.72,
+      "semantic_b": 0.72,
+      "support": 0.72,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "deep",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "pin",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "licked",
+      "engine_rank": 3,
+      "semantic_a": 0.72,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "admitted",
+      "engine_rank": 2,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.72,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "toasted",
+      "engine_rank": 3,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "plant",
+      "engine_rank": 2,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.72,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "squares",
+      "engine_rank": 1,
+      "semantic_a": 0.72,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "grave",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.5904,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "outlet",
+      "engine_rank": 2,
+      "semantic_a": 0.72,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "draw",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "snorted",
+      "engine_rank": 3,
+      "semantic_a": 0.72,
+      "semantic_b": 0.72,
+      "support": 0.72,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "burning",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "spell",
+      "engine_rank": 4,
+      "semantic_a": 0.4896,
+      "semantic_b": 0.5904,
+      "support": 0.4896,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "bounce",
+      "engine_rank": null,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "shot",
+      "engine_rank": 2,
+      "semantic_a": 0.72,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "gushed",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.72,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "raft",
+      "engine_rank": 2,
+      "semantic_a": 0.72,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "coached",
+      "engine_rank": 3,
+      "semantic_a": 0.72,
+      "semantic_b": 0.72,
+      "support": 0.72,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "broken",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "levels",
+      "engine_rank": 1,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.72,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "case",
+      "engine_rank": null,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.087482,
+      "support": 0.087482,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "range",
+      "engine_rank": null,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "parts",
+      "engine_rank": null,
+      "semantic_a": 0.130104,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "focus",
+      "engine_rank": 2,
+      "semantic_a": 0.72,
+      "semantic_b": 0.72,
+      "support": 0.72,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "groundbreaking",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.5904,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "cover",
+      "engine_rank": 2,
+      "semantic_a": 0.72,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "taste",
+      "engine_rank": 2,
+      "semantic_a": 0.72,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "fret",
+      "engine_rank": null,
+      "semantic_a": 0.72,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "still",
+      "engine_rank": 2,
+      "semantic_a": 0.72,
+      "semantic_b": 0.72,
+      "support": 0.72,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "patent",
+      "engine_rank": null,
+      "semantic_a": 0.72,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "see",
+      "engine_rank": null,
+      "semantic_a": 0.72,
+      "semantic_b": 0.106685,
+      "support": 0.106685,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "foot",
+      "engine_rank": null,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "irrational",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "landing",
+      "engine_rank": 2,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "premises",
+      "engine_rank": 1,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "bar",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "snap",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "sprinkles",
+      "engine_rank": 1,
+      "semantic_a": 0.72,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "faculties",
+      "engine_rank": 4,
+      "semantic_a": 0.72,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "energy",
+      "engine_rank": 1,
+      "semantic_a": 0.68,
+      "semantic_b": 0.72,
+      "support": 0.68,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "booked",
+      "engine_rank": null,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "count",
+      "engine_rank": null,
+      "semantic_a": 0.72,
+      "semantic_b": 0.087482,
+      "support": 0.087482,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "rest",
+      "engine_rank": 2,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.72,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "crunch",
+      "engine_rank": 2,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "spouted",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.5904,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "makeover",
+      "engine_rank": 2,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.72,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "rejoined",
+      "engine_rank": 3,
+      "semantic_a": 0.72,
+      "semantic_b": 0.72,
+      "support": 0.72,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "stand",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "records",
+      "engine_rank": 1,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "pat",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.5904,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "match",
+      "engine_rank": 2,
+      "semantic_a": 0.72,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "chills",
+      "engine_rank": null,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": 4,
+      "final_rank_unfiltered": 4,
+      "diagnosis": "ranking-or-final-order-failure"
+    },
+    {
+      "target": "root",
+      "engine_rank": 2,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.68,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "branch",
+      "engine_rank": 2,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.72,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "blow",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "down",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "unhinged",
+      "engine_rank": 1,
+      "semantic_a": 0.72,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "racket",
+      "engine_rank": 2,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "croaked",
+      "engine_rank": null,
+      "semantic_a": 0,
+      "semantic_b": 0,
+      "support": 0,
+      "support_rank_unfiltered": 0,
+      "final_rank_unfiltered": 0,
+      "diagnosis": "absent-from-pronunciation-index"
+    },
+    {
+      "target": "picking",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "zest",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.72,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "boring",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "rut",
+      "engine_rank": 2,
+      "semantic_a": 0.72,
+      "semantic_b": 0.72,
+      "support": 0.72,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "got",
+      "engine_rank": null,
+      "semantic_a": 0.4896,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "type",
+      "engine_rank": 4,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "cue",
+      "engine_rank": 2,
+      "semantic_a": 0.72,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "potty",
+      "engine_rank": null,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "grind",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.5904,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "alarming",
+      "engine_rank": 2,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.72,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "differentiate",
+      "engine_rank": 4,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "see",
+      "engine_rank": null,
+      "semantic_a": 0.72,
+      "semantic_b": 0.106685,
+      "support": 0.106685,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "possessive",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "pitch",
+      "engine_rank": 2,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.72,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "bristled",
+      "engine_rank": null,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "dough",
+      "engine_rank": 1,
+      "semantic_a": 0.72,
+      "semantic_b": 0.72,
+      "support": 0.72,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "ripe",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "drain",
+      "engine_rank": 2,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.72,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "integral",
+      "engine_rank": null,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "pitch",
+      "engine_rank": 2,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "general",
+      "engine_rank": null,
+      "semantic_a": 0.55,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "stable",
+      "engine_rank": null,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "front",
+      "engine_rank": 2,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.72,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "shots",
+      "engine_rank": 1,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "average",
+      "engine_rank": 2,
+      "semantic_a": 0.72,
+      "semantic_b": 0.72,
+      "support": 0.72,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "show",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "register",
+      "engine_rank": null,
+      "semantic_a": 0.72,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "contact",
+      "engine_rank": 2,
+      "semantic_a": 0.72,
+      "semantic_b": 0.72,
+      "support": 0.72,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "material",
+      "engine_rank": 2,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "call",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "pawn",
+      "engine_rank": 2,
+      "semantic_a": 0.5904,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "bombshell",
+      "engine_rank": 2,
+      "semantic_a": 0.72,
+      "semantic_b": 0.5904,
+      "support": 0.5904,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "hit"
+    },
+    {
+      "target": "pipe",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.72,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "fly",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.5904,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    },
+    {
+      "target": "mean",
+      "engine_rank": null,
+      "semantic_a": 0.0,
+      "semantic_b": 0.0,
+      "support": 0.0,
+      "support_rank_unfiltered": null,
+      "final_rank_unfiltered": null,
+      "diagnosis": "anchoring-below-threshold"
+    }
+  ]
+}

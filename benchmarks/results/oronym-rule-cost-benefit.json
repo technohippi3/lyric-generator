@@ -1,0 +1,954 @@
+{
+  "positive_cases": 20,
+  "rules": {
+    "affricate-seam": {
+      "positive_recall_at_10": 0.2,
+      "recovered": [
+        {
+          "source": "catch it",
+          "target": "cat shit",
+          "rank": 1,
+          "processes": [
+            "affricate-seam"
+          ]
+        },
+        {
+          "source": "cat shit",
+          "target": "catch it",
+          "rank": 1,
+          "processes": [
+            "affricate-seam"
+          ]
+        },
+        {
+          "source": "white shoes",
+          "target": "why choose",
+          "rank": 1,
+          "processes": [
+            "affricate-seam"
+          ]
+        },
+        {
+          "source": "why choose",
+          "target": "white shoes",
+          "rank": 1,
+          "processes": [
+            "affricate-seam"
+          ]
+        }
+      ],
+      "mean_positive_groups": 3.55,
+      "mean_positive_resegmented_groups": 2.75,
+      "mean_negative_resegmented_groups": 6.2,
+      "negative_controls": [
+        {
+          "text": "the quick brown fox",
+          "group_count": 1,
+          "resegmented_group_count": 0,
+          "top": [
+            "the quick browne fox"
+          ],
+          "top_score": 0.168676
+        },
+        {
+          "text": "machine learning model",
+          "group_count": 13,
+          "resegmented_group_count": 13,
+          "top": [
+            "machine learn ing model",
+            "mm a sheen learning model",
+            "machine learning ma dull",
+            "machine learning mm ah dull",
+            "machine learn ing ma dull"
+          ],
+          "top_score": 0.161519
+        },
+        {
+          "text": "constant velocity",
+          "group_count": 1,
+          "resegmented_group_count": 1,
+          "top": [
+            "con stunt velocity"
+          ],
+          "top_score": 0.155604
+        },
+        {
+          "text": "purple keyboard",
+          "group_count": 3,
+          "resegmented_group_count": 3,
+          "top": [
+            "purple key board",
+            "per puhl key board",
+            "per puhl keyboard"
+          ],
+          "top_score": 0.177402
+        },
+        {
+          "text": "semantic analysis",
+          "group_count": 14,
+          "resegmented_group_count": 14,
+          "top": [
+            "semantic an alice us",
+            "semantic an al us us",
+            "sim an to can alice us",
+            "sim an tick analysis",
+            "sim an to canal us us"
+          ],
+          "top_score": 0.169785
+        }
+      ]
+    },
+    "degemination": {
+      "positive_recall_at_10": 0.0,
+      "recovered": [],
+      "mean_positive_groups": 3.5,
+      "mean_positive_resegmented_groups": 2.7,
+      "mean_negative_resegmented_groups": 6.2,
+      "negative_controls": [
+        {
+          "text": "the quick brown fox",
+          "group_count": 1,
+          "resegmented_group_count": 0,
+          "top": [
+            "the quick browne fox"
+          ],
+          "top_score": 0.168676
+        },
+        {
+          "text": "machine learning model",
+          "group_count": 13,
+          "resegmented_group_count": 13,
+          "top": [
+            "machine learn ing model",
+            "mm a sheen learning model",
+            "machine learning ma dull",
+            "machine learning mm ah dull",
+            "machine learn ing ma dull"
+          ],
+          "top_score": 0.161519
+        },
+        {
+          "text": "constant velocity",
+          "group_count": 1,
+          "resegmented_group_count": 1,
+          "top": [
+            "con stunt velocity"
+          ],
+          "top_score": 0.155604
+        },
+        {
+          "text": "purple keyboard",
+          "group_count": 3,
+          "resegmented_group_count": 3,
+          "top": [
+            "purple key board",
+            "per puhl key board",
+            "per puhl keyboard"
+          ],
+          "top_score": 0.177402
+        },
+        {
+          "text": "semantic analysis",
+          "group_count": 14,
+          "resegmented_group_count": 14,
+          "top": [
+            "semantic an alice us",
+            "semantic an al us us",
+            "sim an to can alice us",
+            "sim an tick analysis",
+            "sim an to canal us us"
+          ],
+          "top_score": 0.169785
+        }
+      ]
+    },
+    "flapping": {
+      "positive_recall_at_10": 0.1,
+      "recovered": [
+        {
+          "source": "bee feeder",
+          "target": "beef eater",
+          "rank": 7,
+          "processes": [
+            "flap"
+          ]
+        },
+        {
+          "source": "beef eater",
+          "target": "bee feeder",
+          "rank": 2,
+          "processes": [
+            "flap"
+          ]
+        }
+      ],
+      "mean_positive_groups": 4.25,
+      "mean_positive_resegmented_groups": 3.45,
+      "mean_negative_resegmented_groups": 9.6,
+      "negative_controls": [
+        {
+          "text": "the quick brown fox",
+          "group_count": 1,
+          "resegmented_group_count": 0,
+          "top": [
+            "the quick browne fox"
+          ],
+          "top_score": 0.168676
+        },
+        {
+          "text": "machine learning model",
+          "group_count": 31,
+          "resegmented_group_count": 30,
+          "top": [
+            "machine learn ing model",
+            "mm a sheen learning model",
+            "machine learning ma dull",
+            "machine learning mm ah dull",
+            "machine learn ing ma dull"
+          ],
+          "top_score": 0.161519
+        },
+        {
+          "text": "constant velocity",
+          "group_count": 1,
+          "resegmented_group_count": 1,
+          "top": [
+            "con stunt velocity"
+          ],
+          "top_score": 0.155604
+        },
+        {
+          "text": "purple keyboard",
+          "group_count": 3,
+          "resegmented_group_count": 3,
+          "top": [
+            "purple key board",
+            "per puhl key board",
+            "per puhl keyboard"
+          ],
+          "top_score": 0.177402
+        },
+        {
+          "text": "semantic analysis",
+          "group_count": 14,
+          "resegmented_group_count": 14,
+          "top": [
+            "semantic an alice us",
+            "semantic an al us us",
+            "sim an to can alice us",
+            "sim an tick analysis",
+            "sim an to canal us us"
+          ],
+          "top_score": 0.169785
+        }
+      ]
+    },
+    "gemination-equivalence": {
+      "positive_recall_at_10": 0.0,
+      "recovered": [],
+      "mean_positive_groups": 6.85,
+      "mean_positive_resegmented_groups": 6.05,
+      "mean_negative_resegmented_groups": 27.4,
+      "negative_controls": [
+        {
+          "text": "the quick brown fox",
+          "group_count": 1,
+          "resegmented_group_count": 0,
+          "top": [
+            "the quick browne fox"
+          ],
+          "top_score": 0.168676
+        },
+        {
+          "text": "machine learning model",
+          "group_count": 65,
+          "resegmented_group_count": 65,
+          "top": [
+            "machine learn ing model",
+            "mm a sheen learning model",
+            "machine learning ma dull",
+            "mm machine learning model",
+            "machine learning mm model"
+          ],
+          "top_score": 0.161519
+        },
+        {
+          "text": "constant velocity",
+          "group_count": 1,
+          "resegmented_group_count": 1,
+          "top": [
+            "con stunt velocity"
+          ],
+          "top_score": 0.155604
+        },
+        {
+          "text": "purple keyboard",
+          "group_count": 3,
+          "resegmented_group_count": 3,
+          "top": [
+            "purple key board",
+            "per puhl key board",
+            "per puhl keyboard"
+          ],
+          "top_score": 0.177402
+        },
+        {
+          "text": "semantic analysis",
+          "group_count": 68,
+          "resegmented_group_count": 68,
+          "top": [
+            "semantic an alice us",
+            "semantic an al us us",
+            "sim an to can alice us",
+            "sim an tick analysis",
+            "sim an to canal us us"
+          ],
+          "top_score": 0.169785
+        }
+      ]
+    },
+    "h-dropping": {
+      "positive_recall_at_10": 0.0,
+      "recovered": [],
+      "mean_positive_groups": 3.75,
+      "mean_positive_resegmented_groups": 2.95,
+      "mean_negative_resegmented_groups": 6.2,
+      "negative_controls": [
+        {
+          "text": "the quick brown fox",
+          "group_count": 1,
+          "resegmented_group_count": 0,
+          "top": [
+            "the quick browne fox"
+          ],
+          "top_score": 0.168676
+        },
+        {
+          "text": "machine learning model",
+          "group_count": 13,
+          "resegmented_group_count": 13,
+          "top": [
+            "machine learn ing model",
+            "mm a sheen learning model",
+            "machine learning ma dull",
+            "machine learning mm ah dull",
+            "machine learn ing ma dull"
+          ],
+          "top_score": 0.161519
+        },
+        {
+          "text": "constant velocity",
+          "group_count": 1,
+          "resegmented_group_count": 1,
+          "top": [
+            "con stunt velocity"
+          ],
+          "top_score": 0.155604
+        },
+        {
+          "text": "purple keyboard",
+          "group_count": 3,
+          "resegmented_group_count": 3,
+          "top": [
+            "purple key board",
+            "per puhl key board",
+            "per puhl keyboard"
+          ],
+          "top_score": 0.177402
+        },
+        {
+          "text": "semantic analysis",
+          "group_count": 14,
+          "resegmented_group_count": 14,
+          "top": [
+            "semantic an alice us",
+            "semantic an al us us",
+            "sim an to can alice us",
+            "sim an tick analysis",
+            "sim an to canal us us"
+          ],
+          "top_score": 0.169785
+        }
+      ]
+    },
+    "h-insertion-equivalence": {
+      "positive_recall_at_10": 0.0,
+      "recovered": [],
+      "mean_positive_groups": 5.95,
+      "mean_positive_resegmented_groups": 5.15,
+      "mean_negative_resegmented_groups": 24.6,
+      "negative_controls": [
+        {
+          "text": "the quick brown fox",
+          "group_count": 1,
+          "resegmented_group_count": 0,
+          "top": [
+            "the quick browne fox"
+          ],
+          "top_score": 0.168676
+        },
+        {
+          "text": "machine learning model",
+          "group_count": 56,
+          "resegmented_group_count": 56,
+          "top": [
+            "machine learn ing model",
+            "mm a sheen learning model",
+            "machine learning ma dull",
+            "machine learning mm ah dull",
+            "machine learn ing ma dull"
+          ],
+          "top_score": 0.161519
+        },
+        {
+          "text": "constant velocity",
+          "group_count": 1,
+          "resegmented_group_count": 1,
+          "top": [
+            "con stunt velocity"
+          ],
+          "top_score": 0.155604
+        },
+        {
+          "text": "purple keyboard",
+          "group_count": 3,
+          "resegmented_group_count": 3,
+          "top": [
+            "purple key board",
+            "per puhl key board",
+            "per puhl keyboard"
+          ],
+          "top_score": 0.177402
+        },
+        {
+          "text": "semantic analysis",
+          "group_count": 63,
+          "resegmented_group_count": 63,
+          "top": [
+            "semantic an alice us",
+            "semantic an al us us",
+            "sim an to can alice us",
+            "sim an tick analysis",
+            "sim an to canal us us"
+          ],
+          "top_score": 0.169785
+        }
+      ]
+    },
+    "stop-deletion": {
+      "positive_recall_at_10": 0.05,
+      "recovered": [
+        {
+          "source": "cat chews",
+          "target": "catch ooze",
+          "rank": 1,
+          "processes": [
+            "affricate-seam"
+          ]
+        }
+      ],
+      "mean_positive_groups": 5.1,
+      "mean_positive_resegmented_groups": 4.3,
+      "mean_negative_resegmented_groups": 7.2,
+      "negative_controls": [
+        {
+          "text": "the quick brown fox",
+          "group_count": 3,
+          "resegmented_group_count": 2,
+          "top": [
+            "the wick brown fox",
+            "the quick brown foss",
+            "the quick browne fox"
+          ],
+          "top_score": 0.155771
+        },
+        {
+          "text": "machine learning model",
+          "group_count": 13,
+          "resegmented_group_count": 13,
+          "top": [
+            "machine learn ing model",
+            "mm a sheen learning model",
+            "machine learning ma dull",
+            "machine learning mm ah dull",
+            "machine learn ing ma dull"
+          ],
+          "top_score": 0.161519
+        },
+        {
+          "text": "constant velocity",
+          "group_count": 2,
+          "resegmented_group_count": 2,
+          "top": [
+            "con stunt velocity",
+            "con stun velocity"
+          ],
+          "top_score": 0.155604
+        },
+        {
+          "text": "purple keyboard",
+          "group_count": 5,
+          "resegmented_group_count": 5,
+          "top": [
+            "purple key board",
+            "purple key bore",
+            "per puhl key board",
+            "per puhl keyboard",
+            "per puhl key bore"
+          ],
+          "top_score": 0.177402
+        },
+        {
+          "text": "semantic analysis",
+          "group_count": 14,
+          "resegmented_group_count": 14,
+          "top": [
+            "semantic an alice us",
+            "semantic an al us us",
+            "sim an to can alice us",
+            "sim an tick analysis",
+            "sim an to canal us us"
+          ],
+          "top_score": 0.169785
+        }
+      ]
+    },
+    "voicing": {
+      "positive_recall_at_10": 0.1,
+      "recovered": [
+        {
+          "source": "bee feeder",
+          "target": "beef eater",
+          "rank": 9,
+          "processes": [
+            "flap"
+          ]
+        },
+        {
+          "source": "beef eater",
+          "target": "bee feeder",
+          "rank": 2,
+          "processes": [
+            "flap"
+          ]
+        }
+      ],
+      "mean_positive_groups": 5.7,
+      "mean_positive_resegmented_groups": 4.6,
+      "mean_negative_resegmented_groups": 17.4,
+      "negative_controls": [
+        {
+          "text": "the quick brown fox",
+          "group_count": 2,
+          "resegmented_group_count": 0,
+          "top": [
+            "the quick browne fox",
+            "the quick brown vox"
+          ],
+          "top_score": 0.168676
+        },
+        {
+          "text": "machine learning model",
+          "group_count": 31,
+          "resegmented_group_count": 30,
+          "top": [
+            "machine learn ing model",
+            "mm a sheen learning model",
+            "machine learning ma dull",
+            "machine learning mm ah dull",
+            "machine learn ing ma dull"
+          ],
+          "top_score": 0.161519
+        },
+        {
+          "text": "constant velocity",
+          "group_count": 1,
+          "resegmented_group_count": 1,
+          "top": [
+            "con stunt velocity"
+          ],
+          "top_score": 0.155604
+        },
+        {
+          "text": "purple keyboard",
+          "group_count": 13,
+          "resegmented_group_count": 13,
+          "top": [
+            "purple key board",
+            "per bulky board",
+            "per bulk e board",
+            "purple key poured",
+            "purple keep ord"
+          ],
+          "top_score": 0.177402
+        },
+        {
+          "text": "semantic analysis",
+          "group_count": 43,
+          "resegmented_group_count": 43,
+          "top": [
+            "semantic an alice us",
+            "semantic an alice is",
+            "semantic an al us us",
+            "sim an to can alice us",
+            "sim an tick analysis"
+          ],
+          "top_score": 0.169785
+        }
+      ]
+    },
+    "vowel-reduction": {
+      "positive_recall_at_10": 0.1,
+      "recovered": [
+        {
+          "source": "two lips",
+          "target": "tulips",
+          "rank": 2,
+          "processes": [
+            "vowel-quality"
+          ]
+        },
+        {
+          "source": "twenty sick swans",
+          "target": "twenty six ones",
+          "rank": 1,
+          "processes": [
+            "vowel-quality"
+          ]
+        }
+      ],
+      "mean_positive_groups": 5.95,
+      "mean_positive_resegmented_groups": 4.7,
+      "mean_negative_resegmented_groups": 26.4,
+      "negative_controls": [
+        {
+          "text": "the quick brown fox",
+          "group_count": 2,
+          "resegmented_group_count": 0,
+          "top": [
+            "the quick browne fox",
+            "the quick brown fucks"
+          ],
+          "top_score": 0.168676
+        },
+        {
+          "text": "machine learning model",
+          "group_count": 48,
+          "resegmented_group_count": 47,
+          "top": [
+            "machine learn ing model",
+            "mm a sheen learning model",
+            "machine learning ma dull",
+            "machine learning mm a dull",
+            "machine learning mm ah dull"
+          ],
+          "top_score": 0.161519
+        },
+        {
+          "text": "constant velocity",
+          "group_count": 2,
+          "resegmented_group_count": 2,
+          "top": [
+            "can stunt velocity",
+            "con stunt velocity"
+          ],
+          "top_score": 0.159818
+        },
+        {
+          "text": "purple keyboard",
+          "group_count": 5,
+          "resegmented_group_count": 5,
+          "top": [
+            "purple key board",
+            "per puhl key board",
+            "pup ul key board",
+            "per puhl keyboard",
+            "pup ul keyboard"
+          ],
+          "top_score": 0.177402
+        },
+        {
+          "text": "semantic analysis",
+          "group_count": 78,
+          "resegmented_group_count": 78,
+          "top": [
+            "semantic an alice us",
+            "semantic an al us us",
+            "some an tick analysis",
+            "sim an to can alice us",
+            "sim an tick analysis"
+          ],
+          "top_score": 0.169785
+        }
+      ]
+    },
+    "vowel-unreduction-equivalence": {
+      "positive_recall_at_10": 0.05,
+      "recovered": [
+        {
+          "source": "tulips",
+          "target": "two lips",
+          "rank": 1,
+          "processes": [
+            "vowel-quality"
+          ]
+        }
+      ],
+      "mean_positive_groups": 4.8,
+      "mean_positive_resegmented_groups": 3.75,
+      "mean_negative_resegmented_groups": 69,
+      "negative_controls": [
+        {
+          "text": "the quick brown fox",
+          "group_count": 1,
+          "resegmented_group_count": 0,
+          "top": [
+            "the quick browne fox"
+          ],
+          "top_score": 0.168676
+        },
+        {
+          "text": "machine learning model",
+          "group_count": 72,
+          "resegmented_group_count": 72,
+          "top": [
+            "machine learn ing model",
+            "mm a sheen learning model",
+            "machine learning ma dull",
+            "machine learning ma del",
+            "machine learning mm ah dull"
+          ],
+          "top_score": 0.161519
+        },
+        {
+          "text": "constant velocity",
+          "group_count": 60,
+          "resegmented_group_count": 60,
+          "top": [
+            "con stunt velocity",
+            "constant val os a t",
+            "constant ville os a t",
+            "con stint velocity",
+            "constant val asa t"
+          ],
+          "top_score": 0.155604
+        },
+        {
+          "text": "purple keyboard",
+          "group_count": 11,
+          "resegmented_group_count": 11,
+          "top": [
+            "purple key board",
+            "per pill keyboard",
+            "per pal keyboard",
+            "per pill key board",
+            "per pal key board"
+          ],
+          "top_score": 0.177402
+        },
+        {
+          "text": "semantic analysis",
+          "group_count": 202,
+          "resegmented_group_count": 202,
+          "top": [
+            "semantic an alice us",
+            "semantic an al us us",
+            "sim an to can alice us",
+            "sim an tick analysis",
+            "semantic in alice us"
+          ],
+          "top_score": 0.169785
+        }
+      ]
+    },
+    "yod-coalescence": {
+      "positive_recall_at_10": 0.0,
+      "recovered": [],
+      "mean_positive_groups": 3.2,
+      "mean_positive_resegmented_groups": 2.4,
+      "mean_negative_resegmented_groups": 6.2,
+      "negative_controls": [
+        {
+          "text": "the quick brown fox",
+          "group_count": 1,
+          "resegmented_group_count": 0,
+          "top": [
+            "the quick browne fox"
+          ],
+          "top_score": 0.168676
+        },
+        {
+          "text": "machine learning model",
+          "group_count": 13,
+          "resegmented_group_count": 13,
+          "top": [
+            "machine learn ing model",
+            "mm a sheen learning model",
+            "machine learning ma dull",
+            "machine learning mm ah dull",
+            "machine learn ing ma dull"
+          ],
+          "top_score": 0.161519
+        },
+        {
+          "text": "constant velocity",
+          "group_count": 1,
+          "resegmented_group_count": 1,
+          "top": [
+            "con stunt velocity"
+          ],
+          "top_score": 0.155604
+        },
+        {
+          "text": "purple keyboard",
+          "group_count": 3,
+          "resegmented_group_count": 3,
+          "top": [
+            "purple key board",
+            "per puhl key board",
+            "per puhl keyboard"
+          ],
+          "top_score": 0.177402
+        },
+        {
+          "text": "semantic analysis",
+          "group_count": 14,
+          "resegmented_group_count": 14,
+          "top": [
+            "semantic an alice us",
+            "semantic an al us us",
+            "sim an to can alice us",
+            "sim an tick analysis",
+            "sim an to canal us us"
+          ],
+          "top_score": 0.169785
+        }
+      ]
+    }
+  },
+  "all_rules": {
+    "positive_recall_at_10": 0.45,
+    "mean_positive_groups": 67.45,
+    "mean_negative_resegmented_groups": 297,
+    "negative_controls": [
+      {
+        "group_count": 11,
+        "resegmented_group_count": 4,
+        "top": [
+          "the wick brown fox",
+          "the quick brown foss",
+          "the quick brown fuss",
+          "the wick brown fucks",
+          "the quick browne fox"
+        ],
+        "top_score": 0.155771
+      },
+      {
+        "group_count": 638,
+        "resegmented_group_count": 634,
+        "top": [
+          "machine learn ing model",
+          "mm a sheen learning model",
+          "machine learning ma dull",
+          "mm machine learning model",
+          "machine learning mm model"
+        ],
+        "top_score": 0.161519
+      },
+      {
+        "group_count": 48,
+        "resegmented_group_count": 48,
+        "top": [
+          "can stunt velocity",
+          "con stunt velocity",
+          "can stint velocity",
+          "constant val os a t",
+          "can stun velocity"
+        ],
+        "top_score": 0.159818
+      },
+      {
+        "group_count": 71,
+        "resegmented_group_count": 70,
+        "top": [
+          "purple key board",
+          "per bulky board",
+          "per bulk e board",
+          "purple key poured",
+          "per bill keyboard"
+        ],
+        "top_score": 0.177402
+      },
+      {
+        "group_count": 730,
+        "resegmented_group_count": 729,
+        "top": [
+          "semantic an alice us",
+          "semantic an alice is",
+          "semantic an al us us",
+          "some an tick analysis",
+          "sim an to can alice us"
+        ],
+        "top_score": 0.169785
+      }
+    ]
+  },
+  "no_rules": {
+    "positive_recall_at_10": 0.0,
+    "mean_positive_groups": 3.1,
+    "mean_negative_resegmented_groups": 6.2,
+    "negative_controls": [
+      {
+        "group_count": 1,
+        "resegmented_group_count": 0,
+        "top": [
+          "the quick browne fox"
+        ],
+        "top_score": 0.168676
+      },
+      {
+        "group_count": 13,
+        "resegmented_group_count": 13,
+        "top": [
+          "machine learn ing model",
+          "mm a sheen learning model",
+          "machine learning ma dull",
+          "machine learning mm ah dull",
+          "machine learn ing ma dull"
+        ],
+        "top_score": 0.161519
+      },
+      {
+        "group_count": 1,
+        "resegmented_group_count": 1,
+        "top": [
+          "con stunt velocity"
+        ],
+        "top_score": 0.155604
+      },
+      {
+        "group_count": 3,
+        "resegmented_group_count": 3,
+        "top": [
+          "purple key board",
+          "per puhl key board",
+          "per puhl keyboard"
+        ],
+        "top_score": 0.177402
+      },
+      {
+        "group_count": 14,
+        "resegmented_group_count": 14,
+        "top": [
+          "semantic an alice us",
+          "semantic an al us us",
+          "sim an to can alice us",
+          "sim an tick analysis",
+          "sim an to canal us us"
+        ],
+        "top_score": 0.169785
+      }
+    ]
+  },
+  "seconds": 13.69008813900291
+}

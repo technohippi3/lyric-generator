@@ -1,0 +1,372 @@
+{
+  "metadata": {
+    "name": "62-pair rec.puzzles oronym evaluation lead",
+    "source": "https://artwaste.land/strata/where-one-word-ends/",
+    "upstream_origin": "rec.puzzles FAQ oronym entry as reproduced by the source page",
+    "license_status": "unverified; evaluation lead only, not redistributable core data",
+    "notes": "Pairs transcribed mechanically from the source page. The source page describes itself as machine-written, so labels are evaluation leads rather than peer-reviewed truth."
+  },
+  "pairs": [
+    {
+      "a": "a name",
+      "b": "an aim",
+      "category": "exact"
+    },
+    {
+      "a": "a nice man",
+      "b": "an ice man",
+      "category": "exact"
+    },
+    {
+      "a": "a notion",
+      "b": "an ocean",
+      "category": "exact"
+    },
+    {
+      "a": "append",
+      "b": "up end",
+      "category": "exact"
+    },
+    {
+      "a": "bang cat",
+      "b": "bank at",
+      "category": "exact"
+    },
+    {
+      "a": "be quiet",
+      "b": "beek wyatt",
+      "category": "exact",
+      "source_note": "outside_default_vocabulary"
+    },
+    {
+      "a": "bean ice",
+      "b": "be nice",
+      "category": "exact"
+    },
+    {
+      "a": "bee feeder",
+      "b": "beef eater",
+      "category": "connected",
+      "source_note": "flap",
+      "processes": [
+        "flap"
+      ]
+    },
+    {
+      "a": "beer drips",
+      "b": "beard rips",
+      "category": "exact"
+    },
+    {
+      "a": "buys ink",
+      "b": "buy zinc",
+      "category": "exact"
+    },
+    {
+      "a": "catch it",
+      "b": "cat shit",
+      "category": "connected",
+      "source_note": "affricate-seam",
+      "processes": [
+        "affricate-seam"
+      ]
+    },
+    {
+      "a": "catch ooze",
+      "b": "cat chews",
+      "category": "connected",
+      "source_note": "affricate-seam",
+      "processes": [
+        "affricate-seam"
+      ]
+    },
+    {
+      "a": "cato",
+      "b": "kay toe",
+      "category": "exact",
+      "source_note": "outside_default_vocabulary"
+    },
+    {
+      "a": "damn pegs",
+      "b": "damp eggs",
+      "category": "exact"
+    },
+    {
+      "a": "field red",
+      "b": "feel dread",
+      "category": "exact"
+    },
+    {
+      "a": "forced air",
+      "b": "four stair",
+      "category": "exact"
+    },
+    {
+      "a": "fork reeps",
+      "b": "four creeps",
+      "category": "missing",
+      "source_note": "missing_dictionary_entry"
+    },
+    {
+      "a": "form ate",
+      "b": "four mate",
+      "category": "exact"
+    },
+    {
+      "a": "freed annie",
+      "b": "free danny",
+      "category": "exact",
+      "source_note": "outside_default_vocabulary"
+    },
+    {
+      "a": "grade a",
+      "b": "gray day",
+      "category": "exact"
+    },
+    {
+      "a": "grasp rice",
+      "b": "grass price",
+      "category": "exact"
+    },
+    {
+      "a": "great ape",
+      "b": "grey tape",
+      "category": "exact",
+      "source_note": "outside_default_vocabulary"
+    },
+    {
+      "a": "her butter",
+      "b": "herb utter",
+      "category": "exact"
+    },
+    {
+      "a": "hiatus",
+      "b": "hy ate us",
+      "category": "exact",
+      "source_note": "outside_default_vocabulary"
+    },
+    {
+      "a": "homemaker",
+      "b": "hoe-maker",
+      "category": "connected",
+      "source_note": "degemination",
+      "processes": [
+        "degemination"
+      ]
+    },
+    {
+      "a": "i scream",
+      "b": "ice cream",
+      "category": "exact"
+    },
+    {
+      "a": "i stink",
+      "b": "iced ink",
+      "category": "exact"
+    },
+    {
+      "a": "it sprays",
+      "b": "it's praise",
+      "category": "exact",
+      "source_note": "outside_default_vocabulary"
+    },
+    {
+      "a": "it swings",
+      "b": "its wings",
+      "category": "exact"
+    },
+    {
+      "a": "keep sticking",
+      "b": "keeps ticking",
+      "category": "exact"
+    },
+    {
+      "a": "known ocean",
+      "b": "no notion",
+      "category": "exact"
+    },
+    {
+      "a": "lawn chair",
+      "b": "launch air",
+      "category": "exact"
+    },
+    {
+      "a": "may cough",
+      "b": "make off",
+      "category": "exact"
+    },
+    {
+      "a": "new deal",
+      "b": "nude eel",
+      "category": "exact"
+    },
+    {
+      "a": "new direction",
+      "b": "nude erection",
+      "category": "connected",
+      "source_note": "vowel-quality",
+      "processes": [
+        "vowel-quality"
+      ]
+    },
+    {
+      "a": "night rate",
+      "b": "nitrate",
+      "category": "exact"
+    },
+    {
+      "a": "pawn shop",
+      "b": "paunch op",
+      "category": "missing",
+      "source_note": "missing_dictionary_entry"
+    },
+    {
+      "a": "peace talks",
+      "b": "pea stalks",
+      "category": "exact"
+    },
+    {
+      "a": "pinch air",
+      "b": "pin chair",
+      "category": "exact"
+    },
+    {
+      "a": "play taught",
+      "b": "plate ought",
+      "category": "exact"
+    },
+    {
+      "a": "plum pie",
+      "b": "plump eye",
+      "category": "exact"
+    },
+    {
+      "a": "scar face",
+      "b": "scarf ace",
+      "category": "exact"
+    },
+    {
+      "a": "seal eyeing",
+      "b": "see lying",
+      "category": "exact"
+    },
+    {
+      "a": "see mabel",
+      "b": "seem able",
+      "category": "exact"
+    },
+    {
+      "a": "see the meat",
+      "b": "see them eat",
+      "category": "exact"
+    },
+    {
+      "a": "seize ooze",
+      "b": "see zoos",
+      "category": "exact"
+    },
+    {
+      "a": "sick squid",
+      "b": "six quid",
+      "category": "exact"
+    },
+    {
+      "a": "slide rule",
+      "b": "sly drool",
+      "category": "exact"
+    },
+    {
+      "a": "standards-based",
+      "b": "standard-spaced",
+      "category": "connected",
+      "source_note": "voicing",
+      "processes": [
+        "voicing"
+      ]
+    },
+    {
+      "a": "stay dill",
+      "b": "stayed ill",
+      "category": "exact"
+    },
+    {
+      "a": "that's tough",
+      "b": "that stuff",
+      "category": "exact"
+    },
+    {
+      "a": "the suns rays meet",
+      "b": "the sons raise meat",
+      "category": "exact"
+    },
+    {
+      "a": "thing call",
+      "b": "think all",
+      "category": "exact"
+    },
+    {
+      "a": "tour an",
+      "b": "two ran",
+      "category": "connected",
+      "source_note": "vowel-quality",
+      "processes": [
+        "vowel-quality"
+      ]
+    },
+    {
+      "a": "tulips",
+      "b": "two lips",
+      "category": "connected",
+      "source_note": "vowel-quality",
+      "processes": [
+        "vowel-quality"
+      ]
+    },
+    {
+      "a": "twenty six ones",
+      "b": "twenty sick swans",
+      "category": "connected",
+      "source_note": "vowel-quality",
+      "processes": [
+        "vowel-quality"
+      ]
+    },
+    {
+      "a": "we'll own",
+      "b": "we loan",
+      "category": "exact"
+    },
+    {
+      "a": "well done other",
+      "b": "weld another",
+      "category": "exact"
+    },
+    {
+      "a": "white shoes",
+      "b": "why choose",
+      "category": "connected",
+      "source_note": "affricate-seam",
+      "processes": [
+        "affricate-seam"
+      ]
+    },
+    {
+      "a": "yelp at",
+      "b": "yell pat",
+      "category": "exact"
+    },
+    {
+      "a": "your crimes",
+      "b": "york rhymes",
+      "category": "exact",
+      "source_note": "outside_default_vocabulary"
+    },
+    {
+      "a": "youth read",
+      "b": "you thread",
+      "category": "exact"
+    }
+  ],
+  "acceptable_alternates": {},
+  "negative_controls": []
+}

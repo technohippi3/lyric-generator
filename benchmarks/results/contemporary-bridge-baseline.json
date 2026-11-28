@@ -1,0 +1,162 @@
+{
+  "fixture": "benchmarks/fixtures/contemporary_bridge_seed.json",
+  "metadata": "provisional contemporary bridge seed fixture; gold answers written before engine inspection and intended for replacement or review by the operator",
+  "overall": {
+    "cases": 15,
+    "recall_at_10": 0.06666666666666667,
+    "recall_at_20": 0.13333333333333333,
+    "recall_at_50": 0.13333333333333333,
+    "mrr": 0.03777777777777778
+  },
+  "polysemy": {
+    "cases": 13,
+    "recall_at_10": 0.07692307692307693,
+    "recall_at_20": 0.15384615384615385,
+    "recall_at_50": 0.15384615384615385,
+    "mrr": 0.04358974358974359
+  },
+  "soundalike": {
+    "cases": 2,
+    "recall_at_10": 0.0,
+    "recall_at_20": 0.0,
+    "recall_at_50": 0.0,
+    "mrr": 0
+  },
+  "cases": [
+    {
+      "id": "religion-crypto-genesis",
+      "type": "polysemy",
+      "target": "genesis",
+      "rank": null,
+      "raw_bridge_count": 901,
+      "terms_a": 133,
+      "terms_b": 38
+    },
+    {
+      "id": "religion-crypto-fork",
+      "type": "polysemy",
+      "target": "fork",
+      "rank": null,
+      "raw_bridge_count": 900,
+      "terms_a": 114,
+      "terms_b": 40
+    },
+    {
+      "id": "religion-crypto-keys",
+      "type": "polysemy",
+      "target": "keys",
+      "rank": null,
+      "raw_bridge_count": 900,
+      "terms_a": 134,
+      "terms_b": 56
+    },
+    {
+      "id": "religion-crypto-redeem",
+      "type": "polysemy",
+      "target": "redeem",
+      "rank": null,
+      "raw_bridge_count": 908,
+      "terms_a": 185,
+      "terms_b": 168
+    },
+    {
+      "id": "religion-finance-prophet-profit",
+      "type": "soundalike",
+      "target": "profit",
+      "rank": null,
+      "raw_bridge_count": 900,
+      "terms_a": 130,
+      "terms_b": 148
+    },
+    {
+      "id": "cooking-crypto-steak-stake",
+      "type": "soundalike",
+      "target": "stake",
+      "rank": null,
+      "raw_bridge_count": 902,
+      "terms_a": 199,
+      "terms_b": 131
+    },
+    {
+      "id": "cooking-programming-hash",
+      "type": "polysemy",
+      "target": "hash",
+      "rank": null,
+      "raw_bridge_count": 902,
+      "terms_a": 135,
+      "terms_b": 78
+    },
+    {
+      "id": "cooking-programming-batch",
+      "type": "polysemy",
+      "target": "batch",
+      "rank": null,
+      "raw_bridge_count": 902,
+      "terms_a": 143,
+      "terms_b": 238
+    },
+    {
+      "id": "cooking-programming-server",
+      "type": "polysemy",
+      "target": "server",
+      "rank": 2,
+      "raw_bridge_count": 900,
+      "terms_a": 206,
+      "terms_b": 127
+    },
+    {
+      "id": "baseball-music-pitch",
+      "type": "polysemy",
+      "target": "pitch",
+      "rank": null,
+      "raw_bridge_count": 902,
+      "terms_a": 140,
+      "terms_b": 249
+    },
+    {
+      "id": "baseball-music-score",
+      "type": "polysemy",
+      "target": "score",
+      "rank": null,
+      "raw_bridge_count": 901,
+      "terms_a": 249,
+      "terms_b": 168
+    },
+    {
+      "id": "sailing-finance-anchor",
+      "type": "polysemy",
+      "target": "anchor",
+      "rank": null,
+      "raw_bridge_count": 902,
+      "terms_a": 160,
+      "terms_b": 195
+    },
+    {
+      "id": "poker-geometry-straight",
+      "type": "polysemy",
+      "target": "straight",
+      "rank": null,
+      "raw_bridge_count": 903,
+      "terms_a": 249,
+      "terms_b": 249
+    },
+    {
+      "id": "poker-geometry-flush",
+      "type": "polysemy",
+      "target": "flush",
+      "rank": null,
+      "raw_bridge_count": 901,
+      "terms_a": 250,
+      "terms_b": 250
+    },
+    {
+      "id": "law-printing-case",
+      "type": "polysemy",
+      "target": "case",
+      "rank": 15,
+      "raw_bridge_count": 900,
+      "terms_a": 248,
+      "terms_b": 120
+    }
+  ]
+}

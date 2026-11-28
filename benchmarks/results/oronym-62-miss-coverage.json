@@ -1,0 +1,153 @@
+[
+  {
+    "source": "bee feeder",
+    "target": "beef eater",
+    "transformation_coverage": true,
+    "examples": [
+      {
+        "source_stream": 0,
+        "operations": [
+          "flapping-voicing@4"
+        ],
+        "cost": 0.2,
+        "source_phonemes": [
+          "B",
+          "IY",
+          "F",
+          "IY",
+          "D",
+          "ER"
+        ],
+        "matched_target": [
+          "B",
+          "IY",
+          "F",
+          "IY",
+          "T",
+          "ER"
+        ]
+      }
+    ],
+    "target_stream_count": 1
+  },
+  {
+    "source": "catch ooze",
+    "target": "cat chews",
+    "transformation_coverage": false,
+    "examples": [],
+    "target_stream_count": 1
+  },
+  {
+    "source": "homemaker",
+    "target": "hoe-maker",
+    "transformation_coverage": true,
+    "examples": [
+      {
+        "source_stream": 0,
+        "operations": [
+          "degemination@2"
+        ],
+        "cost": 0.32,
+        "source_phonemes": [
+          "HH",
+          "OW",
+          "M",
+          "M",
+          "EY",
+          "K",
+          "ER"
+        ],
+        "matched_target": [
+          "HH",
+          "OW",
+          "M",
+          "EY",
+          "K",
+          "ER"
+        ]
+      }
+    ],
+    "target_stream_count": 1
+  },
+  {
+    "source": "hoe-maker",
+    "target": "homemaker",
+    "transformation_coverage": true,
+    "examples": [
+      {
+        "source_stream": 0,
+        "operations": [
+          "gemination-equivalence@2"
+        ],
+        "cost": 0.42,
+        "source_phonemes": [
+          "HH",
+          "OW",
+          "M",
+          "EY",
+          "K",
+          "ER"
+        ],
+        "matched_target": [
+          "HH",
+          "OW",
+          "M",
+          "M",
+          "EY",
+          "K",
+          "ER"
+        ]
+      }
+    ],
+    "target_stream_count": 1
+  },
+  {
+    "source": "new direction",
+    "target": "nude erection",
+    "transformation_coverage": false,
+    "examples": [],
+    "target_stream_count": 1
+  },
+  {
+    "source": "nude erection",
+    "target": "new direction",
+    "transformation_coverage": false,
+    "examples": [],
+    "target_stream_count": 4
+  },
+  {
+    "source": "standards-based",
+    "target": "standard-spaced",
+    "transformation_coverage": false,
+    "examples": [],
+    "target_stream_count": 1
+  },
+  {
+    "source": "standard-spaced",
+    "target": "standards-based",
+    "transformation_coverage": false,
+    "examples": [],
+    "target_stream_count": 1
+  },
+  {
+    "source": "tour an",
+    "target": "two ran",
+    "transformation_coverage": false,
+    "examples": [],
+    "target_stream_count": 1
+  },
+  {
+    "source": "two ran",
+    "target": "tour an",
+    "transformation_coverage": false,
+    "examples": [],
+    "target_stream_count": 2
+  },
+  {
+    "source": "twenty six ones",
+    "target": "twenty sick swans",
+    "transformation_coverage": false,
+    "examples": [],
+    "target_stream_count": 4
+  }
+]

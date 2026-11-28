@@ -1,0 +1,2400 @@
+{
+  "model": "distilgpt2",
+  "max_candidates_reranked": 50,
+  "base": {
+    "cases": 120,
+    "recall_at_10": 0.9083333333333333,
+    "mrr": 0.7986111111111112
+  },
+  "base_exact": {
+    "cases": 100,
+    "recall_at_10": 1.0,
+    "mrr": 0.9
+  },
+  "base_connected": {
+    "cases": 20,
+    "recall_at_10": 0.45,
+    "mrr": 0.2916666666666667
+  },
+  "weights": {
+    "0.5": {
+      "overall": {
+        "cases": 120,
+        "recall_at_10": 0.9083333333333333,
+        "mrr": 0.7442460317460318
+      },
+      "exact": {
+        "cases": 100,
+        "recall_at_10": 1.0,
+        "mrr": 0.8508333333333333
+      },
+      "connected": {
+        "cases": 20,
+        "recall_at_10": 0.45,
+        "mrr": 0.2113095238095238
+      }
+    },
+    "0.7": {
+      "overall": {
+        "cases": 120,
+        "recall_at_10": 0.8916666666666667,
+        "mrr": 0.7193981481481482
+      },
+      "exact": {
+        "cases": 100,
+        "recall_at_10": 1.0,
+        "mrr": 0.8328333333333333
+      },
+      "connected": {
+        "cases": 20,
+        "recall_at_10": 0.35,
+        "mrr": 0.15222222222222223
+      }
+    },
+    "1.0": {
+      "overall": {
+        "cases": 120,
+        "recall_at_10": 0.8666666666666667,
+        "mrr": 0.6911210317460318
+      },
+      "exact": {
+        "cases": 100,
+        "recall_at_10": 1.0,
+        "mrr": 0.8133333333333334
+      },
+      "connected": {
+        "cases": 20,
+        "recall_at_10": 0.2,
+        "mrr": 0.0800595238095238
+      }
+    }
+  },
+  "seconds": {
+    "search": 1.5944033060441143,
+    "rerank_all_weights": 141.21079970506253
+  },
+  "cases": [
+    {
+      "source": "a name",
+      "expected": "an aim",
+      "category": "exact",
+      "base_rank": 2,
+      "base_top": [
+        "an a mm",
+        "an aim",
+        "a ne mm",
+        "ayn a mm",
+        "ayn aim"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "an ame",
+        "a nay mm",
+        "an a mm",
+        "ay nay mm",
+        "ane a mm"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "an aim",
+      "expected": "a name",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "a name",
+        "an a mm",
+        "ann a mm",
+        "a ne mm",
+        "un aim"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "a name",
+        "a nay mm",
+        "an a mm",
+        "ann a mm",
+        "an ame"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "a nice man",
+      "expected": "an ice man",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "an ice man",
+        "an iceman",
+        "a nice mm ann",
+        "an ice mm ann",
+        "a niece mm ann"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "an ice man",
+        "an iceman",
+        "a nice mm anne",
+        "an ice mm anne",
+        "a niece mm anne"
+      ],
+      "lm_1_rank": 2
+    },
+    {
+      "source": "an ice man",
+      "expected": "a nice man",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "a nice man",
+        "an iceman",
+        "a nice mm ann",
+        "an ice mm ann",
+        "ann ice mm ann"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "a nice man",
+        "an iceman",
+        "a nice mm anne",
+        "an ice mm anne",
+        "ann iceman"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "a notion",
+      "expected": "an ocean",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "an ocean",
+        "a no shun",
+        "an oh shun",
+        "a no sh un",
+        "an oh sh un"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 2,
+      "lm_top": [
+        "a no shh un",
+        "an ocean",
+        "an oh shh un",
+        "ay no sh un",
+        "a no shun"
+      ],
+      "lm_1_rank": 3
+    },
+    {
+      "source": "an ocean",
+      "expected": "a notion",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "a notion",
+        "a no shun",
+        "an oh shun",
+        "a no sh un",
+        "an oh sh un"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 3,
+      "lm_top": [
+        "a no shh un",
+        "an oh shh un",
+        "a notion",
+        "ann o sh un",
+        "a no shun"
+      ],
+      "lm_1_rank": 3
+    },
+    {
+      "source": "append",
+      "expected": "up end",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "up end",
+        "a penned"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "up end",
+        "a penned"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "up end",
+      "expected": "append",
+      "category": "exact",
+      "base_rank": 2,
+      "base_top": [
+        "a penned",
+        "append",
+        "upp end"
+      ],
+      "lm_0.5_rank": 2,
+      "lm_0.7_rank": 2,
+      "lm_top": [
+        "a penned",
+        "append",
+        "upp end"
+      ],
+      "lm_1_rank": 2
+    },
+    {
+      "source": "bang cat",
+      "expected": "bank at",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "bank at",
+        "bang kat"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "banc at",
+        "bang kat"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "bank at",
+      "expected": "bang cat",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "bang cat",
+        "banc at"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "bang kat",
+        "banc at"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "be quiet",
+      "expected": "beek wyatt",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "beak wyatt",
+        "beak why utt",
+        "be kwai utt",
+        "b quiet"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "beek wyatt",
+        "b kwai utt",
+        "beak why utt",
+        "bea quiet"
+      ],
+      "lm_1_rank": 2
+    },
+    {
+      "source": "beek wyatt",
+      "expected": "be quiet",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "be quiet",
+        "beak why utt",
+        "be kwai utt",
+        "beak wyatt"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "be quiet",
+        "b kwai utt",
+        "beak why utt",
+        "beak wyatt"
+      ],
+      "lm_1_rank": 2
+    },
+    {
+      "source": "bean ice",
+      "expected": "be nice",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "be nice",
+        "bein ice"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "be nice",
+        "bein ice"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "be nice",
+      "expected": "bean ice",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "bean ice",
+        "b nice",
+        "be niece"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "bein ice",
+        "bea nice",
+        "b niece"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "bee feeder",
+      "expected": "beef eater",
+      "category": "connected",
+      "base_rank": 29,
+      "base_top": [
+        "be feed her",
+        "be feet her",
+        "be feed er",
+        "be fee der",
+        "be feet er"
+      ],
+      "lm_0.5_rank": 17,
+      "lm_0.7_rank": 20,
+      "lm_top": [
+        "beef eat a",
+        "beefy her",
+        "beef ee der",
+        "beef e dah",
+        "beef feeder"
+      ],
+      "lm_1_rank": 24
+    },
+    {
+      "source": "beef eater",
+      "expected": "bee feeder",
+      "category": "connected",
+      "base_rank": 3,
+      "base_top": [
+        "be feet her",
+        "be feet er",
+        "be feeder",
+        "be feed her",
+        "be feed er"
+      ],
+      "lm_0.5_rank": 7,
+      "lm_0.7_rank": 17,
+      "lm_top": [
+        "beefy to",
+        "beef eat a",
+        "beef ee to",
+        "beefy her",
+        "beef eat her"
+      ],
+      "lm_1_rank": 22
+    },
+    {
+      "source": "beer drips",
+      "expected": "beard rips",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "beard rips",
+        "beer dripps"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "beard rips",
+        "bere drips"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "beard rips",
+      "expected": "beer drips",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "beer drips",
+        "beaird rips"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "beer drips",
+        "beaird rips"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "buys ink",
+      "expected": "buy zinc",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "by zinc",
+        "buys inc"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "by zinc",
+        "buys inc"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "buy zinc",
+      "expected": "buys ink",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "buys inc",
+        "by zinc"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "buys inc",
+        "by zinc"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "catch it",
+      "expected": "cat shit",
+      "category": "connected",
+      "base_rank": 1,
+      "base_top": [
+        "cat shit",
+        "catch hit",
+        "cut shit",
+        "cat sh it",
+        "catch a"
+      ],
+      "lm_0.5_rank": 2,
+      "lm_0.7_rank": 9,
+      "lm_top": [
+        "hatchett",
+        "catch a",
+        "kach chit",
+        "kuch chit",
+        "ca chit"
+      ],
+      "lm_1_rank": 17
+    },
+    {
+      "source": "cat shit",
+      "expected": "catch it",
+      "category": "connected",
+      "base_rank": 1,
+      "base_top": [
+        "catch it",
+        "cash it",
+        "cat sh it",
+        "cut sh it",
+        "catch shit"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "catch it",
+        "kuch it",
+        "kach chit",
+        "kash it",
+        "ca chit"
+      ],
+      "lm_1_rank": 11
+    },
+    {
+      "source": "catch ooze",
+      "expected": "cat chews",
+      "category": "connected",
+      "base_rank": null,
+      "base_top": [
+        "cat use",
+        "cut use",
+        "catch whose",
+        "catch choose",
+        "cat shoes"
+      ],
+      "lm_0.5_rank": null,
+      "lm_0.7_rank": null,
+      "lm_top": [
+        "cat u.s",
+        "cut u.s",
+        "kuch who's",
+        "cat sh ooze",
+        "cat sh sh ooze"
+      ],
+      "lm_1_rank": null
+    },
+    {
+      "source": "cat chews",
+      "expected": "catch ooze",
+      "category": "connected",
+      "base_rank": 2,
+      "base_top": [
+        "ca choose",
+        "catch ooze",
+        "cat sh ooze",
+        "cat tyus",
+        "kuch ooze"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "catch ooohs",
+        "cat sh ooze",
+        "kutch ooze",
+        "ca chews",
+        "catt tyus"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "cato",
+      "expected": "kay toe",
+      "category": "exact",
+      "base_rank": 2,
+      "base_top": [
+        "kate oh",
+        "k toe",
+        "kato"
+      ],
+      "lm_0.5_rank": 2,
+      "lm_0.7_rank": 2,
+      "lm_top": [
+        "kate o",
+        "k toe",
+        "keto"
+      ],
+      "lm_1_rank": 2
+    },
+    {
+      "source": "kay toe",
+      "expected": "cato",
+      "category": "exact",
+      "base_rank": 2,
+      "base_top": [
+        "kate oh",
+        "cato",
+        "k toe"
+      ],
+      "lm_0.5_rank": 2,
+      "lm_0.7_rank": 2,
+      "lm_top": [
+        "kate o",
+        "keto",
+        "k toe"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "damn pegs",
+      "expected": "damp eggs",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "damp eggs",
+        "dam pegs"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "damp eggs",
+        "damn peggs"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "damp eggs",
+      "expected": "damn pegs",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "damn pegs"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "damn peggs"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "field red",
+      "expected": "feel dread",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "feel dread",
+        "field read"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "feel dredd",
+        "field reade"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "feel dread",
+      "expected": "field red",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "field read",
+        "feel dredd"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "field red",
+        "feel dredd"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "forced air",
+      "expected": "four stair",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "for stare",
+        "force tear",
+        "forced heir"
+      ],
+      "lm_0.5_rank": 2,
+      "lm_0.7_rank": 2,
+      "lm_top": [
+        "force terre",
+        "for stair",
+        "forced ere"
+      ],
+      "lm_1_rank": 2
+    },
+    {
+      "source": "four stair",
+      "expected": "forced air",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "forced air",
+        "force tear",
+        "for stare"
+      ],
+      "lm_0.5_rank": 2,
+      "lm_0.7_rank": 2,
+      "lm_top": [
+        "force terre",
+        "forced air",
+        "for stair"
+      ],
+      "lm_1_rank": 2
+    },
+    {
+      "source": "form ate",
+      "expected": "four mate",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "for mate",
+        "for mm eight",
+        "form eight"
+      ],
+      "lm_0.5_rank": 2,
+      "lm_0.7_rank": 2,
+      "lm_top": [
+        "for mm eight",
+        "for mate",
+        "form aydt"
+      ],
+      "lm_1_rank": 2
+    },
+    {
+      "source": "four mate",
+      "expected": "form ate",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "form eight",
+        "for mm eight",
+        "for mate"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "form aydt",
+        "for mm eight",
+        "for mate"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "freed annie",
+      "expected": "free danny",
+      "category": "exact",
+      "base_rank": 2,
+      "base_top": [
+        "fried an e",
+        "free danny",
+        "free dan e",
+        "fried annie"
+      ],
+      "lm_0.5_rank": 2,
+      "lm_0.7_rank": 3,
+      "lm_top": [
+        "freed an e",
+        "free dann e",
+        "free danny",
+        "fried annie"
+      ],
+      "lm_1_rank": 3
+    },
+    {
+      "source": "free danny",
+      "expected": "freed annie",
+      "category": "exact",
+      "base_rank": 3,
+      "base_top": [
+        "fried an e",
+        "free dan e",
+        "fried annie",
+        "free dannie"
+      ],
+      "lm_0.5_rank": 3,
+      "lm_0.7_rank": 3,
+      "lm_top": [
+        "freed an e",
+        "free dann e",
+        "freed annie",
+        "free dannie"
+      ],
+      "lm_1_rank": 3
+    },
+    {
+      "source": "grade a",
+      "expected": "gray day",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "grey day",
+        "grey du",
+        "grade uh",
+        "grade ay"
+      ],
+      "lm_0.5_rank": 2,
+      "lm_0.7_rank": 2,
+      "lm_top": [
+        "grey duh",
+        "grey day",
+        "grade a.",
+        "grade uhh"
+      ],
+      "lm_1_rank": 2
+    },
+    {
+      "source": "gray day",
+      "expected": "grade a",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "grade a",
+        "grey day"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "grade ae",
+        "grey day"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "grasp rice",
+      "expected": "grass price",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "grass price",
+        "grasp reiss"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "gras price",
+        "grasp reiss"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "grass price",
+      "expected": "grasp rice",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "grasp rice",
+        "gras price"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "grasp reiss",
+        "gras price"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "great ape",
+      "expected": "grey tape",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "grey tape",
+        "grate ape"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "grey tape",
+        "grate ape"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "grey tape",
+      "expected": "great ape",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "great ape",
+        "gray tape"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "great ape",
+        "gray tape"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "her butter",
+      "expected": "herb utter",
+      "category": "exact",
+      "base_rank": 3,
+      "base_top": [
+        "her but er",
+        "herb a ter",
+        "herb utter",
+        "herb utt er",
+        "hur butter"
+      ],
+      "lm_0.5_rank": 4,
+      "lm_0.7_rank": 4,
+      "lm_top": [
+        "herb a ter",
+        "herb utt er",
+        "her but are",
+        "herb utter",
+        "hur butter"
+      ],
+      "lm_1_rank": 4
+    },
+    {
+      "source": "herb utter",
+      "expected": "her butter",
+      "category": "exact",
+      "base_rank": 3,
+      "base_top": [
+        "are butter",
+        "are but er",
+        "her butter",
+        "her but er",
+        "herb a ter"
+      ],
+      "lm_0.5_rank": 6,
+      "lm_0.7_rank": 6,
+      "lm_top": [
+        "herb a ter",
+        "herb utt er",
+        "are but are",
+        "her but are",
+        "or butter"
+      ],
+      "lm_1_rank": 6
+    },
+    {
+      "source": "hiatus",
+      "expected": "hy ate us",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "high eight us"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "high eight us"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "hy ate us",
+      "expected": "hiatus",
+      "category": "exact",
+      "base_rank": 2,
+      "base_top": [
+        "high eight you s",
+        "hiatus",
+        "high eight us"
+      ],
+      "lm_0.5_rank": 2,
+      "lm_0.7_rank": 2,
+      "lm_top": [
+        "hi eight you s",
+        "hiatus",
+        "high eight us"
+      ],
+      "lm_1_rank": 2
+    },
+    {
+      "source": "homemaker",
+      "expected": "hoe-maker",
+      "category": "connected",
+      "base_rank": null,
+      "base_top": [
+        "home make her",
+        "home maker",
+        "home make er",
+        "home a kerr",
+        "home a ca"
+      ],
+      "lm_0.5_rank": null,
+      "lm_0.7_rank": null,
+      "lm_top": [
+        "home make a",
+        "ho make a",
+        "oehme make her",
+        "hoh make her",
+        "o mm a kerr"
+      ],
+      "lm_1_rank": null
+    },
+    {
+      "source": "hoe-maker",
+      "expected": "homemaker",
+      "category": "connected",
+      "base_rank": null,
+      "base_top": [
+        "home a kerr",
+        "home a ca",
+        "home a her",
+        "home acre",
+        "ho make her"
+      ],
+      "lm_0.5_rank": null,
+      "lm_0.7_rank": null,
+      "lm_top": [
+        "o make a",
+        "home make a",
+        "ho make a",
+        "home a gurr",
+        "o mm a ca"
+      ],
+      "lm_1_rank": null
+    },
+    {
+      "source": "i scream",
+      "expected": "ice cream",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "ice cream",
+        "ice cree mm",
+        "ice-cream",
+        "eye scream"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "ice-cream",
+        "ice creme",
+        "ice crea mm",
+        "eye scream"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "ice cream",
+      "expected": "i scream",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "i scream",
+        "ice cree mm",
+        "ice-cream",
+        "ice creme"
+      ],
+      "lm_0.5_rank": 2,
+      "lm_0.7_rank": 2,
+      "lm_top": [
+        "ice-cream",
+        "i scream",
+        "ice crea mm",
+        "ice creme"
+      ],
+      "lm_1_rank": 3
+    },
+    {
+      "source": "i stink",
+      "expected": "iced ink",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "iced inc",
+        "eye stink"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "iced inc.",
+        "eye stink"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "iced ink",
+      "expected": "i stink",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "i stink",
+        "iced inc"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "i stink",
+        "iced inc."
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "it sprays",
+      "expected": "it's praise",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "it's praise"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "it's prays"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "it's praise",
+      "expected": "it sprays",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "it sprays",
+        "its praise"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "it sprays",
+        "it's prays"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "it swings",
+      "expected": "its wings",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "it's wings"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "it's wings"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "its wings",
+      "expected": "it swings",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "it swings",
+        "it's wings"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "it swings",
+        "it's wings'"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "keep sticking",
+      "expected": "keeps ticking",
+      "category": "exact",
+      "base_rank": 3,
+      "base_top": [
+        "keeps to king",
+        "keep stick ing",
+        "keeps ticking",
+        "keeps tick ing"
+      ],
+      "lm_0.5_rank": 3,
+      "lm_0.7_rank": 3,
+      "lm_top": [
+        "keeps to qing",
+        "keeps tic ing",
+        "keeps ticking",
+        "keep stick ing"
+      ],
+      "lm_1_rank": 3
+    },
+    {
+      "source": "keeps ticking",
+      "expected": "keep sticking",
+      "category": "exact",
+      "base_rank": 2,
+      "base_top": [
+        "keeps to king",
+        "keep sticking",
+        "keep stick ing",
+        "keeps tick ing"
+      ],
+      "lm_0.5_rank": 3,
+      "lm_0.7_rank": 3,
+      "lm_top": [
+        "keeps to qing",
+        "keeps tic ing",
+        "keep sticking",
+        "keep stick ing"
+      ],
+      "lm_1_rank": 3
+    },
+    {
+      "source": "known ocean",
+      "expected": "no notion",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "no notion",
+        "no no shun",
+        "no no sh un",
+        "known oh shun",
+        "known oh sh un"
+      ],
+      "lm_0.5_rank": 2,
+      "lm_0.7_rank": 2,
+      "lm_top": [
+        "no no sh un",
+        "no notion",
+        "no no shun",
+        "known oh shh un",
+        "known oh shun"
+      ],
+      "lm_1_rank": 3
+    },
+    {
+      "source": "no notion",
+      "expected": "known ocean",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "known ocean",
+        "no no shun",
+        "no no sh un",
+        "known oh shun",
+        "known oh sh un"
+      ],
+      "lm_0.5_rank": 4,
+      "lm_0.7_rank": 4,
+      "lm_top": [
+        "no no sh un",
+        "no no shun",
+        "known oh shh un",
+        "known ocean",
+        "known oh shun"
+      ],
+      "lm_1_rank": 4
+    },
+    {
+      "source": "lawn chair",
+      "expected": "launch air",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "launch air",
+        "laun chair"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "launch air",
+        "laun chair"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "launch air",
+      "expected": "lawn chair",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "lawn chair",
+        "launch heir"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "lawn chair",
+        "launch ere"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "may cough",
+      "expected": "make off",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "make off",
+        "mm a cough",
+        "mm ache off",
+        "mm a koff",
+        "mae cough"
+      ],
+      "lm_0.5_rank": 3,
+      "lm_0.7_rank": 4,
+      "lm_top": [
+        "mm ae koff",
+        "mm ache off",
+        "mm ae cough",
+        "make off",
+        "mei koff"
+      ],
+      "lm_1_rank": 4
+    },
+    {
+      "source": "make off",
+      "expected": "may cough",
+      "category": "exact",
+      "base_rank": 2,
+      "base_top": [
+        "mm a cough",
+        "may cough",
+        "mm ache off"
+      ],
+      "lm_0.5_rank": 3,
+      "lm_0.7_rank": 3,
+      "lm_top": [
+        "mm a koff",
+        "mm ache off",
+        "mae cough"
+      ],
+      "lm_1_rank": 3
+    },
+    {
+      "source": "new deal",
+      "expected": "nude eel",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "nude eel",
+        "knew deal"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "nude eel",
+        "knew deal"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "nude eel",
+      "expected": "new deal",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "new deal"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "knew deal"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "new direction",
+      "expected": "nude erection",
+      "category": "connected",
+      "base_rank": null,
+      "base_top": [
+        "nude direction",
+        "nude are action",
+        "new d wreck shin",
+        "new der action",
+        "new t wreck shin"
+      ],
+      "lm_0.5_rank": null,
+      "lm_0.7_rank": null,
+      "lm_top": [
+        "nude or action",
+        "nude or ek shen",
+        "nude or ek shan",
+        "nude or a shun",
+        "nude are ek sinn"
+      ],
+      "lm_1_rank": null
+    },
+    {
+      "source": "nude erection",
+      "expected": "new direction",
+      "category": "connected",
+      "base_rank": null,
+      "base_top": [
+        "new to wreck shun",
+        "new dear action",
+        "new des russian",
+        "new to wreck shin",
+        "new to wreck sh un"
+      ],
+      "lm_0.5_rank": null,
+      "lm_0.7_rank": null,
+      "lm_top": [
+        "knew to wreck shan",
+        "knew to resch un",
+        "knew to wreck shen",
+        "knew des russian",
+        "knew to ruck shun"
+      ],
+      "lm_1_rank": null
+    },
+    {
+      "source": "night rate",
+      "expected": "nitrate",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "nitrate",
+        "nye trait",
+        "knight rate"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "nitrate",
+        "nigh trait",
+        "knight rate"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "nitrate",
+      "expected": "night rate",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "night rate",
+        "nye trait"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "knight rate",
+        "nigh trait"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "peace talks",
+      "expected": "pea stalks",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "p stalks",
+        "piece talks"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "pea stalks",
+        "pease talks"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "pea stalks",
+      "expected": "peace talks",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "piece talks",
+        "p stalks"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "peace talks",
+        "p stalks"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "pinch air",
+      "expected": "pin chair",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "pin chair",
+        "pinch heir"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "pinn chair",
+        "pinch ere"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "pin chair",
+      "expected": "pinch air",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "pinch air",
+        "pinn chair"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "pinch air",
+        "pinn chair"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "play taught",
+      "expected": "plate ought",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "plate ought",
+        "play taut"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "plait ought",
+        "play taut"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "plate ought",
+      "expected": "play taught",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "play taught",
+        "plate ot"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "play taut",
+        "plate aught"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "plum pie",
+      "expected": "plump eye",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "plump i",
+        "plum pi"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "plump i",
+        "plumb pie"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "plump eye",
+      "expected": "plum pie",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "plum pie",
+        "plump i"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "plumb pie",
+        "plump i"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "scar face",
+      "expected": "scarf ace",
+      "category": "exact",
+      "base_rank": 2,
+      "base_top": [
+        "scarface",
+        "scarf ace",
+        "skaar face"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "scarf ace",
+        "scarface",
+        "skaar face"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "scarf ace",
+      "expected": "scar face",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "scar face",
+        "scarface",
+        "scarff ace"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "skaar face",
+        "scarface",
+        "scharfe ace"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "seal eyeing",
+      "expected": "see lying",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "see lying",
+        "seal i ing",
+        "see lie ing"
+      ],
+      "lm_0.5_rank": 2,
+      "lm_0.7_rank": 2,
+      "lm_top": [
+        "seal i ng",
+        "c lying",
+        "c lie ing"
+      ],
+      "lm_1_rank": 3
+    },
+    {
+      "source": "see lying",
+      "expected": "seal eyeing",
+      "category": "exact",
+      "base_rank": 3,
+      "base_top": [
+        "seal i ing",
+        "see lie ing",
+        "seal eyeing",
+        "c lying"
+      ],
+      "lm_0.5_rank": 2,
+      "lm_0.7_rank": 2,
+      "lm_top": [
+        "seal i ng",
+        "seal eyeing",
+        "c lie ing",
+        "c lying"
+      ],
+      "lm_1_rank": 2
+    },
+    {
+      "source": "see mabel",
+      "expected": "seem able",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "seem able",
+        "see mm able",
+        "seem abe ul",
+        "see mm abe ul",
+        "see mabe ul"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "seem able",
+        "seem abe ul",
+        "c mm abe ul",
+        "c mm able",
+        "see mabe ul"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "seem able",
+      "expected": "see mabel",
+      "category": "exact",
+      "base_rank": 2,
+      "base_top": [
+        "see mm able",
+        "see mabel",
+        "seem abe ul",
+        "see mm abe ul",
+        "see mabe ul"
+      ],
+      "lm_0.5_rank": 2,
+      "lm_0.7_rank": 2,
+      "lm_top": [
+        "seem abe ul",
+        "see mabel",
+        "c mm abe ul",
+        "c mm able",
+        "see mabe ul"
+      ],
+      "lm_1_rank": 3
+    },
+    {
+      "source": "see the meat",
+      "expected": "see them eat",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "see them eat",
+        "see the mm eat",
+        "seethe a meet",
+        "seethe a mm eat",
+        "see the meet"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "see them eat",
+        "see the mm eat",
+        "seethe a meat",
+        "seethe a mm eat",
+        "see the meet"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "see them eat",
+      "expected": "see the meat",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "see the meet",
+        "see the mm eat",
+        "seethe a meet",
+        "seethe a mm eat",
+        "seethe m eat"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "see the meat",
+        "see the mm eat",
+        "seethe a meat",
+        "seethe a mm eat",
+        "seethe emme eat"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "seize ooze",
+      "expected": "see zoos",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "see zoos",
+        "sees ooze"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "see zoos",
+        "c's ooze"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "see zoos",
+      "expected": "seize ooze",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "sees ooze",
+        "c zoos"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "seize ooze",
+        "sea zoos"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "sick squid",
+      "expected": "six quid",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "six quid",
+        "sic squid"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "six quid",
+        "sic squid"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "six quid",
+      "expected": "sick squid",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "sick squid"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "sick squid"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "slide rule",
+      "expected": "sly drool",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "sly drool",
+        "slide reul"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "sly drool",
+        "slide reul"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "sly drool",
+      "expected": "slide rule",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "slide rule",
+        "sligh drool"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "slide rule",
+        "slye drool"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "standards-based",
+      "expected": "standard-spaced",
+      "category": "connected",
+      "base_rank": null,
+      "base_top": [
+        "standards based",
+        "standards base",
+        "standards paste",
+        "stan does based",
+        "stand herds based"
+      ],
+      "lm_0.5_rank": null,
+      "lm_0.7_rank": null,
+      "lm_top": [
+        "standards based",
+        "stunned ers based",
+        "stunned herds based",
+        "standards base",
+        "stann does based"
+      ],
+      "lm_1_rank": null
+    },
+    {
+      "source": "standard-spaced",
+      "expected": "standards-based",
+      "category": "connected",
+      "base_rank": null,
+      "base_top": [
+        "standard space",
+        "standard spaced",
+        "stand are spaced",
+        "stand a spaced",
+        "stand heard space"
+      ],
+      "lm_0.5_rank": null,
+      "lm_0.7_rank": null,
+      "lm_top": [
+        "stunned or spaced",
+        "stunned heard spaced",
+        "stann dud space",
+        "standard space",
+        "stand are spaced"
+      ],
+      "lm_1_rank": null
+    },
+    {
+      "source": "stay dill",
+      "expected": "stayed ill",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "stayed ill",
+        "stay dille"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "stayed ill",
+        "stay dille"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "stayed ill",
+      "expected": "stay dill",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "stay dill",
+        "stayed il"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "stay dill",
+        "staid ill"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "that's tough",
+      "expected": "that stuff",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "that stuff",
+        "that's tuff"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "that stuff",
+        "that's tuff"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "that stuff",
+      "expected": "that's tough",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "that's tough",
+        "that stough"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "that's tough",
+        "that stough"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "the suns rays meet",
+      "expected": "the sons raise meat",
+      "category": "exact",
+      "base_rank": 2,
+      "base_top": [
+        "the sons raise mm eat",
+        "the sons raise meet"
+      ],
+      "lm_0.5_rank": 2,
+      "lm_0.7_rank": 2,
+      "lm_top": [
+        "the son's raise mm eat",
+        "the son's raise meet"
+      ],
+      "lm_1_rank": 2
+    },
+    {
+      "source": "the sons raise meat",
+      "expected": "the suns rays meet",
+      "category": "exact",
+      "base_rank": 2,
+      "base_top": [
+        "the sons raise mm eat",
+        "the sons raise meet"
+      ],
+      "lm_0.5_rank": 2,
+      "lm_0.7_rank": 2,
+      "lm_top": [
+        "the son's raise mm eat",
+        "the son's raise meet"
+      ],
+      "lm_1_rank": 2
+    },
+    {
+      "source": "thing call",
+      "expected": "think all",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "think all",
+        "thing caul"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "think all",
+        "thing kall"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "think all",
+      "expected": "thing call",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "thing call",
+        "think aul"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "thing kall",
+        "think aul"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "tour an",
+      "expected": "two ran",
+      "category": "connected",
+      "base_rank": null,
+      "base_top": [
+        "to run",
+        "to ran",
+        "tour run",
+        "tour ran",
+        "turin"
+      ],
+      "lm_0.5_rank": null,
+      "lm_0.7_rank": null,
+      "lm_top": [
+        "to run",
+        "tour han",
+        "tour run",
+        "tour rihn",
+        "tour wren"
+      ],
+      "lm_1_rank": null
+    },
+    {
+      "source": "two ran",
+      "expected": "tour an",
+      "category": "connected",
+      "base_rank": null,
+      "base_top": [
+        "to ran",
+        "to run",
+        "who ran",
+        "to ren",
+        "to rhin"
+      ],
+      "lm_0.5_rank": null,
+      "lm_0.7_rank": null,
+      "lm_top": [
+        "to run",
+        "to rihn",
+        "to wren",
+        "who ran",
+        "to ran"
+      ],
+      "lm_1_rank": null
+    },
+    {
+      "source": "tulips",
+      "expected": "two lips",
+      "category": "connected",
+      "base_rank": 3,
+      "base_top": [
+        "to last",
+        "to less",
+        "to lips",
+        "tool us",
+        "to laps"
+      ],
+      "lm_0.5_rank": 6,
+      "lm_0.7_rank": 12,
+      "lm_top": [
+        "to lis",
+        "to last",
+        "to luz",
+        "to less",
+        "tuel us"
+      ],
+      "lm_1_rank": 16
+    },
+    {
+      "source": "two lips",
+      "expected": "tulips",
+      "category": "connected",
+      "base_rank": 6,
+      "base_top": [
+        "tool is",
+        "to liz",
+        "to lis",
+        "tool us",
+        "tool ups"
+      ],
+      "lm_0.5_rank": 3,
+      "lm_0.7_rank": 3,
+      "lm_top": [
+        "tulip's",
+        "to lis",
+        "tulips",
+        "tuel is",
+        "to liz"
+      ],
+      "lm_1_rank": 3
+    },
+    {
+      "source": "twenty six ones",
+      "expected": "twenty sick swans",
+      "category": "connected",
+      "base_rank": null,
+      "base_top": [
+        "when t six ones",
+        "when e six ones",
+        "went e six ones",
+        "one t six ones",
+        "one e six ones"
+      ],
+      "lm_0.5_rank": null,
+      "lm_0.7_rank": null,
+      "lm_top": [
+        "twenty sis one's",
+        "twenty sis wynns",
+        "twin t six one's",
+        "twin e six one's",
+        "one t six one's"
+      ],
+      "lm_1_rank": null
+    },
+    {
+      "source": "twenty sick swans",
+      "expected": "twenty six ones",
+      "category": "connected",
+      "base_rank": 1,
+      "base_top": [
+        "twenty six ones",
+        "twenty six once",
+        "when t six ones",
+        "twenty six swans",
+        "twenty six wins"
+      ],
+      "lm_0.5_rank": 2,
+      "lm_0.7_rank": 3,
+      "lm_top": [
+        "twenty six swans",
+        "wendt ee sic swans",
+        "twenty six one's",
+        "twenty sis one's",
+        "twin t sic swans"
+      ],
+      "lm_1_rank": 7
+    },
+    {
+      "source": "we'll own",
+      "expected": "we loan",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "we loan",
+        "will own",
+        "wheel own"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "wee loan",
+        "will own",
+        "we'll oanh"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "we loan",
+      "expected": "we'll own",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "we'll own",
+        "we lone"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "we'll own",
+        "wii loan"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "well done other",
+      "expected": "weld another",
+      "category": "exact",
+      "base_rank": 3,
+      "base_top": [
+        "weld an other",
+        "weldon other",
+        "weld another",
+        "weld a nother",
+        "well done a thur"
+      ],
+      "lm_0.5_rank": 4,
+      "lm_0.7_rank": 6,
+      "lm_top": [
+        "weld an other",
+        "weld an a thur",
+        "weld a nother",
+        "well dunn a thur",
+        "well duh nother"
+      ],
+      "lm_1_rank": 8
+    },
+    {
+      "source": "weld another",
+      "expected": "well done other",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "well done other",
+        "weld an other",
+        "weldon other",
+        "weld a nother",
+        "well done a thur"
+      ],
+      "lm_0.5_rank": 2,
+      "lm_0.7_rank": 5,
+      "lm_top": [
+        "weld an other",
+        "weld an a thur",
+        "weld a nother",
+        "well dunn a thur",
+        "well done other"
+      ],
+      "lm_1_rank": 8
+    },
+    {
+      "source": "white shoes",
+      "expected": "why choose",
+      "category": "connected",
+      "base_rank": 1,
+      "base_top": [
+        "why choose",
+        "white use",
+        "why shoes",
+        "white sh whose",
+        "white sh shoes"
+      ],
+      "lm_0.5_rank": 3,
+      "lm_0.7_rank": 6,
+      "lm_top": [
+        "white u.s",
+        "white sh ooze",
+        "why sh ooze",
+        "y sh sh ooze",
+        "white shh sh ooze"
+      ],
+      "lm_1_rank": 8
+    },
+    {
+      "source": "why choose",
+      "expected": "white shoes",
+      "category": "connected",
+      "base_rank": 2,
+      "base_top": [
+        "white use",
+        "white shoes",
+        "white yous",
+        "white sh choose",
+        "white sh whose"
+      ],
+      "lm_0.5_rank": 4,
+      "lm_0.7_rank": 10,
+      "lm_top": [
+        "white u.s",
+        "white sh ooze",
+        "why sh ooze",
+        "white shh sh ooze",
+        "wyche ooohs"
+      ],
+      "lm_1_rank": 11
+    },
+    {
+      "source": "yelp at",
+      "expected": "yell pat",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "yell pat"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "yell patt"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "yell pat",
+      "expected": "yelp at",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "yelp at",
+        "yelle pat"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "yelp at",
+        "yell patt"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "your crimes",
+      "expected": "york rhymes",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "york rhymes",
+        "you're crimes",
+        "yore crimes"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "york rhymes",
+        "you're crimes",
+        "yore crimes"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "york rhymes",
+      "expected": "your crimes",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "your crimes",
+        "york rimes"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "yore crimes",
+        "yorke rhymes"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "youth read",
+      "expected": "you thread",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "you thread",
+        "youth red",
+        "youth reed"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "hugh thread",
+        "youth reed",
+        "youth red"
+      ],
+      "lm_1_rank": 1
+    },
+    {
+      "source": "you thread",
+      "expected": "youth read",
+      "category": "exact",
+      "base_rank": 1,
+      "base_top": [
+        "youth read",
+        "u thread"
+      ],
+      "lm_0.5_rank": 1,
+      "lm_0.7_rank": 1,
+      "lm_top": [
+        "youth red",
+        "hugh thread"
+      ],
+      "lm_1_rank": 1
+    }
+  ]
+}

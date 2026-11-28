@@ -1,0 +1,6610 @@
+{
+  "fixture": {
+    "name": "62-pair rec.puzzles oronym evaluation lead",
+    "source": "https://artwaste.land/strata/where-one-word-ends/",
+    "upstream_origin": "rec.puzzles FAQ oronym entry as reproduced by the source page",
+    "license_status": "unverified; evaluation lead only, not redistributable core data",
+    "notes": "Pairs transcribed mechanically from the source page. The source page describes itself as machine-written, so labels are evaluation leads rather than peer-reviewed truth."
+  },
+  "ranking": {
+    "use_transitions": true,
+    "connected_transformations": true,
+    "frequency_backend": "optional-wordfreq",
+    "unigram_path": null,
+    "bigram_path": null,
+    "group_scoring": true,
+    "resegmentation_prioritized": true
+  },
+  "overall": {
+    "cases": 120,
+    "recall_at_10": 0.9083333333333333,
+    "mrr": 0.7986111111111112,
+    "mean_raw_candidate_count": 149.40833333333333,
+    "mean_group_count": 13.908333333333333,
+    "mean_resegmented_group_count": 12.375,
+    "mean_false_positive_resegmentations_at_10": 2.5,
+    "mean_latency_seconds": 0.016828474825039543,
+    "misses": [
+      {
+        "source": "bee feeder",
+        "expected": "beef eater",
+        "accepted": [
+          "beef eater"
+        ],
+        "top": [
+          "be feed her",
+          "be feet her",
+          "be feed er",
+          "be fee der",
+          "be feet er"
+        ]
+      },
+      {
+        "source": "catch ooze",
+        "expected": "cat chews",
+        "accepted": [
+          "cat chews"
+        ],
+        "top": [
+          "cat use",
+          "cut use",
+          "catch whose",
+          "catch choose",
+          "cat shoes"
+        ]
+      },
+      {
+        "source": "homemaker",
+        "expected": "hoe-maker",
+        "accepted": [
+          "hoe maker"
+        ],
+        "top": [
+          "home make her",
+          "home maker",
+          "home make er",
+          "home a kerr",
+          "home a ca"
+        ]
+      },
+      {
+        "source": "hoe-maker",
+        "expected": "homemaker",
+        "accepted": [
+          "homemaker"
+        ],
+        "top": [
+          "home a kerr",
+          "home a ca",
+          "home a her",
+          "home acre",
+          "ho make her"
+        ]
+      },
+      {
+        "source": "new direction",
+        "expected": "nude erection",
+        "accepted": [
+          "nude erection"
+        ],
+        "top": [
+          "nude direction",
+          "nude are action",
+          "new d wreck shin",
+          "new der action",
+          "new t wreck shin"
+        ]
+      },
+      {
+        "source": "nude erection",
+        "expected": "new direction",
+        "accepted": [
+          "new direction"
+        ],
+        "top": [
+          "new to wreck shun",
+          "new dear action",
+          "new des russian",
+          "new to wreck shin",
+          "new to wreck sh un"
+        ]
+      },
+      {
+        "source": "standards-based",
+        "expected": "standard-spaced",
+        "accepted": [
+          "standard spaced"
+        ],
+        "top": [
+          "standards based",
+          "standards base",
+          "standards paste",
+          "stan does based",
+          "stand herds based"
+        ]
+      },
+      {
+        "source": "standard-spaced",
+        "expected": "standards-based",
+        "accepted": [
+          "standards based"
+        ],
+        "top": [
+          "standard space",
+          "standard spaced",
+          "stand are spaced",
+          "stand a spaced",
+          "stand heard space"
+        ]
+      },
+      {
+        "source": "tour an",
+        "expected": "two ran",
+        "accepted": [
+          "two ran"
+        ],
+        "top": [
+          "to run",
+          "to ran",
+          "tour run",
+          "tour ran",
+          "turin"
+        ]
+      },
+      {
+        "source": "two ran",
+        "expected": "tour an",
+        "accepted": [
+          "tour an"
+        ],
+        "top": [
+          "to ran",
+          "to run",
+          "who ran",
+          "to ren",
+          "to rhin"
+        ]
+      },
+      {
+        "source": "twenty six ones",
+        "expected": "twenty sick swans",
+        "accepted": [
+          "twenty sick swans"
+        ],
+        "top": [
+          "when t six ones",
+          "when e six ones",
+          "went e six ones",
+          "one t six ones",
+          "one e six ones"
+        ]
+      }
+    ]
+  },
+  "coverage": {
+    "directional_cases": 124,
+    "scored_cases": 120,
+    "excluded_missing_or_uncovered_cases": 4,
+    "lexicon_coverable_rate": 0.967741935483871,
+    "excluded": [
+      {
+        "source": "fork reeps",
+        "expected": "four creeps",
+        "source_unknown": [
+          "reeps"
+        ],
+        "target_unknown": []
+      },
+      {
+        "source": "four creeps",
+        "expected": "fork reeps",
+        "source_unknown": [],
+        "target_unknown": [
+          "reeps"
+        ]
+      },
+      {
+        "source": "pawn shop",
+        "expected": "paunch op",
+        "source_unknown": [],
+        "target_unknown": [
+          "paunch"
+        ]
+      },
+      {
+        "source": "paunch op",
+        "expected": "pawn shop",
+        "source_unknown": [
+          "paunch"
+        ],
+        "target_unknown": []
+      }
+    ]
+  },
+  "exact": {
+    "cases": 100,
+    "recall_at_10": 1.0,
+    "mrr": 0.9,
+    "mean_raw_candidate_count": 26.33,
+    "mean_group_count": 3.2,
+    "mean_resegmented_group_count": 2.23,
+    "mean_false_positive_resegmentations_at_10": 1.24,
+    "mean_latency_seconds": 0.0016949453300185268,
+    "misses": []
+  },
+  "connected": {
+    "cases": 20,
+    "recall_at_10": 0.45,
+    "mrr": 0.2916666666666667,
+    "mean_raw_candidate_count": 764.8,
+    "mean_group_count": 67.45,
+    "mean_resegmented_group_count": 63.1,
+    "mean_false_positive_resegmentations_at_10": 8.8,
+    "mean_latency_seconds": 0.09249612230014463,
+    "misses": [
+      {
+        "source": "bee feeder",
+        "expected": "beef eater",
+        "accepted": [
+          "beef eater"
+        ],
+        "top": [
+          "be feed her",
+          "be feet her",
+          "be feed er",
+          "be fee der",
+          "be feet er"
+        ]
+      },
+      {
+        "source": "catch ooze",
+        "expected": "cat chews",
+        "accepted": [
+          "cat chews"
+        ],
+        "top": [
+          "cat use",
+          "cut use",
+          "catch whose",
+          "catch choose",
+          "cat shoes"
+        ]
+      },
+      {
+        "source": "homemaker",
+        "expected": "hoe-maker",
+        "accepted": [
+          "hoe maker"
+        ],
+        "top": [
+          "home make her",
+          "home maker",
+          "home make er",
+          "home a kerr",
+          "home a ca"
+        ]
+      },
+      {
+        "source": "hoe-maker",
+        "expected": "homemaker",
+        "accepted": [
+          "homemaker"
+        ],
+        "top": [
+          "home a kerr",
+          "home a ca",
+          "home a her",
+          "home acre",
+          "ho make her"
+        ]
+      },
+      {
+        "source": "new direction",
+        "expected": "nude erection",
+        "accepted": [
+          "nude erection"
+        ],
+        "top": [
+          "nude direction",
+          "nude are action",
+          "new d wreck shin",
+          "new der action",
+          "new t wreck shin"
+        ]
+      },
+      {
+        "source": "nude erection",
+        "expected": "new direction",
+        "accepted": [
+          "new direction"
+        ],
+        "top": [
+          "new to wreck shun",
+          "new dear action",
+          "new des russian",
+          "new to wreck shin",
+          "new to wreck sh un"
+        ]
+      },
+      {
+        "source": "standards-based",
+        "expected": "standard-spaced",
+        "accepted": [
+          "standard spaced"
+        ],
+        "top": [
+          "standards based",
+          "standards base",
+          "standards paste",
+          "stan does based",
+          "stand herds based"
+        ]
+      },
+      {
+        "source": "standard-spaced",
+        "expected": "standards-based",
+        "accepted": [
+          "standards based"
+        ],
+        "top": [
+          "standard space",
+          "standard spaced",
+          "stand are spaced",
+          "stand a spaced",
+          "stand heard space"
+        ]
+      },
+      {
+        "source": "tour an",
+        "expected": "two ran",
+        "accepted": [
+          "two ran"
+        ],
+        "top": [
+          "to run",
+          "to ran",
+          "tour run",
+          "tour ran",
+          "turin"
+        ]
+      },
+      {
+        "source": "two ran",
+        "expected": "tour an",
+        "accepted": [
+          "tour an"
+        ],
+        "top": [
+          "to ran",
+          "to run",
+          "who ran",
+          "to ren",
+          "to rhin"
+        ]
+      },
+      {
+        "source": "twenty six ones",
+        "expected": "twenty sick swans",
+        "accepted": [
+          "twenty sick swans"
+        ],
+        "top": [
+          "when t six ones",
+          "when e six ones",
+          "went e six ones",
+          "one t six ones",
+          "one e six ones"
+        ]
+      }
+    ]
+  },
+  "by_process": {
+    "affricate-seam": {
+      "cases": 6,
+      "recall_at_10": 0.8333333333333334,
+      "mrr": 0.6666666666666666,
+      "mean_raw_candidate_count": 391.1666666666667,
+      "mean_group_count": 28.166666666666668,
+      "mean_resegmented_group_count": 20.333333333333332,
+      "mean_false_positive_resegmentations_at_10": 8.333333333333334,
+      "mean_latency_seconds": 0.02073329666988381,
+      "misses": [
+        {
+          "source": "catch ooze",
+          "expected": "cat chews",
+          "accepted": [
+            "cat chews"
+          ],
+          "top": [
+            "cat use",
+            "cut use",
+            "catch whose",
+            "catch choose",
+            "cat shoes"
+          ]
+        }
+      ]
+    },
+    "degemination": {
+      "cases": 2,
+      "recall_at_10": 0.0,
+      "mrr": 0.0,
+      "mean_raw_candidate_count": 1298,
+      "mean_group_count": 154.5,
+      "mean_resegmented_group_count": 154.5,
+      "mean_false_positive_resegmentations_at_10": 10,
+      "mean_latency_seconds": 0.09318795750004938,
+      "misses": [
+        {
+          "source": "homemaker",
+          "expected": "hoe-maker",
+          "accepted": [
+            "hoe maker"
+          ],
+          "top": [
+            "home make her",
+            "home maker",
+            "home make er",
+            "home a kerr",
+            "home a ca"
+          ]
+        },
+        {
+          "source": "hoe-maker",
+          "expected": "homemaker",
+          "accepted": [
+            "homemaker"
+          ],
+          "top": [
+            "home a kerr",
+            "home a ca",
+            "home a her",
+            "home acre",
+            "ho make her"
+          ]
+        }
+      ]
+    },
+    "flap": {
+      "cases": 2,
+      "recall_at_10": 0.5,
+      "mrr": 0.16666666666666666,
+      "mean_raw_candidate_count": 747,
+      "mean_group_count": 76.5,
+      "mean_resegmented_group_count": 74,
+      "mean_false_positive_resegmentations_at_10": 9.5,
+      "mean_latency_seconds": 0.031745109998155385,
+      "misses": [
+        {
+          "source": "bee feeder",
+          "expected": "beef eater",
+          "accepted": [
+            "beef eater"
+          ],
+          "top": [
+            "be feed her",
+            "be feet her",
+            "be feed er",
+            "be fee der",
+            "be feet er"
+          ]
+        }
+      ]
+    },
+    "voicing": {
+      "cases": 2,
+      "recall_at_10": 0.0,
+      "mrr": 0.0,
+      "mean_raw_candidate_count": 82.5,
+      "mean_group_count": 25,
+      "mean_resegmented_group_count": 25,
+      "mean_false_positive_resegmentations_at_10": 10,
+      "mean_latency_seconds": 0.012115632998757064,
+      "misses": [
+        {
+          "source": "standards-based",
+          "expected": "standard-spaced",
+          "accepted": [
+            "standard spaced"
+          ],
+          "top": [
+            "standards based",
+            "standards base",
+            "standards paste",
+            "stan does based",
+            "stand herds based"
+          ]
+        },
+        {
+          "source": "standard-spaced",
+          "expected": "standards-based",
+          "accepted": [
+            "standards based"
+          ],
+          "top": [
+            "standard space",
+            "standard spaced",
+            "stand are spaced",
+            "stand a spaced",
+            "stand heard space"
+          ]
+        }
+      ]
+    },
+    "vowel-quality": {
+      "cases": 8,
+      "recall_at_10": 0.375,
+      "mrr": 0.1875,
+      "mean_raw_candidate_count": 1086.75,
+      "mean_group_count": 83.5,
+      "mean_resegmented_group_count": 79.125,
+      "mean_false_positive_resegmentations_at_10": 8.375,
+      "mean_latency_seconds": 0.18142815812370827,
+      "misses": [
+        {
+          "source": "new direction",
+          "expected": "nude erection",
+          "accepted": [
+            "nude erection"
+          ],
+          "top": [
+            "nude direction",
+            "nude are action",
+            "new d wreck shin",
+            "new der action",
+            "new t wreck shin"
+          ]
+        },
+        {
+          "source": "nude erection",
+          "expected": "new direction",
+          "accepted": [
+            "new direction"
+          ],
+          "top": [
+            "new to wreck shun",
+            "new dear action",
+            "new des russian",
+            "new to wreck shin",
+            "new to wreck sh un"
+          ]
+        },
+        {
+          "source": "tour an",
+          "expected": "two ran",
+          "accepted": [
+            "two ran"
+          ],
+          "top": [
+            "to run",
+            "to ran",
+            "tour run",
+            "tour ran",
+            "turin"
+          ]
+        },
+        {
+          "source": "two ran",
+          "expected": "tour an",
+          "accepted": [
+            "tour an"
+          ],
+          "top": [
+            "to ran",
+            "to run",
+            "who ran",
+            "to ren",
+            "to rhin"
+          ]
+        },
+        {
+          "source": "twenty six ones",
+          "expected": "twenty sick swans",
+          "accepted": [
+            "twenty sick swans"
+          ],
+          "top": [
+            "when t six ones",
+            "when e six ones",
+            "went e six ones",
+            "one t six ones",
+            "one e six ones"
+          ]
+        }
+      ]
+    }
+  },
+  "negative_controls": [],
+  "cases": [
+    {
+      "pair_index": 0,
+      "direction": "forward",
+      "category": "exact",
+      "source": "a name",
+      "expected": "an aim",
+      "accepted": [
+        "an aim"
+      ],
+      "rank": 2,
+      "reciprocal_rank": 0.5,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 82,
+      "group_count": 8,
+      "resegmented_group_count": 6,
+      "seam_preserving_group_count": 2,
+      "false_positive_resegmentations_at_10": 5,
+      "latency_seconds": 0.0031503989957855083,
+      "baseline_exact": {
+        "raw_candidate_count": 82,
+        "group_count": 8,
+        "resegmented_group_count": 6,
+        "latency_seconds": 0.0020395420069689862
+      },
+      "top_candidate": "an a mm",
+      "top_candidate_cost": 3.576419,
+      "top_candidate_score": 0.218511,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "an a mm",
+        "an aim",
+        "a ne mm",
+        "ayn a mm",
+        "ayn aim"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "an a mm",
+        "a ne mm",
+        "ayn a mm",
+        "ayn aim",
+        "ay ne mm"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 0,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "an aim",
+      "expected": "a name",
+      "accepted": [
+        "a name"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 72,
+      "group_count": 6,
+      "resegmented_group_count": 4,
+      "seam_preserving_group_count": 2,
+      "false_positive_resegmentations_at_10": 3,
+      "latency_seconds": 0.0018433829973218963,
+      "baseline_exact": {
+        "raw_candidate_count": 72,
+        "group_count": 6,
+        "resegmented_group_count": 4,
+        "latency_seconds": 0.00179896000190638
+      },
+      "top_candidate": "a name",
+      "top_candidate_cost": 2.965127,
+      "top_candidate_score": 0.252199,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "a name",
+        "an a mm",
+        "ann a mm",
+        "a ne mm",
+        "un aim"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [
+        "an a mm",
+        "ann a mm",
+        "a ne mm"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 1,
+      "direction": "forward",
+      "category": "exact",
+      "source": "a nice man",
+      "expected": "an ice man",
+      "accepted": [
+        "an ice man"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 98,
+      "group_count": 7,
+      "resegmented_group_count": 5,
+      "seam_preserving_group_count": 2,
+      "false_positive_resegmentations_at_10": 4,
+      "latency_seconds": 0.006069012997613754,
+      "baseline_exact": {
+        "raw_candidate_count": 98,
+        "group_count": 7,
+        "resegmented_group_count": 5,
+        "latency_seconds": 0.005584522994467989
+      },
+      "top_candidate": "an ice man",
+      "top_candidate_cost": 3.944415,
+      "top_candidate_score": 0.202248,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "an ice man",
+        "an iceman",
+        "a nice mm ann",
+        "an ice mm ann",
+        "a niece mm ann"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "an iceman",
+        "a nice mm ann",
+        "an ice mm ann",
+        "a niece mm ann"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 1,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "an ice man",
+      "expected": "a nice man",
+      "accepted": [
+        "a nice man"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 98,
+      "group_count": 8,
+      "resegmented_group_count": 6,
+      "seam_preserving_group_count": 2,
+      "false_positive_resegmentations_at_10": 5,
+      "latency_seconds": 0.0037058930029161274,
+      "baseline_exact": {
+        "raw_candidate_count": 98,
+        "group_count": 8,
+        "resegmented_group_count": 6,
+        "latency_seconds": 0.003976781998062506
+      },
+      "top_candidate": "a nice man",
+      "top_candidate_cost": 3.62599,
+      "top_candidate_score": 0.21617,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "a nice man",
+        "an iceman",
+        "a nice mm ann",
+        "an ice mm ann",
+        "ann ice mm ann"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "an iceman",
+        "a nice mm ann",
+        "an ice mm ann",
+        "ann ice mm ann",
+        "ann iceman"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 2,
+      "direction": "forward",
+      "category": "exact",
+      "source": "a notion",
+      "expected": "an ocean",
+      "accepted": [
+        "an ocean"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 98,
+      "group_count": 11,
+      "resegmented_group_count": 9,
+      "seam_preserving_group_count": 2,
+      "false_positive_resegmentations_at_10": 8,
+      "latency_seconds": 0.013348450003832113,
+      "baseline_exact": {
+        "raw_candidate_count": 98,
+        "group_count": 11,
+        "resegmented_group_count": 9,
+        "latency_seconds": 0.014194880001014099
+      },
+      "top_candidate": "an ocean",
+      "top_candidate_cost": 3.707242,
+      "top_candidate_score": 0.212439,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "an ocean",
+        "a no shun",
+        "an oh shun",
+        "a no sh un",
+        "an oh sh un"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "a no shun",
+        "an oh shun",
+        "a no sh un",
+        "an oh sh un",
+        "ayn ocean"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 2,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "an ocean",
+      "expected": "a notion",
+      "accepted": [
+        "a notion"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 98,
+      "group_count": 9,
+      "resegmented_group_count": 7,
+      "seam_preserving_group_count": 2,
+      "false_positive_resegmentations_at_10": 6,
+      "latency_seconds": 0.01405466599680949,
+      "baseline_exact": {
+        "raw_candidate_count": 98,
+        "group_count": 9,
+        "resegmented_group_count": 7,
+        "latency_seconds": 0.014812781002547126
+      },
+      "top_candidate": "a notion",
+      "top_candidate_cost": 3.65297,
+      "top_candidate_score": 0.214916,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "a notion",
+        "a no shun",
+        "an oh shun",
+        "a no sh un",
+        "an oh sh un"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "a no shun",
+        "an oh shun",
+        "a no sh un",
+        "an oh sh un",
+        "ann oh shun"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 3,
+      "direction": "forward",
+      "category": "exact",
+      "source": "append",
+      "expected": "up end",
+      "accepted": [
+        "up end"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 7,
+      "group_count": 2,
+      "resegmented_group_count": 2,
+      "seam_preserving_group_count": 0,
+      "false_positive_resegmentations_at_10": 1,
+      "latency_seconds": 0.0004370320020825602,
+      "baseline_exact": {
+        "raw_candidate_count": 7,
+        "group_count": 2,
+        "resegmented_group_count": 2,
+        "latency_seconds": 0.0003548059976310469
+      },
+      "top_candidate": "up end",
+      "top_candidate_cost": 3.30438,
+      "top_candidate_score": 0.232322,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "up end",
+        "a penned"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "a penned"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 3,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "up end",
+      "expected": "append",
+      "accepted": [
+        "append"
+      ],
+      "rank": 2,
+      "reciprocal_rank": 0.5,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 7,
+      "group_count": 3,
+      "resegmented_group_count": 2,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 1,
+      "latency_seconds": 0.00035134000063408166,
+      "baseline_exact": {
+        "raw_candidate_count": 7,
+        "group_count": 3,
+        "resegmented_group_count": 2,
+        "latency_seconds": 0.0003467110000201501
+      },
+      "top_candidate": "a penned",
+      "top_candidate_cost": 4.039039,
+      "top_candidate_score": 0.198451,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "a penned",
+        "append",
+        "upp end"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [
+        "a penned"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 4,
+      "direction": "forward",
+      "category": "exact",
+      "source": "bang cat",
+      "expected": "bank at",
+      "accepted": [
+        "bank at"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 7,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.0003008249987033196,
+      "baseline_exact": {
+        "raw_candidate_count": 7,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0002649079979164526
+      },
+      "top_candidate": "bank at",
+      "top_candidate_cost": 3.27184,
+      "top_candidate_score": 0.234091,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "bank at",
+        "bang kat"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 4,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "bank at",
+      "expected": "bang cat",
+      "accepted": [
+        "bang cat"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 7,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.00025893600104609504,
+      "baseline_exact": {
+        "raw_candidate_count": 7,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0002620529994601384
+      },
+      "top_candidate": "bang cat",
+      "top_candidate_cost": 4.5097,
+      "top_candidate_score": 0.181498,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "bang cat",
+        "banc at"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 5,
+      "direction": "forward",
+      "category": "exact",
+      "source": "be quiet",
+      "expected": "beek wyatt",
+      "accepted": [
+        "beek wyatt"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 37,
+      "group_count": 4,
+      "resegmented_group_count": 3,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 2,
+      "latency_seconds": 0.001543530001072213,
+      "baseline_exact": {
+        "raw_candidate_count": 37,
+        "group_count": 4,
+        "resegmented_group_count": 3,
+        "latency_seconds": 0.0015829740004846826
+      },
+      "top_candidate": "beak wyatt",
+      "top_candidate_cost": 5.471955,
+      "top_candidate_score": 0.154513,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "beak wyatt",
+        "beak why utt",
+        "be kwai utt",
+        "b quiet"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [
+        "beak why utt",
+        "be kwai utt"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 5,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "beek wyatt",
+      "expected": "be quiet",
+      "accepted": [
+        "be quiet"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 37,
+      "group_count": 4,
+      "resegmented_group_count": 3,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 2,
+      "latency_seconds": 0.0014606240001739934,
+      "baseline_exact": {
+        "raw_candidate_count": 37,
+        "group_count": 4,
+        "resegmented_group_count": 3,
+        "latency_seconds": 0.001516870004707016
+      },
+      "top_candidate": "be quiet",
+      "top_candidate_cost": 3.634367,
+      "top_candidate_score": 0.215779,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "be quiet",
+        "beak why utt",
+        "be kwai utt",
+        "beak wyatt"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [
+        "beak why utt",
+        "be kwai utt"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 6,
+      "direction": "forward",
+      "category": "exact",
+      "source": "bean ice",
+      "expected": "be nice",
+      "accepted": [
+        "be nice"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 21,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.0009381429990753531,
+      "baseline_exact": {
+        "raw_candidate_count": 21,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0008333259975188412
+      },
+      "top_candidate": "be nice",
+      "top_candidate_cost": 3.293258,
+      "top_candidate_score": 0.232923,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "be nice",
+        "bein ice"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 6,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "be nice",
+      "expected": "bean ice",
+      "accepted": [
+        "bean ice"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 65,
+      "group_count": 3,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 2,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.0021137419971637428,
+      "baseline_exact": {
+        "raw_candidate_count": 65,
+        "group_count": 3,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0020073619962204248
+      },
+      "top_candidate": "bean ice",
+      "top_candidate_cost": 4.53054,
+      "top_candidate_score": 0.180814,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "bean ice",
+        "b nice",
+        "be niece"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 7,
+      "direction": "forward",
+      "category": "connected",
+      "source": "bee feeder",
+      "expected": "beef eater",
+      "accepted": [
+        "beef eater"
+      ],
+      "rank": null,
+      "reciprocal_rank": 0.0,
+      "found_at_10": false,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [
+        "flap"
+      ],
+      "raw_candidate_count": 799,
+      "group_count": 77,
+      "resegmented_group_count": 73,
+      "seam_preserving_group_count": 4,
+      "false_positive_resegmentations_at_10": 10,
+      "latency_seconds": 0.03276117399946088,
+      "baseline_exact": {
+        "raw_candidate_count": 49,
+        "group_count": 5,
+        "resegmented_group_count": 4,
+        "latency_seconds": 0.0023767649981891736
+      },
+      "top_candidate": "be feed her",
+      "top_candidate_cost": 4.306838,
+      "top_candidate_score": 0.188436,
+      "top_candidate_transformation_cost": 0.48,
+      "top_readings": [
+        "be feed her",
+        "be feet her",
+        "be feed er",
+        "be fee der",
+        "be feet er"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "be feed her",
+        "be feet her",
+        "be feed er",
+        "be fee der",
+        "be feet er"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 7,
+      "direction": "reverse",
+      "category": "connected",
+      "source": "beef eater",
+      "expected": "bee feeder",
+      "accepted": [
+        "bee feeder"
+      ],
+      "rank": 3,
+      "reciprocal_rank": 0.3333333333333333,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [
+        "flap"
+      ],
+      "raw_candidate_count": 695,
+      "group_count": 76,
+      "resegmented_group_count": 75,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 9,
+      "latency_seconds": 0.03072904599684989,
+      "baseline_exact": {
+        "raw_candidate_count": 49,
+        "group_count": 4,
+        "resegmented_group_count": 4,
+        "latency_seconds": 0.0018202689971076325
+      },
+      "top_candidate": "be feet her",
+      "top_candidate_cost": 4.209898,
+      "top_candidate_score": 0.191942,
+      "top_candidate_transformation_cost": 0.48,
+      "top_readings": [
+        "be feet her",
+        "be feet er",
+        "be feeder",
+        "be feed her",
+        "be feed er"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "be feet her",
+        "be feet er",
+        "be feed her",
+        "be feed er",
+        "be feet a"
+      ],
+      "matched_transformations": [
+        "flapping-voicing@4"
+      ]
+    },
+    {
+      "pair_index": 8,
+      "direction": "forward",
+      "category": "exact",
+      "source": "beer drips",
+      "expected": "beard rips",
+      "accepted": [
+        "beard rips"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 7,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.0004432220011949539,
+      "baseline_exact": {
+        "raw_candidate_count": 7,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0003664579999167472
+      },
+      "top_candidate": "beard rips",
+      "top_candidate_cost": 5.325288,
+      "top_candidate_score": 0.158096,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "beard rips",
+        "beer dripps"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 8,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "beard rips",
+      "expected": "beer drips",
+      "accepted": [
+        "beer drips"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 7,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.00036297200131230056,
+      "baseline_exact": {
+        "raw_candidate_count": 7,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.00034992799919564277
+      },
+      "top_candidate": "beer drips",
+      "top_candidate_cost": 5.297438,
+      "top_candidate_score": 0.158795,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "beer drips",
+        "beaird rips"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 9,
+      "direction": "forward",
+      "category": "exact",
+      "source": "buys ink",
+      "expected": "buy zinc",
+      "accepted": [
+        "buy zinc"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 31,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.0009096189969568513,
+      "baseline_exact": {
+        "raw_candidate_count": 31,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0009024660030263476
+      },
+      "top_candidate": "by zinc",
+      "top_candidate_cost": 4.181294,
+      "top_candidate_score": 0.193002,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "by zinc",
+        "buys inc"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 9,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "buy zinc",
+      "expected": "buys ink",
+      "accepted": [
+        "buys ink"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 31,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.0009010130015667528,
+      "baseline_exact": {
+        "raw_candidate_count": 31,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0008892409969121218
+      },
+      "top_candidate": "buys inc",
+      "top_candidate_cost": 4.659947,
+      "top_candidate_score": 0.17668,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "buys inc",
+        "by zinc"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 10,
+      "direction": "forward",
+      "category": "connected",
+      "source": "catch it",
+      "expected": "cat shit",
+      "accepted": [
+        "cat shit"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [
+        "affricate-seam"
+      ],
+      "raw_candidate_count": 186,
+      "group_count": 33,
+      "resegmented_group_count": 21,
+      "seam_preserving_group_count": 12,
+      "false_positive_resegmentations_at_10": 9,
+      "latency_seconds": 0.008993147006549407,
+      "baseline_exact": {
+        "raw_candidate_count": 2,
+        "group_count": 1,
+        "resegmented_group_count": 0,
+        "latency_seconds": 0.00022920000628801063
+      },
+      "top_candidate": "cat shit",
+      "top_candidate_cost": 4.301064,
+      "top_candidate_score": 0.188641,
+      "top_candidate_transformation_cost": 0.3,
+      "top_readings": [
+        "cat shit",
+        "catch hit",
+        "cut shit",
+        "cat sh it",
+        "catch a"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "catch hit",
+        "cut shit",
+        "cat sh it",
+        "catch a",
+        "cut sh it"
+      ],
+      "matched_transformations": [
+        "affricate-seam-expansion@2"
+      ]
+    },
+    {
+      "pair_index": 10,
+      "direction": "reverse",
+      "category": "connected",
+      "source": "cat shit",
+      "expected": "catch it",
+      "accepted": [
+        "catch it"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [
+        "affricate-seam"
+      ],
+      "raw_candidate_count": 420,
+      "group_count": 51,
+      "resegmented_group_count": 41,
+      "seam_preserving_group_count": 10,
+      "false_positive_resegmentations_at_10": 9,
+      "latency_seconds": 0.016995432000840083,
+      "baseline_exact": {
+        "raw_candidate_count": 11,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.00048742500075604767
+      },
+      "top_candidate": "catch it",
+      "top_candidate_cost": 3.548337,
+      "top_candidate_score": 0.219861,
+      "top_candidate_transformation_cost": 0.3,
+      "top_readings": [
+        "catch it",
+        "cash it",
+        "cat sh it",
+        "cut sh it",
+        "catch shit"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "cash it",
+        "cat sh it",
+        "cut sh it",
+        "catch shit",
+        "catch hit"
+      ],
+      "matched_transformations": [
+        "affricate-seam-collapse@2"
+      ]
+    },
+    {
+      "pair_index": 11,
+      "direction": "forward",
+      "category": "connected",
+      "source": "catch ooze",
+      "expected": "cat chews",
+      "accepted": [
+        "cat chews"
+      ],
+      "rank": null,
+      "reciprocal_rank": 0.0,
+      "found_at_10": false,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [
+        "affricate-seam"
+      ],
+      "raw_candidate_count": 352,
+      "group_count": 27,
+      "resegmented_group_count": 21,
+      "seam_preserving_group_count": 6,
+      "false_positive_resegmentations_at_10": 10,
+      "latency_seconds": 0.016341483002179302,
+      "baseline_exact": {
+        "raw_candidate_count": 8,
+        "group_count": 1,
+        "resegmented_group_count": 0,
+        "latency_seconds": 0.0003563900027074851
+      },
+      "top_candidate": "cat use",
+      "top_candidate_cost": 4.122144,
+      "top_candidate_score": 0.195231,
+      "top_candidate_transformation_cost": 0.28,
+      "top_readings": [
+        "cat use",
+        "cut use",
+        "catch whose",
+        "catch choose",
+        "cat shoes"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "cat use",
+        "cut use",
+        "catch whose",
+        "catch choose",
+        "cat shoes"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 11,
+      "direction": "reverse",
+      "category": "connected",
+      "source": "cat chews",
+      "expected": "catch ooze",
+      "accepted": [
+        "catch ooze"
+      ],
+      "rank": 2,
+      "reciprocal_rank": 0.5,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [
+        "affricate-seam"
+      ],
+      "raw_candidate_count": 191,
+      "group_count": 16,
+      "resegmented_group_count": 5,
+      "seam_preserving_group_count": 11,
+      "false_positive_resegmentations_at_10": 4,
+      "latency_seconds": 0.00973545200395165,
+      "baseline_exact": {
+        "raw_candidate_count": 19,
+        "group_count": 1,
+        "resegmented_group_count": 0,
+        "latency_seconds": 0.0007578040022053756
+      },
+      "top_candidate": "ca choose",
+      "top_candidate_cost": 5.17658,
+      "top_candidate_score": 0.161902,
+      "top_candidate_transformation_cost": 0.86,
+      "top_readings": [
+        "ca choose",
+        "catch ooze",
+        "cat sh ooze",
+        "cat tyus",
+        "kuch ooze"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "ca choose",
+        "cat sh ooze",
+        "cat tyus",
+        "kuch ooze"
+      ],
+      "matched_transformations": [
+        "stop-deletion@2"
+      ]
+    },
+    {
+      "pair_index": 12,
+      "direction": "forward",
+      "category": "exact",
+      "source": "cato",
+      "expected": "kay toe",
+      "accepted": [
+        "kay toe"
+      ],
+      "rank": 2,
+      "reciprocal_rank": 0.5,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 49,
+      "group_count": 3,
+      "resegmented_group_count": 2,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 1,
+      "latency_seconds": 0.001266218998352997,
+      "baseline_exact": {
+        "raw_candidate_count": 49,
+        "group_count": 3,
+        "resegmented_group_count": 2,
+        "latency_seconds": 0.001102570997318253
+      },
+      "top_candidate": "kate oh",
+      "top_candidate_cost": 4.189218,
+      "top_candidate_score": 0.192707,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "kate oh",
+        "k toe",
+        "kato"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [
+        "kate oh"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 12,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "kay toe",
+      "expected": "cato",
+      "accepted": [
+        "cato"
+      ],
+      "rank": 2,
+      "reciprocal_rank": 0.5,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 49,
+      "group_count": 3,
+      "resegmented_group_count": 2,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 1,
+      "latency_seconds": 0.0011156459950143471,
+      "baseline_exact": {
+        "raw_candidate_count": 49,
+        "group_count": 3,
+        "resegmented_group_count": 2,
+        "latency_seconds": 0.0011916790026589297
+      },
+      "top_candidate": "kate oh",
+      "top_candidate_cost": 4.189218,
+      "top_candidate_score": 0.192707,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "kate oh",
+        "cato",
+        "k toe"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [
+        "kate oh"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 13,
+      "direction": "forward",
+      "category": "exact",
+      "source": "damn pegs",
+      "expected": "damp eggs",
+      "accepted": [
+        "damp eggs"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 10,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.00046597599430242553,
+      "baseline_exact": {
+        "raw_candidate_count": 10,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.00043810300121549517
+      },
+      "top_candidate": "damp eggs",
+      "top_candidate_cost": 4.905571,
+      "top_candidate_score": 0.169332,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "damp eggs",
+        "dam pegs"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 13,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "damp eggs",
+      "expected": "damn pegs",
+      "accepted": [
+        "damn pegs"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 10,
+      "group_count": 1,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 0,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.00042518899863353,
+      "baseline_exact": {
+        "raw_candidate_count": 10,
+        "group_count": 1,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.00041292599780717865
+      },
+      "top_candidate": "damn pegs",
+      "top_candidate_cost": 5.089402,
+      "top_candidate_score": 0.16422,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "damn pegs"
+      ],
+      "top_boundary_relations": [
+        "resegmented"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 14,
+      "direction": "forward",
+      "category": "exact",
+      "source": "field red",
+      "expected": "feel dread",
+      "accepted": [
+        "feel dread"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 19,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.0006080020029912703,
+      "baseline_exact": {
+        "raw_candidate_count": 19,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0005810520015074871
+      },
+      "top_candidate": "feel dread",
+      "top_candidate_cost": 4.555281,
+      "top_candidate_score": 0.180009,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "feel dread",
+        "field read"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 14,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "feel dread",
+      "expected": "field red",
+      "accepted": [
+        "field red"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 19,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.0005808410060126334,
+      "baseline_exact": {
+        "raw_candidate_count": 19,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0005965610034763813
+      },
+      "top_candidate": "field read",
+      "top_candidate_cost": 3.800635,
+      "top_candidate_score": 0.208306,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "field read",
+        "feel dredd"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 15,
+      "direction": "forward",
+      "category": "exact",
+      "source": "forced air",
+      "expected": "four stair",
+      "accepted": [
+        "four stair"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 39,
+      "group_count": 3,
+      "resegmented_group_count": 2,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 1,
+      "latency_seconds": 0.001124864000303205,
+      "baseline_exact": {
+        "raw_candidate_count": 39,
+        "group_count": 3,
+        "resegmented_group_count": 2,
+        "latency_seconds": 0.0011588970010052435
+      },
+      "top_candidate": "for stare",
+      "top_candidate_cost": 3.925569,
+      "top_candidate_score": 0.203022,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "for stare",
+        "force tear",
+        "forced heir"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [
+        "force tear"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 15,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "four stair",
+      "expected": "forced air",
+      "accepted": [
+        "forced air"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 39,
+      "group_count": 3,
+      "resegmented_group_count": 2,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 1,
+      "latency_seconds": 0.0010674059958546422,
+      "baseline_exact": {
+        "raw_candidate_count": 39,
+        "group_count": 3,
+        "resegmented_group_count": 2,
+        "latency_seconds": 0.001123220004956238
+      },
+      "top_candidate": "forced air",
+      "top_candidate_cost": 4.035392,
+      "top_candidate_score": 0.198594,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "forced air",
+        "force tear",
+        "for stare"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [
+        "force tear"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 16,
+      "direction": "forward",
+      "category": "missing",
+      "source": "fork reeps",
+      "expected": "four creeps",
+      "accepted": [
+        "four creeps"
+      ],
+      "rank": null,
+      "reciprocal_rank": 0.0,
+      "found_at_10": false,
+      "source_unknown_words": [
+        "reeps"
+      ],
+      "target_unknown_words": [],
+      "lexicon_coverable": false,
+      "processes": [],
+      "raw_candidate_count": 7,
+      "group_count": 3,
+      "resegmented_group_count": 3,
+      "seam_preserving_group_count": 0,
+      "false_positive_resegmentations_at_10": 3,
+      "latency_seconds": 0.0011755080049624667,
+      "baseline_exact": {
+        "raw_candidate_count": 1,
+        "group_count": 1,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.00016356699779862538
+      },
+      "top_candidate": "for",
+      "top_candidate_cost": 3.044179,
+      "top_candidate_score": 0.247269,
+      "top_candidate_transformation_cost": 0.48,
+      "top_readings": [
+        "for",
+        "fork",
+        "forgue"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "for",
+        "fork",
+        "forgue"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 16,
+      "direction": "reverse",
+      "category": "missing",
+      "source": "four creeps",
+      "expected": "fork reeps",
+      "accepted": [
+        "fork reeps"
+      ],
+      "rank": null,
+      "reciprocal_rank": 0.0,
+      "found_at_10": false,
+      "source_unknown_words": [],
+      "target_unknown_words": [
+        "reeps"
+      ],
+      "lexicon_coverable": false,
+      "processes": [],
+      "raw_candidate_count": 57,
+      "group_count": 13,
+      "resegmented_group_count": 10,
+      "seam_preserving_group_count": 3,
+      "false_positive_resegmentations_at_10": 10,
+      "latency_seconds": 0.006560085996170528,
+      "baseline_exact": {
+        "raw_candidate_count": 5,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0004078560014022514
+      },
+      "top_candidate": "for crease",
+      "top_candidate_cost": 4.694514,
+      "top_candidate_score": 0.175608,
+      "top_candidate_transformation_cost": 0.48,
+      "top_readings": [
+        "for crease",
+        "fork creeps",
+        "fork reese",
+        "for reaps",
+        "for crees"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "for crease",
+        "fork creeps",
+        "fork reese",
+        "for reaps",
+        "for crees"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 17,
+      "direction": "forward",
+      "category": "exact",
+      "source": "form ate",
+      "expected": "four mate",
+      "accepted": [
+        "four mate"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 22,
+      "group_count": 3,
+      "resegmented_group_count": 2,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 1,
+      "latency_seconds": 0.0009388030011905357,
+      "baseline_exact": {
+        "raw_candidate_count": 22,
+        "group_count": 3,
+        "resegmented_group_count": 2,
+        "latency_seconds": 0.0008646939968457446
+      },
+      "top_candidate": "for mate",
+      "top_candidate_cost": 3.617361,
+      "top_candidate_score": 0.216574,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "for mate",
+        "for mm eight",
+        "form eight"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [
+        "for mm eight"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 17,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "four mate",
+      "expected": "form ate",
+      "accepted": [
+        "form ate"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 22,
+      "group_count": 3,
+      "resegmented_group_count": 2,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 1,
+      "latency_seconds": 0.0008659070008434355,
+      "baseline_exact": {
+        "raw_candidate_count": 22,
+        "group_count": 3,
+        "resegmented_group_count": 2,
+        "latency_seconds": 0.000900100996659603
+      },
+      "top_candidate": "form eight",
+      "top_candidate_cost": 4.024951,
+      "top_candidate_score": 0.199007,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "form eight",
+        "for mm eight",
+        "for mate"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [
+        "for mm eight"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 18,
+      "direction": "forward",
+      "category": "exact",
+      "source": "freed annie",
+      "expected": "free danny",
+      "accepted": [
+        "free danny"
+      ],
+      "rank": 2,
+      "reciprocal_rank": 0.5,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 49,
+      "group_count": 4,
+      "resegmented_group_count": 3,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 2,
+      "latency_seconds": 0.002215652995801065,
+      "baseline_exact": {
+        "raw_candidate_count": 49,
+        "group_count": 4,
+        "resegmented_group_count": 3,
+        "latency_seconds": 0.002039362007053569
+      },
+      "top_candidate": "fried an e",
+      "top_candidate_cost": 4.266049,
+      "top_candidate_score": 0.189896,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "fried an e",
+        "free danny",
+        "free dan e",
+        "fried annie"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [
+        "fried an e",
+        "free dan e"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 18,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "free danny",
+      "expected": "freed annie",
+      "accepted": [
+        "freed annie"
+      ],
+      "rank": 3,
+      "reciprocal_rank": 0.3333333333333333,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 49,
+      "group_count": 4,
+      "resegmented_group_count": 3,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 2,
+      "latency_seconds": 0.00227172900486039,
+      "baseline_exact": {
+        "raw_candidate_count": 49,
+        "group_count": 4,
+        "resegmented_group_count": 3,
+        "latency_seconds": 0.002052226001978852
+      },
+      "top_candidate": "fried an e",
+      "top_candidate_cost": 4.266049,
+      "top_candidate_score": 0.189896,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "fried an e",
+        "free dan e",
+        "fried annie",
+        "free dannie"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [
+        "fried an e",
+        "free dan e"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 19,
+      "direction": "forward",
+      "category": "exact",
+      "source": "grade a",
+      "expected": "gray day",
+      "accepted": [
+        "gray day"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 29,
+      "group_count": 4,
+      "resegmented_group_count": 2,
+      "seam_preserving_group_count": 2,
+      "false_positive_resegmentations_at_10": 1,
+      "latency_seconds": 0.0008466909930575639,
+      "baseline_exact": {
+        "raw_candidate_count": 29,
+        "group_count": 4,
+        "resegmented_group_count": 2,
+        "latency_seconds": 0.0007927000042400323
+      },
+      "top_candidate": "grey day",
+      "top_candidate_cost": 3.886593,
+      "top_candidate_score": 0.204642,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "grey day",
+        "grey du",
+        "grade uh",
+        "grade ay"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "homophone_respelling",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [
+        "grey du"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 19,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "gray day",
+      "expected": "grade a",
+      "accepted": [
+        "grade a"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 18,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.0004742909950437024,
+      "baseline_exact": {
+        "raw_candidate_count": 18,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0004815950014744885
+      },
+      "top_candidate": "grade a",
+      "top_candidate_cost": 4.019745,
+      "top_candidate_score": 0.199213,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "grade a",
+        "grey day"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 20,
+      "direction": "forward",
+      "category": "exact",
+      "source": "grasp rice",
+      "expected": "grass price",
+      "accepted": [
+        "grass price"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 11,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.0004645119988708757,
+      "baseline_exact": {
+        "raw_candidate_count": 11,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0004383330015116371
+      },
+      "top_candidate": "grass price",
+      "top_candidate_cost": 4.270617,
+      "top_candidate_score": 0.189731,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "grass price",
+        "grasp reiss"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 20,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "grass price",
+      "expected": "grasp rice",
+      "accepted": [
+        "grasp rice"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 11,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.0004300279979361221,
+      "baseline_exact": {
+        "raw_candidate_count": 11,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.000429496998549439
+      },
+      "top_candidate": "grasp rice",
+      "top_candidate_cost": 4.750977,
+      "top_candidate_score": 0.173883,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "grasp rice",
+        "gras price"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 21,
+      "direction": "forward",
+      "category": "exact",
+      "source": "great ape",
+      "expected": "grey tape",
+      "accepted": [
+        "grey tape"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 4,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.00029449300200212747,
+      "baseline_exact": {
+        "raw_candidate_count": 4,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.00027835299988510087
+      },
+      "top_candidate": "grey tape",
+      "top_candidate_cost": 4.613772,
+      "top_candidate_score": 0.178133,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "grey tape",
+        "grate ape"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 21,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "grey tape",
+      "expected": "great ape",
+      "accepted": [
+        "great ape"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 4,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.00026624000020092353,
+      "baseline_exact": {
+        "raw_candidate_count": 4,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0002784530006465502
+      },
+      "top_candidate": "great ape",
+      "top_candidate_cost": 4.554024,
+      "top_candidate_score": 0.18005,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "great ape",
+        "gray tape"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 22,
+      "direction": "forward",
+      "category": "exact",
+      "source": "her butter",
+      "expected": "herb utter",
+      "accepted": [
+        "herb utter"
+      ],
+      "rank": 3,
+      "reciprocal_rank": 0.3333333333333333,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 35,
+      "group_count": 5,
+      "resegmented_group_count": 4,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 3,
+      "latency_seconds": 0.0010167299988097511,
+      "baseline_exact": {
+        "raw_candidate_count": 35,
+        "group_count": 5,
+        "resegmented_group_count": 4,
+        "latency_seconds": 0.0010050490018329583
+      },
+      "top_candidate": "her but er",
+      "top_candidate_cost": 3.978946,
+      "top_candidate_score": 0.200846,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "her but er",
+        "herb a ter",
+        "herb utter",
+        "herb utt er",
+        "hur butter"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [
+        "her but er",
+        "herb a ter",
+        "herb utt er"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 22,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "herb utter",
+      "expected": "her butter",
+      "accepted": [
+        "her butter"
+      ],
+      "rank": 3,
+      "reciprocal_rank": 0.3333333333333333,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 85,
+      "group_count": 6,
+      "resegmented_group_count": 6,
+      "seam_preserving_group_count": 0,
+      "false_positive_resegmentations_at_10": 5,
+      "latency_seconds": 0.0030579160011257045,
+      "baseline_exact": {
+        "raw_candidate_count": 85,
+        "group_count": 6,
+        "resegmented_group_count": 6,
+        "latency_seconds": 0.0030065890023251995
+      },
+      "top_candidate": "are butter",
+      "top_candidate_cost": 3.773406,
+      "top_candidate_score": 0.209494,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "are butter",
+        "are but er",
+        "her butter",
+        "her but er",
+        "herb a ter"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "are butter",
+        "are but er",
+        "her but er",
+        "herb a ter",
+        "herb utt er"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 23,
+      "direction": "forward",
+      "category": "exact",
+      "source": "hiatus",
+      "expected": "hy ate us",
+      "accepted": [
+        "hy ate us"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 18,
+      "group_count": 1,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 0,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.0010000390029745176,
+      "baseline_exact": {
+        "raw_candidate_count": 18,
+        "group_count": 1,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0009703429968794808
+      },
+      "top_candidate": "high eight us",
+      "top_candidate_cost": 4.073118,
+      "top_candidate_score": 0.197117,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "high eight us"
+      ],
+      "top_boundary_relations": [
+        "resegmented"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 23,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "hy ate us",
+      "expected": "hiatus",
+      "accepted": [
+        "hiatus"
+      ],
+      "rank": 2,
+      "reciprocal_rank": 0.5,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 68,
+      "group_count": 3,
+      "resegmented_group_count": 2,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 1,
+      "latency_seconds": 0.013179262001358438,
+      "baseline_exact": {
+        "raw_candidate_count": 68,
+        "group_count": 3,
+        "resegmented_group_count": 2,
+        "latency_seconds": 0.012387916001898702
+      },
+      "top_candidate": "high eight you s",
+      "top_candidate_cost": 4.234494,
+      "top_candidate_score": 0.19104,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "high eight you s",
+        "hiatus",
+        "high eight us"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [
+        "high eight you s"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 24,
+      "direction": "forward",
+      "category": "connected",
+      "source": "homemaker",
+      "expected": "hoe-maker",
+      "accepted": [
+        "hoe maker"
+      ],
+      "rank": null,
+      "reciprocal_rank": 0.0,
+      "found_at_10": false,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [
+        "degemination"
+      ],
+      "raw_candidate_count": 1467,
+      "group_count": 183,
+      "resegmented_group_count": 183,
+      "seam_preserving_group_count": 0,
+      "false_positive_resegmentations_at_10": 10,
+      "latency_seconds": 0.10909070700290613,
+      "baseline_exact": {
+        "raw_candidate_count": 50,
+        "group_count": 11,
+        "resegmented_group_count": 11,
+        "latency_seconds": 0.004207644997222815
+      },
+      "top_candidate": "home make her",
+      "top_candidate_cost": 4.130824,
+      "top_candidate_score": 0.1949,
+      "top_candidate_transformation_cost": 0.48,
+      "top_readings": [
+        "home make her",
+        "home maker",
+        "home make er",
+        "home a kerr",
+        "home a ca"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "home make her",
+        "home maker",
+        "home make er",
+        "home a kerr",
+        "home a ca"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 24,
+      "direction": "reverse",
+      "category": "connected",
+      "source": "hoe-maker",
+      "expected": "homemaker",
+      "accepted": [
+        "homemaker"
+      ],
+      "rank": null,
+      "reciprocal_rank": 0.0,
+      "found_at_10": false,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [
+        "degemination"
+      ],
+      "raw_candidate_count": 1129,
+      "group_count": 126,
+      "resegmented_group_count": 126,
+      "seam_preserving_group_count": 0,
+      "false_positive_resegmentations_at_10": 10,
+      "latency_seconds": 0.07728520799719263,
+      "baseline_exact": {
+        "raw_candidate_count": 50,
+        "group_count": 8,
+        "resegmented_group_count": 8,
+        "latency_seconds": 0.0037472399999387562
+      },
+      "top_candidate": "home a kerr",
+      "top_candidate_cost": 4.076378,
+      "top_candidate_score": 0.196991,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "home a kerr",
+        "home a ca",
+        "home a her",
+        "home acre",
+        "ho make her"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "home a kerr",
+        "home a ca",
+        "home a her",
+        "home acre",
+        "ho make her"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 25,
+      "direction": "forward",
+      "category": "exact",
+      "source": "i scream",
+      "expected": "ice cream",
+      "accepted": [
+        "ice cream"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 10,
+      "group_count": 4,
+      "resegmented_group_count": 3,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 1,
+      "latency_seconds": 0.0005115110034239478,
+      "baseline_exact": {
+        "raw_candidate_count": 10,
+        "group_count": 4,
+        "resegmented_group_count": 3,
+        "latency_seconds": 0.00040927900408860296
+      },
+      "top_candidate": "ice cream",
+      "top_candidate_cost": 4.33318,
+      "top_candidate_score": 0.187505,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "ice cream",
+        "ice cree mm",
+        "ice-cream",
+        "eye scream"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [
+        "ice cree mm"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 25,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "ice cream",
+      "expected": "i scream",
+      "accepted": [
+        "i scream"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 10,
+      "group_count": 4,
+      "resegmented_group_count": 3,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 2,
+      "latency_seconds": 0.00037432399403769523,
+      "baseline_exact": {
+        "raw_candidate_count": 10,
+        "group_count": 4,
+        "resegmented_group_count": 3,
+        "latency_seconds": 0.0003814070005319081
+      },
+      "top_candidate": "i scream",
+      "top_candidate_cost": 3.784975,
+      "top_candidate_score": 0.208988,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "i scream",
+        "ice cree mm",
+        "ice-cream",
+        "ice creme"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [
+        "ice cree mm",
+        "ice-cream"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 26,
+      "direction": "forward",
+      "category": "exact",
+      "source": "i stink",
+      "expected": "iced ink",
+      "accepted": [
+        "iced ink"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 8,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.0003962539994972758,
+      "baseline_exact": {
+        "raw_candidate_count": 8,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.000378811004338786
+      },
+      "top_candidate": "iced inc",
+      "top_candidate_cost": 4.83521,
+      "top_candidate_score": 0.171373,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "iced inc",
+        "eye stink"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 26,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "iced ink",
+      "expected": "i stink",
+      "accepted": [
+        "i stink"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 8,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.0003648350029834546,
+      "baseline_exact": {
+        "raw_candidate_count": 8,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.00037958400207571685
+      },
+      "top_candidate": "i stink",
+      "top_candidate_cost": 4.112446,
+      "top_candidate_score": 0.195601,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "i stink",
+        "iced inc"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 27,
+      "direction": "forward",
+      "category": "exact",
+      "source": "it sprays",
+      "expected": "it's praise",
+      "accepted": [
+        "it's praise"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 6,
+      "group_count": 1,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 0,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.0003681620000861585,
+      "baseline_exact": {
+        "raw_candidate_count": 6,
+        "group_count": 1,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0003003050005645491
+      },
+      "top_candidate": "it's praise",
+      "top_candidate_cost": 4.000011,
+      "top_candidate_score": 0.2,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "it's praise"
+      ],
+      "top_boundary_relations": [
+        "resegmented"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 27,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "it's praise",
+      "expected": "it sprays",
+      "accepted": [
+        "it sprays"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 6,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.00030345000413944945,
+      "baseline_exact": {
+        "raw_candidate_count": 6,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0003186390022165142
+      },
+      "top_candidate": "it sprays",
+      "top_candidate_cost": 4.278612,
+      "top_candidate_score": 0.189444,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "it sprays",
+        "its praise"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 28,
+      "direction": "forward",
+      "category": "exact",
+      "source": "it swings",
+      "expected": "its wings",
+      "accepted": [
+        "its wings"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 6,
+      "group_count": 1,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 0,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.0003076880020671524,
+      "baseline_exact": {
+        "raw_candidate_count": 6,
+        "group_count": 1,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0002884420027839951
+      },
+      "top_candidate": "it's wings",
+      "top_candidate_cost": 3.937407,
+      "top_candidate_score": 0.202535,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "it's wings"
+      ],
+      "top_boundary_relations": [
+        "resegmented"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 28,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "its wings",
+      "expected": "it swings",
+      "accepted": [
+        "it swings"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 6,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.0003016860064235516,
+      "baseline_exact": {
+        "raw_candidate_count": 6,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0002931910057668574
+      },
+      "top_candidate": "it swings",
+      "top_candidate_cost": 4.057087,
+      "top_candidate_score": 0.197742,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "it swings",
+        "it's wings"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 29,
+      "direction": "forward",
+      "category": "exact",
+      "source": "keep sticking",
+      "expected": "keeps ticking",
+      "accepted": [
+        "keeps ticking"
+      ],
+      "rank": 3,
+      "reciprocal_rank": 0.3333333333333333,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 9,
+      "group_count": 4,
+      "resegmented_group_count": 4,
+      "seam_preserving_group_count": 0,
+      "false_positive_resegmentations_at_10": 3,
+      "latency_seconds": 0.0005138760025147349,
+      "baseline_exact": {
+        "raw_candidate_count": 9,
+        "group_count": 4,
+        "resegmented_group_count": 4,
+        "latency_seconds": 0.00042121099977521226
+      },
+      "top_candidate": "keeps to king",
+      "top_candidate_cost": 3.867582,
+      "top_candidate_score": 0.205441,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "keeps to king",
+        "keep stick ing",
+        "keeps ticking",
+        "keeps tick ing"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "keeps to king",
+        "keep stick ing",
+        "keeps tick ing"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 29,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "keeps ticking",
+      "expected": "keep sticking",
+      "accepted": [
+        "keep sticking"
+      ],
+      "rank": 2,
+      "reciprocal_rank": 0.5,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 9,
+      "group_count": 4,
+      "resegmented_group_count": 4,
+      "seam_preserving_group_count": 0,
+      "false_positive_resegmentations_at_10": 3,
+      "latency_seconds": 0.0004247580000082962,
+      "baseline_exact": {
+        "raw_candidate_count": 9,
+        "group_count": 4,
+        "resegmented_group_count": 4,
+        "latency_seconds": 0.00041177299863193184
+      },
+      "top_candidate": "keeps to king",
+      "top_candidate_cost": 3.867582,
+      "top_candidate_score": 0.205441,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "keeps to king",
+        "keep sticking",
+        "keep stick ing",
+        "keeps tick ing"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "keeps to king",
+        "keep stick ing",
+        "keeps tick ing"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 30,
+      "direction": "forward",
+      "category": "exact",
+      "source": "known ocean",
+      "expected": "no notion",
+      "accepted": [
+        "no notion"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 49,
+      "group_count": 5,
+      "resegmented_group_count": 5,
+      "seam_preserving_group_count": 0,
+      "false_positive_resegmentations_at_10": 4,
+      "latency_seconds": 0.0074048429960384965,
+      "baseline_exact": {
+        "raw_candidate_count": 49,
+        "group_count": 5,
+        "resegmented_group_count": 5,
+        "latency_seconds": 0.005802291001600679
+      },
+      "top_candidate": "no notion",
+      "top_candidate_cost": 4.040849,
+      "top_candidate_score": 0.198379,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "no notion",
+        "no no shun",
+        "no no sh un",
+        "known oh shun",
+        "known oh sh un"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "no no shun",
+        "no no sh un",
+        "known oh shun",
+        "known oh sh un"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 30,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "no notion",
+      "expected": "known ocean",
+      "accepted": [
+        "known ocean"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 49,
+      "group_count": 6,
+      "resegmented_group_count": 5,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 4,
+      "latency_seconds": 0.007392560000880621,
+      "baseline_exact": {
+        "raw_candidate_count": 49,
+        "group_count": 6,
+        "resegmented_group_count": 5,
+        "latency_seconds": 0.006612424003833439
+      },
+      "top_candidate": "known ocean",
+      "top_candidate_cost": 4.143598,
+      "top_candidate_score": 0.194416,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "known ocean",
+        "no no shun",
+        "no no sh un",
+        "known oh shun",
+        "known oh sh un"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "no no shun",
+        "no no sh un",
+        "known oh shun",
+        "known oh sh un"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 31,
+      "direction": "forward",
+      "category": "exact",
+      "source": "lawn chair",
+      "expected": "launch air",
+      "accepted": [
+        "launch air"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 8,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.0003568899992387742,
+      "baseline_exact": {
+        "raw_candidate_count": 8,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.00029585599986603484
+      },
+      "top_candidate": "launch air",
+      "top_candidate_cost": 4.087598,
+      "top_candidate_score": 0.196556,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "launch air",
+        "laun chair"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 31,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "launch air",
+      "expected": "lawn chair",
+      "accepted": [
+        "lawn chair"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 8,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.00028755099629051983,
+      "baseline_exact": {
+        "raw_candidate_count": 8,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0002958760014735162
+      },
+      "top_candidate": "lawn chair",
+      "top_candidate_cost": 4.679828,
+      "top_candidate_score": 0.176062,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "lawn chair",
+        "launch heir"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 32,
+      "direction": "forward",
+      "category": "exact",
+      "source": "may cough",
+      "expected": "make off",
+      "accepted": [
+        "make off"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 28,
+      "group_count": 6,
+      "resegmented_group_count": 4,
+      "seam_preserving_group_count": 2,
+      "false_positive_resegmentations_at_10": 3,
+      "latency_seconds": 0.0011002669998561032,
+      "baseline_exact": {
+        "raw_candidate_count": 28,
+        "group_count": 6,
+        "resegmented_group_count": 4,
+        "latency_seconds": 0.0010510849970160052
+      },
+      "top_candidate": "make off",
+      "top_candidate_cost": 3.299585,
+      "top_candidate_score": 0.232581,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "make off",
+        "mm a cough",
+        "mm ache off",
+        "mm a koff",
+        "mae cough"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [
+        "mm a cough",
+        "mm ache off",
+        "mm a koff"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 32,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "make off",
+      "expected": "may cough",
+      "accepted": [
+        "may cough"
+      ],
+      "rank": 2,
+      "reciprocal_rank": 0.5,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 20,
+      "group_count": 3,
+      "resegmented_group_count": 3,
+      "seam_preserving_group_count": 0,
+      "false_positive_resegmentations_at_10": 2,
+      "latency_seconds": 0.000682562000292819,
+      "baseline_exact": {
+        "raw_candidate_count": 20,
+        "group_count": 3,
+        "resegmented_group_count": 3,
+        "latency_seconds": 0.0006875610051793046
+      },
+      "top_candidate": "mm a cough",
+      "top_candidate_cost": 4.263344,
+      "top_candidate_score": 0.189993,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "mm a cough",
+        "may cough",
+        "mm ache off"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "mm a cough",
+        "mm ache off"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 33,
+      "direction": "forward",
+      "category": "exact",
+      "source": "new deal",
+      "expected": "nude eel",
+      "accepted": [
+        "nude eel"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 35,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.001313688000664115,
+      "baseline_exact": {
+        "raw_candidate_count": 35,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0011682849944918416
+      },
+      "top_candidate": "nude eel",
+      "top_candidate_cost": 5.375469,
+      "top_candidate_score": 0.156851,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "nude eel",
+        "knew deal"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 33,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "nude eel",
+      "expected": "new deal",
+      "accepted": [
+        "new deal"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 24,
+      "group_count": 1,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 0,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.0008389659997192211,
+      "baseline_exact": {
+        "raw_candidate_count": 24,
+        "group_count": 1,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0008963029977167025
+      },
+      "top_candidate": "new deal",
+      "top_candidate_cost": 3.529953,
+      "top_candidate_score": 0.220753,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "new deal"
+      ],
+      "top_boundary_relations": [
+        "resegmented"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 34,
+      "direction": "forward",
+      "category": "connected",
+      "source": "new direction",
+      "expected": "nude erection",
+      "accepted": [
+        "nude erection"
+      ],
+      "rank": null,
+      "reciprocal_rank": 0.0,
+      "found_at_10": false,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [
+        "vowel-quality"
+      ],
+      "raw_candidate_count": 4477,
+      "group_count": 349,
+      "resegmented_group_count": 348,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 10,
+      "latency_seconds": 0.9577265449988772,
+      "baseline_exact": {
+        "raw_candidate_count": 98,
+        "group_count": 8,
+        "resegmented_group_count": 7,
+        "latency_seconds": 0.4410189629998058
+      },
+      "top_candidate": "nude direction",
+      "top_candidate_cost": 4.969292,
+      "top_candidate_score": 0.167524,
+      "top_candidate_transformation_cost": 0.42,
+      "top_readings": [
+        "nude direction",
+        "nude are action",
+        "new d wreck shin",
+        "new der action",
+        "new t wreck shin"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "nude direction",
+        "nude are action",
+        "new d wreck shin",
+        "new der action",
+        "new t wreck shin"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 34,
+      "direction": "reverse",
+      "category": "connected",
+      "source": "nude erection",
+      "expected": "new direction",
+      "accepted": [
+        "new direction"
+      ],
+      "rank": null,
+      "reciprocal_rank": 0.0,
+      "found_at_10": false,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [
+        "vowel-quality"
+      ],
+      "raw_candidate_count": 2741,
+      "group_count": 207,
+      "resegmented_group_count": 207,
+      "seam_preserving_group_count": 0,
+      "false_positive_resegmentations_at_10": 10,
+      "latency_seconds": 0.3624053379971883,
+      "baseline_exact": {
+        "raw_candidate_count": 49,
+        "group_count": 5,
+        "resegmented_group_count": 5,
+        "latency_seconds": 0.007557558994449209
+      },
+      "top_candidate": "new to wreck shun",
+      "top_candidate_cost": 5.054884,
+      "top_candidate_score": 0.165156,
+      "top_candidate_transformation_cost": 0.2,
+      "top_readings": [
+        "new to wreck shun",
+        "new dear action",
+        "new des russian",
+        "new to wreck shin",
+        "new to wreck sh un"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "new to wreck shun",
+        "new dear action",
+        "new des russian",
+        "new to wreck shin",
+        "new to wreck sh un"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 35,
+      "direction": "forward",
+      "category": "exact",
+      "source": "night rate",
+      "expected": "nitrate",
+      "accepted": [
+        "nitrate"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 12,
+      "group_count": 3,
+      "resegmented_group_count": 2,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 1,
+      "latency_seconds": 0.0008058940002229065,
+      "baseline_exact": {
+        "raw_candidate_count": 12,
+        "group_count": 3,
+        "resegmented_group_count": 2,
+        "latency_seconds": 0.0006161679993965663
+      },
+      "top_candidate": "nitrate",
+      "top_candidate_cost": 4.436887,
+      "top_candidate_score": 0.183929,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "nitrate",
+        "nye trait",
+        "knight rate"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [
+        "nye trait"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 35,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "nitrate",
+      "expected": "night rate",
+      "accepted": [
+        "night rate"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 12,
+      "group_count": 2,
+      "resegmented_group_count": 2,
+      "seam_preserving_group_count": 0,
+      "false_positive_resegmentations_at_10": 1,
+      "latency_seconds": 0.0005817929995828308,
+      "baseline_exact": {
+        "raw_candidate_count": 12,
+        "group_count": 2,
+        "resegmented_group_count": 2,
+        "latency_seconds": 0.0005357970003387891
+      },
+      "top_candidate": "night rate",
+      "top_candidate_cost": 3.855292,
+      "top_candidate_score": 0.205961,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "night rate",
+        "nye trait"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "nye trait"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 36,
+      "direction": "forward",
+      "category": "missing",
+      "source": "pawn shop",
+      "expected": "paunch op",
+      "accepted": [
+        "paunch op"
+      ],
+      "rank": null,
+      "reciprocal_rank": 0.0,
+      "found_at_10": false,
+      "source_unknown_words": [],
+      "target_unknown_words": [
+        "paunch"
+      ],
+      "lexicon_coverable": false,
+      "processes": [],
+      "raw_candidate_count": 247,
+      "group_count": 43,
+      "resegmented_group_count": 31,
+      "seam_preserving_group_count": 12,
+      "false_positive_resegmentations_at_10": 10,
+      "latency_seconds": 0.011937758994463366,
+      "baseline_exact": {
+        "raw_candidate_count": 9,
+        "group_count": 3,
+        "resegmented_group_count": 2,
+        "latency_seconds": 0.000600357998337131
+      },
+      "top_candidate": "pawn sh up",
+      "top_candidate_cost": 5.242889,
+      "top_candidate_score": 0.160182,
+      "top_candidate_transformation_cost": 0.38,
+      "top_readings": [
+        "pawn sh up",
+        "pawn sh op",
+        "pawn sh shop",
+        "pawn shah",
+        "pun sh op"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "pawn sh up",
+        "pawn sh op",
+        "pawn sh shop",
+        "pawn shah",
+        "pun sh op"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 36,
+      "direction": "reverse",
+      "category": "missing",
+      "source": "paunch op",
+      "expected": "pawn shop",
+      "accepted": [
+        "pawn shop"
+      ],
+      "rank": null,
+      "reciprocal_rank": 0.0,
+      "found_at_10": false,
+      "source_unknown_words": [
+        "paunch"
+      ],
+      "target_unknown_words": [],
+      "lexicon_coverable": false,
+      "processes": [],
+      "raw_candidate_count": 21,
+      "group_count": 12,
+      "resegmented_group_count": 12,
+      "seam_preserving_group_count": 0,
+      "false_positive_resegmentations_at_10": 10,
+      "latency_seconds": 0.001367680000839755,
+      "baseline_exact": {
+        "raw_candidate_count": 3,
+        "group_count": 1,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.00018829399778041989
+      },
+      "top_candidate": "up",
+      "top_candidate_cost": 2.475075,
+      "top_candidate_score": 0.287764,
+      "top_candidate_transformation_cost": 0.38,
+      "top_readings": [
+        "up",
+        "op",
+        "hop",
+        "app",
+        "ha"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "up",
+        "op",
+        "hop",
+        "app",
+        "ha"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 37,
+      "direction": "forward",
+      "category": "exact",
+      "source": "peace talks",
+      "expected": "pea stalks",
+      "accepted": [
+        "pea stalks"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 10,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.00048385900299763307,
+      "baseline_exact": {
+        "raw_candidate_count": 10,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.00051391599845374
+      },
+      "top_candidate": "p stalks",
+      "top_candidate_cost": 4.987803,
+      "top_candidate_score": 0.167006,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "p stalks",
+        "piece talks"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 37,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "pea stalks",
+      "expected": "peace talks",
+      "accepted": [
+        "peace talks"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 10,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.00044936400081496686,
+      "baseline_exact": {
+        "raw_candidate_count": 10,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.000465263998194132
+      },
+      "top_candidate": "piece talks",
+      "top_candidate_cost": 4.32308,
+      "top_candidate_score": 0.187861,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "piece talks",
+        "p stalks"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 38,
+      "direction": "forward",
+      "category": "exact",
+      "source": "pinch air",
+      "expected": "pin chair",
+      "accepted": [
+        "pin chair"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 8,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.000321473999065347,
+      "baseline_exact": {
+        "raw_candidate_count": 8,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0003186590038239956
+      },
+      "top_candidate": "pin chair",
+      "top_candidate_cost": 4.567958,
+      "top_candidate_score": 0.179599,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "pin chair",
+        "pinch heir"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 38,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "pin chair",
+      "expected": "pinch air",
+      "accepted": [
+        "pinch air"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 8,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.000286348004010506,
+      "baseline_exact": {
+        "raw_candidate_count": 8,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0002869789968826808
+      },
+      "top_candidate": "pinch air",
+      "top_candidate_cost": 4.434395,
+      "top_candidate_score": 0.184013,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "pinch air",
+        "pinn chair"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 39,
+      "direction": "forward",
+      "category": "exact",
+      "source": "play taught",
+      "expected": "plate ought",
+      "accepted": [
+        "plate ought"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 7,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.00031504200160270557,
+      "baseline_exact": {
+        "raw_candidate_count": 7,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.00027422499988460913
+      },
+      "top_candidate": "plate ought",
+      "top_candidate_cost": 4.63101,
+      "top_candidate_score": 0.177588,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "plate ought",
+        "play taut"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 39,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "plate ought",
+      "expected": "play taught",
+      "accepted": [
+        "play taught"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 7,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.00026786299713421613,
+      "baseline_exact": {
+        "raw_candidate_count": 7,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.00026766299561131746
+      },
+      "top_candidate": "play taught",
+      "top_candidate_cost": 4.076817,
+      "top_candidate_score": 0.196974,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "play taught",
+        "plate ot"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 40,
+      "direction": "forward",
+      "category": "exact",
+      "source": "plum pie",
+      "expected": "plump eye",
+      "accepted": [
+        "plump eye"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 13,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.00039940999704413116,
+      "baseline_exact": {
+        "raw_candidate_count": 13,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.00037518500175792724
+      },
+      "top_candidate": "plump i",
+      "top_candidate_cost": 3.818639,
+      "top_candidate_score": 0.207527,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "plump i",
+        "plum pi"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 40,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "plump eye",
+      "expected": "plum pie",
+      "accepted": [
+        "plum pie"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 13,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.00041358699672855437,
+      "baseline_exact": {
+        "raw_candidate_count": 13,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.00038711700472049415
+      },
+      "top_candidate": "plum pie",
+      "top_candidate_cost": 5.080962,
+      "top_candidate_score": 0.164448,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "plum pie",
+        "plump i"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 41,
+      "direction": "forward",
+      "category": "exact",
+      "source": "scar face",
+      "expected": "scarf ace",
+      "accepted": [
+        "scarf ace"
+      ],
+      "rank": 2,
+      "reciprocal_rank": 0.5,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 5,
+      "group_count": 3,
+      "resegmented_group_count": 2,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 1,
+      "latency_seconds": 0.0004166930011706427,
+      "baseline_exact": {
+        "raw_candidate_count": 5,
+        "group_count": 3,
+        "resegmented_group_count": 2,
+        "latency_seconds": 0.00046505400678142905
+      },
+      "top_candidate": "scarface",
+      "top_candidate_cost": 4.757581,
+      "top_candidate_score": 0.173684,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "scarface",
+        "scarf ace",
+        "skaar face"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [
+        "scarface"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 41,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "scarf ace",
+      "expected": "scar face",
+      "accepted": [
+        "scar face"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 5,
+      "group_count": 3,
+      "resegmented_group_count": 2,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 1,
+      "latency_seconds": 0.00041058199713006616,
+      "baseline_exact": {
+        "raw_candidate_count": 5,
+        "group_count": 3,
+        "resegmented_group_count": 2,
+        "latency_seconds": 0.00035498699435265735
+      },
+      "top_candidate": "scar face",
+      "top_candidate_cost": 4.39214,
+      "top_candidate_score": 0.185455,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "scar face",
+        "scarface",
+        "scarff ace"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [
+        "scarface"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 42,
+      "direction": "forward",
+      "category": "exact",
+      "source": "seal eyeing",
+      "expected": "see lying",
+      "accepted": [
+        "see lying"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 49,
+      "group_count": 3,
+      "resegmented_group_count": 3,
+      "seam_preserving_group_count": 0,
+      "false_positive_resegmentations_at_10": 2,
+      "latency_seconds": 0.0032291570023517124,
+      "baseline_exact": {
+        "raw_candidate_count": 49,
+        "group_count": 3,
+        "resegmented_group_count": 3,
+        "latency_seconds": 0.0035828420004690997
+      },
+      "top_candidate": "see lying",
+      "top_candidate_cost": 3.893286,
+      "top_candidate_score": 0.204362,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "see lying",
+        "seal i ing",
+        "see lie ing"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "seal i ing",
+        "see lie ing"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 42,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "see lying",
+      "expected": "seal eyeing",
+      "accepted": [
+        "seal eyeing"
+      ],
+      "rank": 3,
+      "reciprocal_rank": 0.3333333333333333,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 49,
+      "group_count": 4,
+      "resegmented_group_count": 3,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 2,
+      "latency_seconds": 0.0029421979998005554,
+      "baseline_exact": {
+        "raw_candidate_count": 49,
+        "group_count": 4,
+        "resegmented_group_count": 3,
+        "latency_seconds": 0.00292666899622418
+      },
+      "top_candidate": "seal i ing",
+      "top_candidate_cost": 4.439647,
+      "top_candidate_score": 0.183835,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "seal i ing",
+        "see lie ing",
+        "seal eyeing",
+        "c lying"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [
+        "seal i ing",
+        "see lie ing"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 43,
+      "direction": "forward",
+      "category": "exact",
+      "source": "see mabel",
+      "expected": "seem able",
+      "accepted": [
+        "seem able"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 49,
+      "group_count": 6,
+      "resegmented_group_count": 5,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 4,
+      "latency_seconds": 0.004567772004520521,
+      "baseline_exact": {
+        "raw_candidate_count": 49,
+        "group_count": 6,
+        "resegmented_group_count": 5,
+        "latency_seconds": 0.004536523003480397
+      },
+      "top_candidate": "seem able",
+      "top_candidate_cost": 3.907647,
+      "top_candidate_score": 0.203764,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "seem able",
+        "see mm able",
+        "seem abe ul",
+        "see mm abe ul",
+        "see mabe ul"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "see mm able",
+        "seem abe ul",
+        "see mm abe ul",
+        "see mabe ul"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 43,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "seem able",
+      "expected": "see mabel",
+      "accepted": [
+        "see mabel"
+      ],
+      "rank": 2,
+      "reciprocal_rank": 0.5,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 49,
+      "group_count": 6,
+      "resegmented_group_count": 5,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 4,
+      "latency_seconds": 0.0033425400033593178,
+      "baseline_exact": {
+        "raw_candidate_count": 49,
+        "group_count": 6,
+        "resegmented_group_count": 5,
+        "latency_seconds": 0.003022938995854929
+      },
+      "top_candidate": "see mm able",
+      "top_candidate_cost": 4.271737,
+      "top_candidate_score": 0.189691,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "see mm able",
+        "see mabel",
+        "seem abe ul",
+        "see mm abe ul",
+        "see mabe ul"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "see mm able",
+        "seem abe ul",
+        "see mm abe ul",
+        "see mabe ul"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 44,
+      "direction": "forward",
+      "category": "exact",
+      "source": "see the meat",
+      "expected": "see them eat",
+      "accepted": [
+        "see them eat"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 49,
+      "group_count": 5,
+      "resegmented_group_count": 4,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 3,
+      "latency_seconds": 0.002785834003589116,
+      "baseline_exact": {
+        "raw_candidate_count": 49,
+        "group_count": 5,
+        "resegmented_group_count": 4,
+        "latency_seconds": 0.0027686620014719665
+      },
+      "top_candidate": "see them eat",
+      "top_candidate_cost": 3.899844,
+      "top_candidate_score": 0.204088,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "see them eat",
+        "see the mm eat",
+        "seethe a meet",
+        "seethe a mm eat",
+        "see the meet"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [
+        "see the mm eat",
+        "seethe a meet",
+        "seethe a mm eat"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 44,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "see them eat",
+      "expected": "see the meat",
+      "accepted": [
+        "see the meat"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 66,
+      "group_count": 9,
+      "resegmented_group_count": 7,
+      "seam_preserving_group_count": 2,
+      "false_positive_resegmentations_at_10": 6,
+      "latency_seconds": 0.0038138050003908575,
+      "baseline_exact": {
+        "raw_candidate_count": 66,
+        "group_count": 9,
+        "resegmented_group_count": 7,
+        "latency_seconds": 0.003431728000578005
+      },
+      "top_candidate": "see the meet",
+      "top_candidate_cost": 3.390909,
+      "top_candidate_score": 0.227743,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "see the meet",
+        "see the mm eat",
+        "seethe a meet",
+        "seethe a mm eat",
+        "seethe m eat"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "see the mm eat",
+        "seethe a meet",
+        "seethe a mm eat",
+        "seethe m eat",
+        "seethe eh meet"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 45,
+      "direction": "forward",
+      "category": "exact",
+      "source": "seize ooze",
+      "expected": "see zoos",
+      "accepted": [
+        "see zoos"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 49,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.001833014001022093,
+      "baseline_exact": {
+        "raw_candidate_count": 49,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0018057330016745254
+      },
+      "top_candidate": "see zoos",
+      "top_candidate_cost": 4.640537,
+      "top_candidate_score": 0.177288,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "see zoos",
+        "sees ooze"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 45,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "see zoos",
+      "expected": "seize ooze",
+      "accepted": [
+        "seize ooze"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 49,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.001774404001480434,
+      "baseline_exact": {
+        "raw_candidate_count": 49,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0018356290020165034
+      },
+      "top_candidate": "sees ooze",
+      "top_candidate_cost": 5.362536,
+      "top_candidate_score": 0.15717,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "sees ooze",
+        "c zoos"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 46,
+      "direction": "forward",
+      "category": "exact",
+      "source": "sick squid",
+      "expected": "six quid",
+      "accepted": [
+        "six quid"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 2,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.0002426959981676191,
+      "baseline_exact": {
+        "raw_candidate_count": 2,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0001860490010585636
+      },
+      "top_candidate": "six quid",
+      "top_candidate_cost": 4.851087,
+      "top_candidate_score": 0.170908,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "six quid",
+        "sic squid"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 46,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "six quid",
+      "expected": "sick squid",
+      "accepted": [
+        "sick squid"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 2,
+      "group_count": 1,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 0,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.00020411299919942394,
+      "baseline_exact": {
+        "raw_candidate_count": 2,
+        "group_count": 1,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.00017033999756677076
+      },
+      "top_candidate": "sick squid",
+      "top_candidate_cost": 4.946187,
+      "top_candidate_score": 0.168175,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "sick squid"
+      ],
+      "top_boundary_relations": [
+        "resegmented"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 47,
+      "direction": "forward",
+      "category": "exact",
+      "source": "slide rule",
+      "expected": "sly drool",
+      "accepted": [
+        "sly drool"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 7,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.00043958600144833326,
+      "baseline_exact": {
+        "raw_candidate_count": 7,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.00036972499947296456
+      },
+      "top_candidate": "sly drool",
+      "top_candidate_cost": 5.690709,
+      "top_candidate_score": 0.149461,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "sly drool",
+        "slide reul"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 47,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "sly drool",
+      "expected": "slide rule",
+      "accepted": [
+        "slide rule"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 7,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.000394982002035249,
+      "baseline_exact": {
+        "raw_candidate_count": 7,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.00036004600406158715
+      },
+      "top_candidate": "slide rule",
+      "top_candidate_cost": 4.440106,
+      "top_candidate_score": 0.18382,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "slide rule",
+        "sligh drool"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 48,
+      "direction": "forward",
+      "category": "connected",
+      "source": "standards-based",
+      "expected": "standard-spaced",
+      "accepted": [
+        "standard spaced"
+      ],
+      "rank": null,
+      "reciprocal_rank": 0.0,
+      "found_at_10": false,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [
+        "voicing"
+      ],
+      "raw_candidate_count": 74,
+      "group_count": 19,
+      "resegmented_group_count": 19,
+      "seam_preserving_group_count": 0,
+      "false_positive_resegmentations_at_10": 10,
+      "latency_seconds": 0.011638567004411016,
+      "baseline_exact": {
+        "raw_candidate_count": 4,
+        "group_count": 1,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0004962629973306321
+      },
+      "top_candidate": "standards based",
+      "top_candidate_cost": 3.980991,
+      "top_candidate_score": 0.200763,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "standards based",
+        "standards base",
+        "standards paste",
+        "stan does based",
+        "stand herds based"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "standards based",
+        "standards base",
+        "standards paste",
+        "stan does based",
+        "stand herds based"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 48,
+      "direction": "reverse",
+      "category": "connected",
+      "source": "standard-spaced",
+      "expected": "standards-based",
+      "accepted": [
+        "standards based"
+      ],
+      "rank": null,
+      "reciprocal_rank": 0.0,
+      "found_at_10": false,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [
+        "voicing"
+      ],
+      "raw_candidate_count": 91,
+      "group_count": 31,
+      "resegmented_group_count": 31,
+      "seam_preserving_group_count": 0,
+      "false_positive_resegmentations_at_10": 10,
+      "latency_seconds": 0.012592698993103113,
+      "baseline_exact": {
+        "raw_candidate_count": 1,
+        "group_count": 1,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.00045047599996905774
+      },
+      "top_candidate": "standard space",
+      "top_candidate_cost": 4.502607,
+      "top_candidate_score": 0.181732,
+      "top_candidate_transformation_cost": 0.48,
+      "top_readings": [
+        "standard space",
+        "standard spaced",
+        "stand are spaced",
+        "stand a spaced",
+        "stand heard space"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "standard space",
+        "standard spaced",
+        "stand are spaced",
+        "stand a spaced",
+        "stand heard space"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 49,
+      "direction": "forward",
+      "category": "exact",
+      "source": "stay dill",
+      "expected": "stayed ill",
+      "accepted": [
+        "stayed ill"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 7,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.00036559599539032206,
+      "baseline_exact": {
+        "raw_candidate_count": 7,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0002769499988062307
+      },
+      "top_candidate": "stayed ill",
+      "top_candidate_cost": 4.460286,
+      "top_candidate_score": 0.183141,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "stayed ill",
+        "stay dille"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 49,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "stayed ill",
+      "expected": "stay dill",
+      "accepted": [
+        "stay dill"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 7,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.000299202001770027,
+      "baseline_exact": {
+        "raw_candidate_count": 7,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.00027589900128077716
+      },
+      "top_candidate": "stay dill",
+      "top_candidate_cost": 4.937301,
+      "top_candidate_score": 0.168427,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "stay dill",
+        "stayed il"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 50,
+      "direction": "forward",
+      "category": "exact",
+      "source": "that's tough",
+      "expected": "that stuff",
+      "accepted": [
+        "that stuff"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 3,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.00021241999638732523,
+      "baseline_exact": {
+        "raw_candidate_count": 3,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0001782750041456893
+      },
+      "top_candidate": "that stuff",
+      "top_candidate_cost": 3.333232,
+      "top_candidate_score": 0.230775,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "that stuff",
+        "that's tuff"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 50,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "that stuff",
+      "expected": "that's tough",
+      "accepted": [
+        "that's tough"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 4,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.00027189100364921615,
+      "baseline_exact": {
+        "raw_candidate_count": 4,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.00025673200434539467
+      },
+      "top_candidate": "that's tough",
+      "top_candidate_cost": 3.965,
+      "top_candidate_score": 0.20141,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "that's tough",
+        "that stough"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 51,
+      "direction": "forward",
+      "category": "exact",
+      "source": "the suns rays meet",
+      "expected": "the sons raise meat",
+      "accepted": [
+        "the sons raise meat"
+      ],
+      "rank": 2,
+      "reciprocal_rank": 0.5,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 49,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 1,
+      "latency_seconds": 0.00704123899777187,
+      "baseline_exact": {
+        "raw_candidate_count": 49,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.006013218000589404
+      },
+      "top_candidate": "the sons raise mm eat",
+      "top_candidate_cost": 5.196514,
+      "top_candidate_score": 0.161381,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "the sons raise mm eat",
+        "the sons raise meet"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [
+        "the sons raise mm eat"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 51,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "the sons raise meat",
+      "expected": "the suns rays meet",
+      "accepted": [
+        "the suns rays meet"
+      ],
+      "rank": 2,
+      "reciprocal_rank": 0.5,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 49,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 1,
+      "latency_seconds": 0.005634385997836944,
+      "baseline_exact": {
+        "raw_candidate_count": 49,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.006807810997997876
+      },
+      "top_candidate": "the sons raise mm eat",
+      "top_candidate_cost": 5.196514,
+      "top_candidate_score": 0.161381,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "the sons raise mm eat",
+        "the sons raise meet"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [
+        "the sons raise mm eat"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 52,
+      "direction": "forward",
+      "category": "exact",
+      "source": "thing call",
+      "expected": "think all",
+      "accepted": [
+        "think all"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 6,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.00043468699732329696,
+      "baseline_exact": {
+        "raw_candidate_count": 6,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.00027078900166088715
+      },
+      "top_candidate": "think all",
+      "top_candidate_cost": 3.015456,
+      "top_candidate_score": 0.249038,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "think all",
+        "thing caul"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 52,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "think all",
+      "expected": "thing call",
+      "accepted": [
+        "thing call"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 6,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.0002492790008545853,
+      "baseline_exact": {
+        "raw_candidate_count": 6,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.00024291600129799917
+      },
+      "top_candidate": "thing call",
+      "top_candidate_cost": 3.63609,
+      "top_candidate_score": 0.215699,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "thing call",
+        "think aul"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 53,
+      "direction": "forward",
+      "category": "connected",
+      "source": "tour an",
+      "expected": "two ran",
+      "accepted": [
+        "two ran"
+      ],
+      "rank": null,
+      "reciprocal_rank": 0.0,
+      "found_at_10": false,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [
+        "vowel-quality"
+      ],
+      "raw_candidate_count": 168,
+      "group_count": 20,
+      "resegmented_group_count": 12,
+      "seam_preserving_group_count": 8,
+      "false_positive_resegmentations_at_10": 10,
+      "latency_seconds": 0.007097344001522288,
+      "baseline_exact": {
+        "raw_candidate_count": 14,
+        "group_count": 2,
+        "resegmented_group_count": 0,
+        "latency_seconds": 0.0005129439960001037
+      },
+      "top_candidate": "to run",
+      "top_candidate_cost": 3.836813,
+      "top_candidate_score": 0.206748,
+      "top_candidate_transformation_cost": 0.8400000000000001,
+      "top_readings": [
+        "to run",
+        "to ran",
+        "tour run",
+        "tour ran",
+        "turin"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "to run",
+        "to ran",
+        "tour run",
+        "tour ran",
+        "turin"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 53,
+      "direction": "reverse",
+      "category": "connected",
+      "source": "two ran",
+      "expected": "tour an",
+      "accepted": [
+        "tour an"
+      ],
+      "rank": null,
+      "reciprocal_rank": 0.0,
+      "found_at_10": false,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [
+        "vowel-quality"
+      ],
+      "raw_candidate_count": 131,
+      "group_count": 5,
+      "resegmented_group_count": 0,
+      "seam_preserving_group_count": 5,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.0060055840003769845,
+      "baseline_exact": {
+        "raw_candidate_count": 27,
+        "group_count": 1,
+        "resegmented_group_count": 0,
+        "latency_seconds": 0.0008884399940143339
+      },
+      "top_candidate": "to ran",
+      "top_candidate_cost": 3.306639,
+      "top_candidate_score": 0.2322,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "to ran",
+        "to run",
+        "who ran",
+        "to ren",
+        "to rhin"
+      ],
+      "top_boundary_relations": [
+        "homophone_respelling",
+        "seam_preserving_substitution",
+        "seam_preserving_substitution",
+        "seam_preserving_substitution",
+        "seam_preserving_substitution"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 54,
+      "direction": "forward",
+      "category": "connected",
+      "source": "tulips",
+      "expected": "two lips",
+      "accepted": [
+        "two lips"
+      ],
+      "rank": 3,
+      "reciprocal_rank": 0.3333333333333333,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [
+        "vowel-quality"
+      ],
+      "raw_candidate_count": 206,
+      "group_count": 18,
+      "resegmented_group_count": 17,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 9,
+      "latency_seconds": 0.016027603996917605,
+      "baseline_exact": {
+        "raw_candidate_count": 10,
+        "group_count": 1,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0007441979978466406
+      },
+      "top_candidate": "to last",
+      "top_candidate_cost": 3.76988,
+      "top_candidate_score": 0.209649,
+      "top_candidate_transformation_cost": 0.94,
+      "top_readings": [
+        "to last",
+        "to less",
+        "to lips",
+        "tool us",
+        "to laps"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "to last",
+        "to less",
+        "tool us",
+        "to laps",
+        "tool ups"
+      ],
+      "matched_transformations": [
+        "vowel-unreduction-ih@3"
+      ]
+    },
+    {
+      "pair_index": 54,
+      "direction": "reverse",
+      "category": "connected",
+      "source": "two lips",
+      "expected": "tulips",
+      "accepted": [
+        "tulips"
+      ],
+      "rank": 6,
+      "reciprocal_rank": 0.16666666666666666,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [
+        "vowel-quality"
+      ],
+      "raw_candidate_count": 154,
+      "group_count": 16,
+      "resegmented_group_count": 13,
+      "seam_preserving_group_count": 3,
+      "false_positive_resegmentations_at_10": 9,
+      "latency_seconds": 0.013070487999357283,
+      "baseline_exact": {
+        "raw_candidate_count": 21,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0016467940004076809
+      },
+      "top_candidate": "tool is",
+      "top_candidate_cost": 4.086147,
+      "top_candidate_score": 0.196612,
+      "top_candidate_transformation_cost": 0.78,
+      "top_readings": [
+        "tool is",
+        "to liz",
+        "to lis",
+        "tool us",
+        "tool ups"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "tool is",
+        "to liz",
+        "to lis",
+        "tool us",
+        "tool ups"
+      ],
+      "matched_transformations": [
+        "vowel-reduction@3"
+      ]
+    },
+    {
+      "pair_index": 55,
+      "direction": "forward",
+      "category": "connected",
+      "source": "twenty six ones",
+      "expected": "twenty sick swans",
+      "accepted": [
+        "twenty sick swans"
+      ],
+      "rank": null,
+      "reciprocal_rank": 0.0,
+      "found_at_10": false,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [
+        "vowel-quality"
+      ],
+      "raw_candidate_count": 405,
+      "group_count": 27,
+      "resegmented_group_count": 16,
+      "seam_preserving_group_count": 11,
+      "false_positive_resegmentations_at_10": 10,
+      "latency_seconds": 0.04419509600120364,
+      "baseline_exact": {
+        "raw_candidate_count": 4,
+        "group_count": 1,
+        "resegmented_group_count": 0,
+        "latency_seconds": 0.0008771880020503886
+      },
+      "top_candidate": "when t six ones",
+      "top_candidate_cost": 5.059832,
+      "top_candidate_score": 0.165021,
+      "top_candidate_transformation_cost": 0.48,
+      "top_readings": [
+        "when t six ones",
+        "when e six ones",
+        "went e six ones",
+        "one t six ones",
+        "one e six ones"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "when t six ones",
+        "when e six ones",
+        "went e six ones",
+        "one t six ones",
+        "one e six ones"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 55,
+      "direction": "reverse",
+      "category": "connected",
+      "source": "twenty sick swans",
+      "expected": "twenty six ones",
+      "accepted": [
+        "twenty six ones"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [
+        "vowel-quality"
+      ],
+      "raw_candidate_count": 412,
+      "group_count": 26,
+      "resegmented_group_count": 20,
+      "seam_preserving_group_count": 6,
+      "false_positive_resegmentations_at_10": 9,
+      "latency_seconds": 0.044897265994222835,
+      "baseline_exact": {
+        "raw_candidate_count": 4,
+        "group_count": 1,
+        "resegmented_group_count": 0,
+        "latency_seconds": 0.0006670529983239248
+      },
+      "top_candidate": "twenty six ones",
+      "top_candidate_cost": 4.934884,
+      "top_candidate_score": 0.168495,
+      "top_candidate_transformation_cost": 0.38,
+      "top_readings": [
+        "twenty six ones",
+        "twenty six once",
+        "when t six ones",
+        "twenty six swans",
+        "twenty six wins"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "twenty six once",
+        "when t six ones",
+        "twenty six swans",
+        "twenty six wins",
+        "when t sick swans"
+      ],
+      "matched_transformations": [
+        "vowel-reduction@11"
+      ]
+    },
+    {
+      "pair_index": 56,
+      "direction": "forward",
+      "category": "exact",
+      "source": "we'll own",
+      "expected": "we loan",
+      "accepted": [
+        "we loan"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 22,
+      "group_count": 3,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 2,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.0016741450017434545,
+      "baseline_exact": {
+        "raw_candidate_count": 22,
+        "group_count": 3,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0026175480015808716
+      },
+      "top_candidate": "we loan",
+      "top_candidate_cost": 3.73002,
+      "top_candidate_score": 0.211416,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "we loan",
+        "will own",
+        "wheel own"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 56,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "we loan",
+      "expected": "we'll own",
+      "accepted": [
+        "we'll own"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 15,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.001556083996547386,
+      "baseline_exact": {
+        "raw_candidate_count": 15,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0009962420008378103
+      },
+      "top_candidate": "we'll own",
+      "top_candidate_cost": 3.859585,
+      "top_candidate_score": 0.205779,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "we'll own",
+        "we lone"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 57,
+      "direction": "forward",
+      "category": "exact",
+      "source": "well done other",
+      "expected": "weld another",
+      "accepted": [
+        "weld another"
+      ],
+      "rank": 3,
+      "reciprocal_rank": 0.3333333333333333,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 49,
+      "group_count": 11,
+      "resegmented_group_count": 10,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 9,
+      "latency_seconds": 0.004408473003422841,
+      "baseline_exact": {
+        "raw_candidate_count": 49,
+        "group_count": 11,
+        "resegmented_group_count": 10,
+        "latency_seconds": 0.0054157850026967935
+      },
+      "top_candidate": "weld an other",
+      "top_candidate_cost": 4.169692,
+      "top_candidate_score": 0.193435,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "weld an other",
+        "weldon other",
+        "weld another",
+        "weld a nother",
+        "well done a thur"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "weld an other",
+        "weldon other",
+        "weld a nother",
+        "well done a thur",
+        "well du nother"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 57,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "weld another",
+      "expected": "well done other",
+      "accepted": [
+        "well done other"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 49,
+      "group_count": 10,
+      "resegmented_group_count": 10,
+      "seam_preserving_group_count": 0,
+      "false_positive_resegmentations_at_10": 9,
+      "latency_seconds": 0.004111344002012629,
+      "baseline_exact": {
+        "raw_candidate_count": 49,
+        "group_count": 10,
+        "resegmented_group_count": 10,
+        "latency_seconds": 0.00388821500382619
+      },
+      "top_candidate": "well done other",
+      "top_candidate_cost": 3.793762,
+      "top_candidate_score": 0.208604,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "well done other",
+        "weld an other",
+        "weldon other",
+        "weld a nother",
+        "well done a thur"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "weld an other",
+        "weldon other",
+        "weld a nother",
+        "well done a thur",
+        "well du nother"
+      ],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 58,
+      "direction": "forward",
+      "category": "connected",
+      "source": "white shoes",
+      "expected": "why choose",
+      "accepted": [
+        "why choose"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [
+        "affricate-seam"
+      ],
+      "raw_candidate_count": 665,
+      "group_count": 22,
+      "resegmented_group_count": 19,
+      "seam_preserving_group_count": 3,
+      "false_positive_resegmentations_at_10": 9,
+      "latency_seconds": 0.047137405003013555,
+      "baseline_exact": {
+        "raw_candidate_count": 38,
+        "group_count": 3,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0019318300037411973
+      },
+      "top_candidate": "why choose",
+      "top_candidate_cost": 4.146726,
+      "top_candidate_score": 0.194298,
+      "top_candidate_transformation_cost": 0.3,
+      "top_readings": [
+        "why choose",
+        "white use",
+        "why shoes",
+        "white sh whose",
+        "white sh shoes"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "white use",
+        "why shoes",
+        "white sh whose",
+        "white sh shoes",
+        "white sh ooze"
+      ],
+      "matched_transformations": [
+        "affricate-seam-collapse@2"
+      ]
+    },
+    {
+      "pair_index": 58,
+      "direction": "reverse",
+      "category": "connected",
+      "source": "why choose",
+      "expected": "white shoes",
+      "accepted": [
+        "white shoes"
+      ],
+      "rank": 2,
+      "reciprocal_rank": 0.5,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [
+        "affricate-seam"
+      ],
+      "raw_candidate_count": 533,
+      "group_count": 20,
+      "resegmented_group_count": 15,
+      "seam_preserving_group_count": 5,
+      "false_positive_resegmentations_at_10": 9,
+      "latency_seconds": 0.025196861002768856,
+      "baseline_exact": {
+        "raw_candidate_count": 31,
+        "group_count": 3,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0012155740041635
+      },
+      "top_candidate": "white use",
+      "top_candidate_cost": 3.849927,
+      "top_candidate_score": 0.206189,
+      "top_candidate_transformation_cost": 0.28,
+      "top_readings": [
+        "white use",
+        "white shoes",
+        "white yous",
+        "white sh choose",
+        "white sh whose"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented",
+        "resegmented"
+      ],
+      "false_positive_examples": [
+        "white use",
+        "white yous",
+        "white sh choose",
+        "white sh whose",
+        "white sh shoes"
+      ],
+      "matched_transformations": [
+        "affricate-seam-expansion@2"
+      ]
+    },
+    {
+      "pair_index": 59,
+      "direction": "forward",
+      "category": "exact",
+      "source": "yelp at",
+      "expected": "yell pat",
+      "accepted": [
+        "yell pat"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 4,
+      "group_count": 1,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 0,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.0003662390008685179,
+      "baseline_exact": {
+        "raw_candidate_count": 4,
+        "group_count": 1,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.00022589400032302365
+      },
+      "top_candidate": "yell pat",
+      "top_candidate_cost": 4.945014,
+      "top_candidate_score": 0.168208,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "yell pat"
+      ],
+      "top_boundary_relations": [
+        "resegmented"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 59,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "yell pat",
+      "expected": "yelp at",
+      "accepted": [
+        "yelp at"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 4,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.00022028400417184457,
+      "baseline_exact": {
+        "raw_candidate_count": 4,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.00021442299475893378
+      },
+      "top_candidate": "yelp at",
+      "top_candidate_cost": 3.984079,
+      "top_candidate_score": 0.200639,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "yelp at",
+        "yelle pat"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 60,
+      "direction": "forward",
+      "category": "exact",
+      "source": "your crimes",
+      "expected": "york rhymes",
+      "accepted": [
+        "york rhymes"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 14,
+      "group_count": 3,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 2,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.0007405819997075014,
+      "baseline_exact": {
+        "raw_candidate_count": 14,
+        "group_count": 3,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0006972299961489625
+      },
+      "top_candidate": "york rhymes",
+      "top_candidate_cost": 4.739387,
+      "top_candidate_score": 0.174235,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "york rhymes",
+        "you're crimes",
+        "yore crimes"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 60,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "york rhymes",
+      "expected": "your crimes",
+      "accepted": [
+        "your crimes"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 9,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.0004539930014288984,
+      "baseline_exact": {
+        "raw_candidate_count": 9,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0004689010020229034
+      },
+      "top_candidate": "your crimes",
+      "top_candidate_cost": 3.854142,
+      "top_candidate_score": 0.20601,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "your crimes",
+        "york rimes"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 61,
+      "direction": "forward",
+      "category": "exact",
+      "source": "youth read",
+      "expected": "you thread",
+      "accepted": [
+        "you thread"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 18,
+      "group_count": 3,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 2,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.0008779290001257323,
+      "baseline_exact": {
+        "raw_candidate_count": 18,
+        "group_count": 3,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0007658690010430291
+      },
+      "top_candidate": "you thread",
+      "top_candidate_cost": 3.681522,
+      "top_candidate_score": 0.213606,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "you thread",
+        "youth red",
+        "youth reed"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    },
+    {
+      "pair_index": 61,
+      "direction": "reverse",
+      "category": "exact",
+      "source": "you thread",
+      "expected": "youth read",
+      "accepted": [
+        "youth read"
+      ],
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "found_at_10": true,
+      "source_unknown_words": [],
+      "target_unknown_words": [],
+      "lexicon_coverable": true,
+      "processes": [],
+      "raw_candidate_count": 13,
+      "group_count": 2,
+      "resegmented_group_count": 1,
+      "seam_preserving_group_count": 1,
+      "false_positive_resegmentations_at_10": 0,
+      "latency_seconds": 0.00044163999700685963,
+      "baseline_exact": {
+        "raw_candidate_count": 13,
+        "group_count": 2,
+        "resegmented_group_count": 1,
+        "latency_seconds": 0.0004524200048763305
+      },
+      "top_candidate": "youth read",
+      "top_candidate_cost": 3.983356,
+      "top_candidate_score": 0.200668,
+      "top_candidate_transformation_cost": 0.0,
+      "top_readings": [
+        "youth read",
+        "u thread"
+      ],
+      "top_boundary_relations": [
+        "resegmented",
+        "homophone_respelling"
+      ],
+      "false_positive_examples": [],
+      "matched_transformations": []
+    }
+  ]
+}

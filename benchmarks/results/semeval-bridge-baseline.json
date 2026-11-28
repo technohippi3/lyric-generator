@@ -1,0 +1,389 @@
+{
+  "limit_per_type": 20,
+  "overall": {
+    "cases": 40,
+    "recall_at_10": 0.275,
+    "recall_at_20": 0.275,
+    "recall_at_50": 0.275,
+    "mrr": 0.12083333333333333,
+    "mean_inventory_terms": 38.2875
+  },
+  "homographic": {
+    "cases": 20,
+    "recall_at_10": 0.55,
+    "recall_at_20": 0.55,
+    "recall_at_50": 0.55,
+    "mrr": 0.24166666666666667,
+    "mean_inventory_terms": 35.65
+  },
+  "heterographic": {
+    "cases": 20,
+    "recall_at_10": 0.0,
+    "recall_at_20": 0.0,
+    "recall_at_50": 0.0,
+    "mrr": 0,
+    "mean_inventory_terms": 40.925
+  },
+  "cases": [
+    {
+      "kind": "homographic",
+      "id": "hom_2_9",
+      "target": "saving",
+      "rank": null,
+      "raw_bridge_count": 0,
+      "terms_a": 11,
+      "terms_b": 1
+    },
+    {
+      "kind": "homographic",
+      "id": "hom_3_7",
+      "target": "sting",
+      "rank": null,
+      "raw_bridge_count": 0,
+      "terms_a": 74,
+      "terms_b": 0
+    },
+    {
+      "kind": "homographic",
+      "id": "hom_4_5",
+      "target": "entrenched",
+      "rank": null,
+      "raw_bridge_count": 0,
+      "terms_a": 5,
+      "terms_b": 11
+    },
+    {
+      "kind": "homographic",
+      "id": "hom_5_15",
+      "target": "forge",
+      "rank": 4,
+      "raw_bridge_count": 86,
+      "terms_a": 12,
+      "terms_b": 49
+    },
+    {
+      "kind": "homographic",
+      "id": "hom_7_14",
+      "target": "hit",
+      "rank": 3,
+      "raw_bridge_count": 328,
+      "terms_a": 100,
+      "terms_b": 46
+    },
+    {
+      "kind": "homographic",
+      "id": "hom_8_17",
+      "target": "vault",
+      "rank": 2,
+      "raw_bridge_count": 101,
+      "terms_a": 12,
+      "terms_b": 40
+    },
+    {
+      "kind": "homographic",
+      "id": "hom_9_11",
+      "target": "deep",
+      "rank": null,
+      "raw_bridge_count": 3,
+      "terms_a": 54,
+      "terms_b": 8
+    },
+    {
+      "kind": "homographic",
+      "id": "hom_10_13",
+      "target": "pin",
+      "rank": null,
+      "raw_bridge_count": 0,
+      "terms_a": 0,
+      "terms_b": 19
+    },
+    {
+      "kind": "homographic",
+      "id": "hom_11_9",
+      "target": "licked",
+      "rank": 3,
+      "raw_bridge_count": 5,
+      "terms_a": 54,
+      "terms_b": 38
+    },
+    {
+      "kind": "homographic",
+      "id": "hom_14_14",
+      "target": "admitted",
+      "rank": 2,
+      "raw_bridge_count": 256,
+      "terms_a": 77,
+      "terms_b": 45
+    },
+    {
+      "kind": "homographic",
+      "id": "hom_15_15",
+      "target": "toasted",
+      "rank": 3,
+      "raw_bridge_count": 28,
+      "terms_a": 27,
+      "terms_b": 20
+    },
+    {
+      "kind": "homographic",
+      "id": "hom_16_13",
+      "target": "plant",
+      "rank": 2,
+      "raw_bridge_count": 453,
+      "terms_a": 100,
+      "terms_b": 100
+    },
+    {
+      "kind": "homographic",
+      "id": "hom_18_8",
+      "target": "squares",
+      "rank": 1,
+      "raw_bridge_count": 23,
+      "terms_a": 23,
+      "terms_b": 55
+    },
+    {
+      "kind": "homographic",
+      "id": "hom_19_3",
+      "target": "grave",
+      "rank": null,
+      "raw_bridge_count": 2,
+      "terms_a": 12,
+      "terms_b": 77
+    },
+    {
+      "kind": "homographic",
+      "id": "hom_20_17",
+      "target": "outlet",
+      "rank": 2,
+      "raw_bridge_count": 63,
+      "terms_a": 46,
+      "terms_b": 42
+    },
+    {
+      "kind": "homographic",
+      "id": "hom_21_9",
+      "target": "draw",
+      "rank": null,
+      "raw_bridge_count": 49,
+      "terms_a": 37,
+      "terms_b": 69
+    },
+    {
+      "kind": "homographic",
+      "id": "hom_22_15",
+      "target": "snorted",
+      "rank": 3,
+      "raw_bridge_count": 82,
+      "terms_a": 10,
+      "terms_b": 22
+    },
+    {
+      "kind": "homographic",
+      "id": "hom_23_7",
+      "target": "burning",
+      "rank": null,
+      "raw_bridge_count": 0,
+      "terms_a": 7,
+      "terms_b": 0
+    },
+    {
+      "kind": "homographic",
+      "id": "hom_26_15",
+      "target": "spell",
+      "rank": 4,
+      "raw_bridge_count": 5,
+      "terms_a": 16,
+      "terms_b": 30
+    },
+    {
+      "kind": "homographic",
+      "id": "hom_27_10",
+      "target": "bounce",
+      "rank": null,
+      "raw_bridge_count": 212,
+      "terms_a": 48,
+      "terms_b": 29
+    },
+    {
+      "kind": "heterographic",
+      "id": "het_1_14",
+      "target": "alleged / ledge",
+      "rank": null,
+      "raw_bridge_count": 2,
+      "terms_a": 33,
+      "terms_b": 50
+    },
+    {
+      "kind": "heterographic",
+      "id": "het_2_13",
+      "target": "coolly / cooly",
+      "rank": null,
+      "raw_bridge_count": 0,
+      "terms_a": 3,
+      "terms_b": 38
+    },
+    {
+      "kind": "heterographic",
+      "id": "het_4_11",
+      "target": "orifice / office",
+      "rank": null,
+      "raw_bridge_count": 302,
+      "terms_a": 100,
+      "terms_b": 100
+    },
+    {
+      "kind": "heterographic",
+      "id": "het_5_5",
+      "target": "gnus / news",
+      "rank": null,
+      "raw_bridge_count": 24,
+      "terms_a": 70,
+      "terms_b": 63
+    },
+    {
+      "kind": "heterographic",
+      "id": "het_7_6",
+      "target": "harried / hairy",
+      "rank": null,
+      "raw_bridge_count": 0,
+      "terms_a": 12,
+      "terms_b": 100
+    },
+    {
+      "kind": "heterographic",
+      "id": "het_9_6",
+      "target": "stairing / stare",
+      "rank": null,
+      "raw_bridge_count": 12,
+      "terms_a": 62,
+      "terms_b": 39
+    },
+    {
+      "kind": "heterographic",
+      "id": "het_11_13",
+      "target": "archly / arch",
+      "rank": null,
+      "raw_bridge_count": 0,
+      "terms_a": 4,
+      "terms_b": 74
+    },
+    {
+      "kind": "heterographic",
+      "id": "het_12_12",
+      "target": "Hz / hurt",
+      "rank": null,
+      "raw_bridge_count": 0,
+      "terms_a": 0,
+      "terms_b": 62
+    },
+    {
+      "kind": "heterographic",
+      "id": "het_13_24",
+      "target": "dyed / die",
+      "rank": null,
+      "raw_bridge_count": 24,
+      "terms_a": 63,
+      "terms_b": 22
+    },
+    {
+      "kind": "heterographic",
+      "id": "het_15_3",
+      "target": "knows / nose",
+      "rank": null,
+      "raw_bridge_count": 0,
+      "terms_a": 0,
+      "terms_b": 83
+    },
+    {
+      "kind": "heterographic",
+      "id": "het_16_11",
+      "target": "maid / made",
+      "rank": null,
+      "raw_bridge_count": 0,
+      "terms_a": 43,
+      "terms_b": 7
+    },
+    {
+      "kind": "heterographic",
+      "id": "het_17_7",
+      "target": "knowingly / no",
+      "rank": null,
+      "raw_bridge_count": 0,
+      "terms_a": 3,
+      "terms_b": 9
+    },
+    {
+      "kind": "heterographic",
+      "id": "het_19_16",
+      "target": "octave / active",
+      "rank": null,
+      "raw_bridge_count": 0,
+      "terms_a": 31,
+      "terms_b": 22
+    },
+    {
+      "kind": "heterographic",
+      "id": "het_22_17",
+      "target": "punctually / puncture",
+      "rank": null,
+      "raw_bridge_count": 0,
+      "terms_a": 2,
+      "terms_b": 64
+    },
+    {
+      "kind": "heterographic",
+      "id": "het_24_6",
+      "target": "psalms / arm",
+      "rank": null,
+      "raw_bridge_count": 2,
+      "terms_a": 13,
+      "terms_b": 42
+    },
+    {
+      "kind": "heterographic",
+      "id": "het_25_7",
+      "target": "thick / sick",
+      "rank": null,
+      "raw_bridge_count": 1,
+      "terms_a": 9,
+      "terms_b": 100
+    },
+    {
+      "kind": "heterographic",
+      "id": "het_28_10",
+      "target": "soled / sell",
+      "rank": null,
+      "raw_bridge_count": 218,
+      "terms_a": 34,
+      "terms_b": 79
+    },
+    {
+      "kind": "heterographic",
+      "id": "het_31_14",
+      "target": "hostel / hostile",
+      "rank": null,
+      "raw_bridge_count": 0,
+      "terms_a": 0,
+      "terms_b": 72
+    },
+    {
+      "kind": "heterographic",
+      "id": "het_33_24",
+      "target": "accord / chord",
+      "rank": null,
+      "raw_bridge_count": 80,
+      "terms_a": 32,
+      "terms_b": 75
+    },
+    {
+      "kind": "heterographic",
+      "id": "het_34_16",
+      "target": "knotty / naughty",
+      "rank": null,
+      "raw_bridge_count": 1,
+      "terms_a": 15,
+      "terms_b": 7
+    }
+  ]
+}

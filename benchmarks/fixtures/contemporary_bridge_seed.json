@@ -1,0 +1,20 @@
+{
+  "metadata": "provisional contemporary bridge seed fixture; gold answers written before engine inspection and intended for replacement or review by the operator",
+  "cases": [
+    {"id": "religion-crypto-genesis", "type": "polysemy", "target": "genesis", "domains": {"a": ["christianity", "bible", "church", "gospel", "faith", "scripture"], "b": ["cryptocurrency", "bitcoin", "blockchain", "wallet", "mining", "ledger"]}},
+    {"id": "religion-crypto-fork", "type": "polysemy", "target": "fork", "domains": {"a": ["christianity", "schism", "church", "doctrine", "denomination", "heresy"], "b": ["cryptocurrency", "bitcoin", "blockchain", "protocol", "mining", "consensus"]}},
+    {"id": "religion-crypto-keys", "type": "polysemy", "target": "keys", "domains": {"a": ["christianity", "heaven", "peter", "church", "faith", "scripture"], "b": ["cryptocurrency", "wallet", "encryption", "custody", "signature", "seed phrase"]}},
+    {"id": "religion-crypto-redeem", "type": "polysemy", "target": "redeem", "domains": {"a": ["christianity", "salvation", "sin", "grace", "church", "gospel"], "b": ["cryptocurrency", "coupon", "voucher", "token", "exchange", "reward"]}},
+    {"id": "religion-finance-prophet-profit", "type": "soundalike", "pun": "prophet", "target": "profit", "domains": {"a": ["christianity", "scripture", "prophecy", "religion", "church", "revelation"], "b": ["finance", "trading", "market", "investment", "revenue", "crypto"]}},
+    {"id": "cooking-crypto-steak-stake", "type": "soundalike", "pun": "steak", "target": "stake", "domains": {"a": ["cooking", "grilling", "meat", "restaurant", "beef", "dinner"], "b": ["cryptocurrency", "validator", "mining", "ethereum", "protocol", "yield"]}},
+    {"id": "cooking-programming-hash", "type": "polysemy", "target": "hash", "domains": {"a": ["cooking", "breakfast", "potato", "chopping", "diner", "recipe"], "b": ["programming", "cryptography", "database", "algorithm", "software", "checksum"]}},
+    {"id": "cooking-programming-batch", "type": "polysemy", "target": "batch", "domains": {"a": ["cooking", "baking", "cookies", "recipe", "kitchen", "dough"], "b": ["programming", "processing", "data", "job", "pipeline", "computing"]}},
+    {"id": "cooking-programming-server", "type": "polysemy", "target": "server", "domains": {"a": ["restaurant", "cooking", "waiter", "dining", "kitchen", "table"], "b": ["programming", "network", "computer", "backend", "hosting", "software"]}},
+    {"id": "baseball-music-pitch", "type": "polysemy", "target": "pitch", "domains": {"a": ["baseball", "pitcher", "mound", "inning", "batting", "catcher"], "b": ["music", "singing", "melody", "tone", "frequency", "harmony"]}},
+    {"id": "baseball-music-score", "type": "polysemy", "target": "score", "domains": {"a": ["baseball", "inning", "run", "umpire", "batting", "league"], "b": ["music", "composition", "orchestra", "notation", "composer", "soundtrack"]}},
+    {"id": "sailing-finance-anchor", "type": "polysemy", "target": "anchor", "domains": {"a": ["sailing", "boat", "harbor", "mooring", "ship", "nautical"], "b": ["finance", "news", "broadcast", "investment", "market", "stability"]}},
+    {"id": "poker-geometry-straight", "type": "polysemy", "target": "straight", "domains": {"a": ["poker", "cards", "flush", "hand", "betting", "casino"], "b": ["geometry", "line", "angle", "curve", "mathematics", "shape"]}},
+    {"id": "poker-geometry-flush", "type": "polysemy", "target": "flush", "domains": {"a": ["poker", "cards", "suit", "hand", "betting", "casino"], "b": ["geometry", "alignment", "surface", "plane", "carpentry", "level"]}},
+    {"id": "law-printing-case", "type": "polysemy", "target": "case", "domains": {"a": ["law", "trial", "court", "lawsuit", "judge", "evidence"], "b": ["printing", "type", "typography", "letterpress", "font", "compositor"]}}
+  ]
+}
