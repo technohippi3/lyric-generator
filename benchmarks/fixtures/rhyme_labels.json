@@ -1,0 +1,446 @@
+{
+ "labeler": "agent-blind-to-scoring-key",
+ "note": "Single-labeler judgment; widths are perceived syllable correspondence, 0 for non-rhymes.",
+ "labels": {
+  "rl001": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl002": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl003": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl004": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl005": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl006": {
+   "is_rhyme": "yes",
+   "width": 2
+  },
+  "rl007": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl008": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl009": {
+   "is_rhyme": "marginal",
+   "width": 1
+  },
+  "rl010": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl011": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl012": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl013": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl014": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl015": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl016": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl017": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl018": {
+   "is_rhyme": "yes",
+   "width": 4
+  },
+  "rl019": {
+   "is_rhyme": "yes",
+   "width": 2
+  },
+  "rl020": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl021": {
+   "is_rhyme": "yes",
+   "width": 3
+  },
+  "rl022": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl023": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl024": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl025": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl026": {
+   "is_rhyme": "marginal",
+   "width": 1
+  },
+  "rl027": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl028": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl029": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl030": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl031": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl032": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl033": {
+   "is_rhyme": "yes",
+   "width": 2
+  },
+  "rl034": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl035": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl036": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl037": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl038": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl039": {
+   "is_rhyme": "yes",
+   "width": 2
+  },
+  "rl040": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl041": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl042": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl043": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl044": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl045": {
+   "is_rhyme": "marginal",
+   "width": 1
+  },
+  "rl046": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl047": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl048": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl049": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl050": {
+   "is_rhyme": "yes",
+   "width": 2
+  },
+  "rl051": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl052": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl053": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl054": {
+   "is_rhyme": "marginal",
+   "width": 1
+  },
+  "rl055": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl056": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl057": {
+   "is_rhyme": "yes",
+   "width": 2
+  },
+  "rl058": {
+   "is_rhyme": "marginal",
+   "width": 1
+  },
+  "rl059": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl060": {
+   "is_rhyme": "yes",
+   "width": 2
+  },
+  "rl061": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl062": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl063": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl064": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl065": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl066": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl067": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl068": {
+   "is_rhyme": "marginal",
+   "width": 1
+  },
+  "rl069": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl070": {
+   "is_rhyme": "yes",
+   "width": 3
+  },
+  "rl071": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl072": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl073": {
+   "is_rhyme": "yes",
+   "width": 2
+  },
+  "rl074": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl075": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl076": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl077": {
+   "is_rhyme": "yes",
+   "width": 2
+  },
+  "rl078": {
+   "is_rhyme": "marginal",
+   "width": 1
+  },
+  "rl079": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl080": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl081": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl082": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl083": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl084": {
+   "is_rhyme": "yes",
+   "width": 2
+  },
+  "rl085": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl086": {
+   "is_rhyme": "marginal",
+   "width": 1
+  },
+  "rl087": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl088": {
+   "is_rhyme": "marginal",
+   "width": 1
+  },
+  "rl089": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl090": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl091": {
+   "is_rhyme": "marginal",
+   "width": 1
+  },
+  "rl092": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl093": {
+   "is_rhyme": "yes",
+   "width": 2
+  },
+  "rl094": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl095": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl096": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl097": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl098": {
+   "is_rhyme": "marginal",
+   "width": 1
+  },
+  "rl099": {
+   "is_rhyme": "marginal",
+   "width": 1
+  },
+  "rl100": {
+   "is_rhyme": "yes",
+   "width": 2
+  },
+  "rl101": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl102": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl103": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl104": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl105": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl106": {
+   "is_rhyme": "marginal",
+   "width": 1
+  },
+  "rl107": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl108": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl109": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl110": {
+   "is_rhyme": "yes",
+   "width": 1
+  }
+ }
+}
