@@ -86,10 +86,14 @@ def _score_rhyme_sequences_at_anchor(a: tuple[str, ...], b: tuple[str, ...], anc
     # Stress compatibility gates rhyme quality but cannot by itself create a
     # rhyme: two unrelated stressed monosyllables should remain weak even when
     # their metrical shapes match exactly.
+    # The vowel is the rhyme in this genre: coda consonants modulate how
+    # clean a rhyme is, but performer rhymes routinely ignore or mismatch
+    # codas (take/gate, sun/come, do/crews) while never tolerating a vowel
+    # mismatch. The weights reflect that hierarchy.
     if open_syllable_pair:
         raw_strength = 0.90 * vowel_corr + 0.10 * stress_compat
     else:
-        raw_strength = 0.52 * vowel_corr + 0.38 * consonant_corr + 0.10 * stress_compat
+        raw_strength = 0.65 * vowel_corr + 0.25 * consonant_corr + 0.10 * stress_compat
     strength = raw_strength * (0.65 + 0.35 * length_ratio)
 
     anchor_vowel_corr = 0.0
@@ -101,7 +105,7 @@ def _score_rhyme_sequences_at_anchor(a: tuple[str, ...], b: tuple[str, ...], anc
         classification = "multisyllabic_perfect"
     elif exact:
         classification = "perfect"
-    elif strength >= 0.68 and anchor_vowel_corr >= 0.7 and (consonant_corr >= 0.55 if not open_syllable_pair else vowel_corr >= 0.85):
+    elif strength >= 0.68 and anchor_vowel_corr >= 0.85 and (vowel_corr >= 0.85 if open_syllable_pair else True):
         classification = "slant"
     elif vowel_corr >= 0.78 and consonant_corr < 0.58:
         classification = "assonance"
