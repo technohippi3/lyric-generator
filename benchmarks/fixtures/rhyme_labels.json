@@ -1,6 +1,6 @@
 {
  "labeler": "agent-blind-to-scoring-key",
- "note": "Single-labeler judgment; widths are perceived syllable correspondence, 0 for non-rhymes.",
+ "note": "Single-labeler judgment, blind to system output at labeling time. Widths are perceptually salient syllable correspondence, 0 for non-rhymes. Strata: rl001-rl110 detected end pairs (biased toward strong pairs in long songs), rl111-rl150 rejected end candidates, rl151-rl175 detected internal pairs.",
  "labels": {
   "rl001": {
    "is_rhyme": "no",
@@ -439,6 +439,266 @@
    "width": 1
   },
   "rl110": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl111": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl112": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl113": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl114": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl115": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl116": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl117": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl118": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl119": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl120": {
+   "is_rhyme": "marginal",
+   "width": 1
+  },
+  "rl121": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl122": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl123": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl124": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl125": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl126": {
+   "is_rhyme": "marginal",
+   "width": 1
+  },
+  "rl127": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl128": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl129": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl130": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl131": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl132": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl133": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl134": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl135": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl136": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl137": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl138": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl139": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl140": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl141": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl142": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl143": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl144": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl145": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl146": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl147": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl148": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl149": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl150": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl151": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl152": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl153": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl154": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl155": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl156": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl157": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl158": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl159": {
+   "is_rhyme": "marginal",
+   "width": 1
+  },
+  "rl160": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl161": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl162": {
+   "is_rhyme": "marginal",
+   "width": 1
+  },
+  "rl163": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl164": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl165": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl166": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl167": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl168": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl169": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl170": {
+   "is_rhyme": "yes",
+   "width": 3
+  },
+  "rl171": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl172": {
+   "is_rhyme": "yes",
+   "width": 1
+  },
+  "rl173": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl174": {
+   "is_rhyme": "no",
+   "width": 0
+  },
+  "rl175": {
    "is_rhyme": "yes",
    "width": 1
   }

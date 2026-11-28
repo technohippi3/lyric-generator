@@ -1,5 +1,5 @@
 {
-  "labeling_instructions": "For each pair, label is_rhyme yes/no/marginal as a performer would use it, plus perceived width in syllables. Do not consult the scoring key until labeling is complete.",
+  "labeling_instructions": "For each pair, judge whether a performer could use it as an end or internal rhyme: yes / marginal / no. Width is the count of syllables whose correspondence is perceptually salient to a listener, not merely phonetically present. Do not consult system output while labeling.",
   "pairs": [
     {
       "pair_id": "rl001",
@@ -8,7 +8,8 @@
       "span_a": "strong ball",
       "span_b": "other crews",
       "text_a": "Where cowards die and the strong ball",
-      "text_b": "Flossin' but have caution, we collide with other crews"
+      "text_b": "Flossin' but have caution, we collide with other crews",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl002",
@@ -17,7 +18,8 @@
       "span_a": "her moms",
       "span_b": "his arms",
       "text_a": "Now Brenda really never knew her moms",
-      "text_b": "And her dad was a junkie, puttin' death into his arms"
+      "text_b": "And her dad was a junkie, puttin' death into his arms",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl003",
@@ -26,7 +28,8 @@
       "span_a": "wrong guy",
       "span_b": "too fly",
       "text_a": "You picked the wrong guy",
-      "text_b": "Baby if you're too fly"
+      "text_b": "Baby if you're too fly",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl004",
@@ -35,7 +38,8 @@
       "span_a": "to keep",
       "span_b": "trash heap",
       "text_a": "She didn't know what to throw away and what to keep",
-      "text_b": "She wrapped the baby up and threw him in a trash heap"
+      "text_b": "She wrapped the baby up and threw him in a trash heap",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl005",
@@ -44,7 +48,8 @@
       "span_a": "no man",
       "span_b": "back down",
       "text_a": "It's Westside, so you know the Row won't bow down to no man",
-      "text_b": "From Oakland to Sac-town, the Bay Area and back down"
+      "text_b": "From Oakland to Sac-town, the Bay Area and back down",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl006",
@@ -53,7 +58,8 @@
       "span_a": "i'm dreamin",
       "span_b": "with thievin",
       "text_a": "Pictures of my birth on this Earth is what I'm dreamin'",
-      "text_b": "I'm seein' mo' reasons for me to proceed with thievin'"
+      "text_b": "I'm seein' mo' reasons for me to proceed with thievin'",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl007",
@@ -62,7 +68,8 @@
       "span_a": "you on",
       "span_b": "til dawn",
       "text_a": "Needin' work, and I ain't the nigga to put you on",
-      "text_b": "When I was broke, I had to hustle 'til dawn"
+      "text_b": "When I was broke, I had to hustle 'til dawn",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl008",
@@ -71,7 +78,8 @@
       "span_a": "and dropped",
       "span_b": "and locked",
       "text_a": "And your pop stars popped and get mopped and dropped",
-      "text_b": "All your fake-ass East Coast props brainstormed and locked"
+      "text_b": "All your fake-ass East Coast props brainstormed and locked",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl009",
@@ -80,7 +88,8 @@
       "span_a": "it baby",
       "span_b": "california dreamin",
       "text_a": "Shake it, shake it, baby",
-      "text_b": "Out on bail, fresh out of jail, California dreamin'"
+      "text_b": "Out on bail, fresh out of jail, California dreamin'",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl010",
@@ -89,7 +98,8 @@
       "span_a": "ya gone",
       "span_b": "goes on",
       "text_a": "Thinking I don't wanna die all alone, but now ya gone",
-      "text_b": "'Cause life goes on"
+      "text_b": "'Cause life goes on",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl011",
@@ -98,7 +108,8 @@
       "span_a": "the sun",
       "span_b": "i come",
       "text_a": "Will I survive 'til the mornin' to see the sun",
-      "text_b": "Please Lord forgive me for my sins, 'cause here I come"
+      "text_b": "Please Lord forgive me for my sins, 'cause here I come",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl012",
@@ -107,7 +118,8 @@
       "span_a": "i dip",
       "span_b": "don't slip",
       "text_a": "Fingertips on the hips as I dip",
-      "text_b": "Gotta get a tight grip, don't slip"
+      "text_b": "Gotta get a tight grip, don't slip",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl013",
@@ -116,7 +128,8 @@
       "span_a": "and die",
       "span_b": "that's right",
       "text_a": "Only in Cali where we riot, not rally, to live and die",
-      "text_b": "In LA, we wearin' Chucks, not Ballys (yeah, that's right)"
+      "text_b": "In LA, we wearin' Chucks, not Ballys (yeah, that's right)",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl014",
@@ -125,7 +138,8 @@
       "span_a": "it's ruined",
       "span_b": "ghetto gospel",
       "text_a": "I hope we see the light before it's ruined",
-      "text_b": "(Ghetto gospel)"
+      "text_b": "(Ghetto gospel)",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl015",
@@ -134,7 +148,8 @@
       "span_a": "and done",
       "span_b": "a blunt",
       "text_a": "And when it's said and done",
-      "text_b": "But am I less holy, 'cause I chose to puff a blunt"
+      "text_b": "But am I less holy, 'cause I chose to puff a blunt",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl016",
@@ -143,7 +158,8 @@
       "span_a": "the streets",
       "span_b": "little kids",
       "text_a": "17 years old, kicked out on the streets",
-      "text_b": "We was poorer than the other little kids"
+      "text_b": "We was poorer than the other little kids",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl017",
@@ -152,7 +168,8 @@
       "span_a": "goes on",
       "span_b": "my jaws",
       "text_a": "M n\u2014, we the last ones left, but life goes on",
-      "text_b": "As I bail through the empty halls, breath stinkin' in my jaws"
+      "text_b": "As I bail through the empty halls, breath stinkin' in my jaws",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl018",
@@ -161,7 +178,8 @@
       "span_a": "makin changes",
       "span_b": "distant strangers",
       "text_a": "We gotta start makin' changes",
-      "text_b": "Learn to see me as a brother instead of two distant strangers"
+      "text_b": "Learn to see me as a brother instead of two distant strangers",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl019",
@@ -170,7 +188,8 @@
       "span_a": "they're illin",
       "span_b": "cap peelin",
       "text_a": "Can't reach the children 'cause they're illin'",
-      "text_b": "Addicted to killin' and the appeal from the cap peelin'"
+      "text_b": "Addicted to killin' and the appeal from the cap peelin'",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl020",
@@ -179,7 +198,8 @@
       "span_a": "wild west",
       "span_b": "your chest",
       "text_a": "Now let me welcome everybody to the Wild Wild West",
-      "text_b": "The track hits your eardrum like a slug to your chest"
+      "text_b": "The track hits your eardrum like a slug to your chest",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl021",
@@ -188,7 +208,8 @@
       "span_a": "laid back",
       "span_b": "attack jack",
       "text_a": "Work me like a slave while they laid back",
-      "text_b": "I can't hold back, it's time to attack jack"
+      "text_b": "I can't hold back, it's time to attack jack",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl022",
@@ -197,7 +218,8 @@
       "span_a": "said so",
       "span_b": "death row",
       "text_a": "Now it's on and it's on because I said so",
-      "text_b": "Can't trust a bitch in the business so I got with Death Row"
+      "text_b": "Can't trust a bitch in the business so I got with Death Row",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl023",
@@ -206,7 +228,8 @@
       "span_a": "to rise",
       "span_b": "the 9",
       "text_a": "It was my only wish to rise",
-      "text_b": "When it's time to ride, I was the first off this side, give me the 9"
+      "text_b": "When it's time to ride, I was the first off this side, give me the 9",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl024",
@@ -215,7 +238,8 @@
       "span_a": "huey said",
       "span_b": "huey's dead",
       "text_a": "It's time to fight back that's what Huey said",
-      "text_b": "Two shots in the dark, now Huey's dead"
+      "text_b": "Two shots in the dark, now Huey's dead",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl025",
@@ -224,7 +248,8 @@
       "span_a": "you did",
       "span_b": "i feel",
       "text_a": "To keep me happy there's no limit to the things you did",
-      "text_b": "There are no words that can express how I feel"
+      "text_b": "There are no words that can express how I feel",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl026",
@@ -233,7 +258,8 @@
       "span_a": "my chest",
       "span_b": "he's deceased",
       "text_a": "Until I got that Thug Life tatted on my chest",
-      "text_b": "No longer with us, he's deceased"
+      "text_b": "No longer with us, he's deceased",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl027",
@@ -242,7 +268,8 @@
       "span_a": "that",
       "span_b": "it",
       "text_a": "Through every dark night, there's a bright day after that",
-      "text_b": "Keep your head up, and handle it"
+      "text_b": "Keep your head up, and handle it",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl028",
@@ -251,7 +278,8 @@
       "span_a": "hemp be",
       "span_b": "servin fiends",
       "text_a": "We in that sunshine state where the bomb-ass hemp be",
-      "text_b": "Lean mean money-making-machines servin' fiends"
+      "text_b": "Lean mean money-making-machines servin' fiends",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl029",
@@ -260,7 +288,8 @@
       "span_a": "gotta take",
       "span_b": "the gate",
       "text_a": "To this shit I don't got be the shit I gotta take",
-      "text_b": "Dealin' with fate, hopin' God don't close the gate"
+      "text_b": "Dealin' with fate, hopin' God don't close the gate",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl030",
@@ -269,7 +298,8 @@
       "span_a": "incoming call",
       "span_b": "you recall",
       "text_a": "Ring, ring, ring, quiet y'all, incoming call",
-      "text_b": "We used to do them as adolescents, do you recall?"
+      "text_b": "We used to do them as adolescents, do you recall?",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl031",
@@ -278,7 +308,8 @@
       "span_a": "it is",
       "span_b": "for us",
       "text_a": "But things changed, that's the way it is",
-      "text_b": "That's just the way it is (that's just the way it is for us)"
+      "text_b": "That's just the way it is (that's just the way it is for us)",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl032",
@@ -287,7 +318,8 @@
       "span_a": "don't matter",
       "span_b": "the ladder",
       "text_a": "You ask why, it don't matter",
-      "text_b": "Now everybodys looking for the ladder"
+      "text_b": "Now everybodys looking for the ladder",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl033",
@@ -296,7 +328,8 @@
       "span_a": "in silence",
       "span_b": "of tyrants",
       "text_a": "All we know is violence, do the job in silence",
-      "text_b": "Walk the city streets like a rat pack of tyrants"
+      "text_b": "Walk the city streets like a rat pack of tyrants",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl034",
@@ -305,7 +338,8 @@
       "span_a": "back down",
       "span_b": "that's right",
       "text_a": "From Oakland to Sac-town, the Bay Area and back down",
-      "text_b": "In the city of good ol' Watts (that's right)"
+      "text_b": "In the city of good ol' Watts (that's right)",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl035",
@@ -314,7 +348,8 @@
       "span_a": "oh ah-ah",
       "span_b": "world oh-hah",
       "text_a": "It's just me against the world baby (oh, ah-ah)",
-      "text_b": "It's just me against the world (oh-hah)"
+      "text_b": "It's just me against the world (oh-hah)",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl036",
@@ -323,7 +358,8 @@
       "span_a": "your knot",
       "span_b": "and dropped",
       "text_a": "With a 15-shot cocked Glock to your knot",
-      "text_b": "And your pop stars popped and get mopped and dropped"
+      "text_b": "And your pop stars popped and get mopped and dropped",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl037",
@@ -332,7 +368,8 @@
       "span_a": "the phone",
       "span_b": "gat again",
       "text_a": "Can't use the phone",
-      "text_b": "Ain't scared to use my gat again"
+      "text_b": "Ain't scared to use my gat again",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl038",
@@ -341,7 +378,8 @@
       "span_a": "get discouraged",
       "span_b": "role model",
       "text_a": "Even now I get discouraged",
-      "text_b": "I refuse to be a role model"
+      "text_b": "I refuse to be a role model",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl039",
@@ -350,7 +388,8 @@
       "span_a": "getting crazy",
       "span_b": "wanting babies",
       "text_a": "See this Tanqueray influenced me to getting crazy",
-      "text_b": "Disillusioned lately, I've been really wanting babies"
+      "text_b": "Disillusioned lately, I've been really wanting babies",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl040",
@@ -359,7 +398,8 @@
       "span_a": "your jewels",
       "span_b": "the rules",
       "text_a": "We keep on comin' while we runnin' for your jewels",
-      "text_b": "Steady gunnin', keep on bustin' at them fools, you know the rules"
+      "text_b": "Steady gunnin', keep on bustin' at them fools, you know the rules",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl041",
@@ -368,7 +408,8 @@
       "span_a": "you're gone",
       "span_b": "goes on",
       "text_a": "And brothers, miss ya while you're gone",
-      "text_b": "Life goes on"
+      "text_b": "Life goes on",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl042",
@@ -377,7 +418,8 @@
       "span_a": "shake it",
       "span_b": "that's right",
       "text_a": "Shake it, shake it, shake it, shake it",
-      "text_b": "In LA, we wearin' Chucks, not Ballys (yeah, that's right)"
+      "text_b": "In LA, we wearin' Chucks, not Ballys (yeah, that's right)",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl043",
@@ -386,7 +428,8 @@
       "span_a": "we do",
       "span_b": "other crews",
       "text_a": "Dressed in Locs and Khaki suits, and ride is what we do",
-      "text_b": "Flossin' but have caution, we collide with other crews"
+      "text_b": "Flossin' but have caution, we collide with other crews",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl044",
@@ -395,7 +438,8 @@
       "span_a": "bitches bleed",
       "span_b": "made it",
       "text_a": "Sure as some bitches bleed",
-      "text_b": "At the time I contemplate the way that God made it"
+      "text_b": "At the time I contemplate the way that God made it",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl045",
@@ -404,7 +448,8 @@
       "span_a": "to rest",
       "span_b": "he's deceased",
       "text_a": "Inside my mind, couldn't find a place to rest",
-      "text_b": "No longer with us, he's deceased"
+      "text_b": "No longer with us, he's deceased",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl046",
@@ -413,7 +458,8 @@
       "span_a": "as kids",
       "span_b": "it is",
       "text_a": "I'd love to go back to when we played as kids",
-      "text_b": "But things changed, that's the way it is"
+      "text_b": "But things changed, that's the way it is",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl047",
@@ -422,7 +468,8 @@
       "span_a": "follow me",
       "span_b": "quick see",
       "text_a": "(Do you wanna ride or die?) Follow me!",
-      "text_b": "Hail Mary, nigga, run quick, see"
+      "text_b": "Hail Mary, nigga, run quick, see",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl048",
@@ -431,7 +478,8 @@
       "span_a": "sellin drugs",
       "span_b": "as thugs",
       "text_a": "Just me and you on a one-way trip to prison, sellin' drugs",
-      "text_b": "We all wrapped up in this livin', life as thugs"
+      "text_b": "We all wrapped up in this livin', life as thugs",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl049",
@@ -440,7 +488,8 @@
       "span_a": "it sad",
       "span_b": "all back",
       "text_a": "Tell me, do you see that old lady, ain't it sad?",
-      "text_b": "Wonder, if they take it all back"
+      "text_b": "Wonder, if they take it all back",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl050",
@@ -449,7 +498,8 @@
       "span_a": "mouths open",
       "span_b": "clouds hopin",
       "text_a": "With your mouths open",
-      "text_b": "Tryna come up off of me, you in the clouds hopin'"
+      "text_b": "Tryna come up off of me, you in the clouds hopin'",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl051",
@@ -458,7 +508,8 @@
       "span_a": "throw grams",
       "span_b": "slow jam",
       "text_a": "Famous because we throw grams",
-      "text_b": "Bumpin' and grindin' like a slow jam"
+      "text_b": "Bumpin' and grindin' like a slow jam",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl052",
@@ -467,7 +518,8 @@
       "span_a": "cuffed up",
       "span_b": "get em",
       "text_a": "Cuffed up",
-      "text_b": "And when I get 'em"
+      "text_b": "And when I get 'em",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl053",
@@ -476,7 +528,8 @@
       "span_a": "they own",
       "span_b": "all alone",
       "text_a": "And uh, to all the ladies havin' babies on they own",
-      "text_b": "I know it's kinda rough and you're feelin' all alone"
+      "text_b": "I know it's kinda rough and you're feelin' all alone",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl054",
@@ -485,7 +538,8 @@
       "span_a": "what's up",
       "span_b": "i rip",
       "text_a": "Come on, come on (What's up)",
-      "text_b": "Plus, Puffy tryna see me, weak hearts I rip"
+      "text_b": "Plus, Puffy tryna see me, weak hearts I rip",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl055",
@@ -494,7 +548,8 @@
       "span_a": "me bleed",
       "span_b": "for it",
       "text_a": "I'd rather die before they capture me, watch me bleed",
-      "text_b": "Thuggin' for life, and if you right, then nigga die for it"
+      "text_b": "Thuggin' for life, and if you right, then nigga die for it",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl056",
@@ -503,7 +558,8 @@
       "span_a": "don't slip",
       "span_b": "her lips",
       "text_a": "Gotta get a tight grip, don't slip",
-      "text_b": "I love the way she licks her lips"
+      "text_b": "I love the way she licks her lips",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl057",
@@ -512,7 +568,8 @@
       "span_a": "heap bawlin",
       "span_b": "her callin",
       "text_a": "Now the baby's in the trash heap, bawlin'",
-      "text_b": "Mama can't help her, but it hurts to hear her callin'"
+      "text_b": "Mama can't help her, but it hurts to hear her callin'",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl058",
@@ -521,7 +578,8 @@
       "span_a": "to kill",
       "span_b": "me bleed",
       "text_a": "That's what they screamin' as they drill me, but I'm hard to kill",
-      "text_b": "I'd rather die before they capture me, watch me bleed"
+      "text_b": "I'd rather die before they capture me, watch me bleed",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl059",
@@ -530,7 +588,8 @@
       "span_a": "at all",
       "span_b": "gotta fall",
       "text_a": "Didn't do a thing at all",
-      "text_b": "I'm tellin' you, one day these suckers gotta fall"
+      "text_b": "I'm tellin' you, one day these suckers gotta fall",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl060",
@@ -539,7 +598,8 @@
       "span_a": "lose pay",
       "span_b": "can't complain",
       "text_a": "Mama say \"You makin' me lose pay",
-      "text_b": "It's payin' the rent, so she really can't complain"
+      "text_b": "It's payin' the rent, so she really can't complain",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl061",
@@ -548,7 +608,8 @@
       "span_a": "and round",
       "span_b": "come around",
       "text_a": "(Round and round)",
-      "text_b": "When we come around"
+      "text_b": "When we come around",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl062",
@@ -557,7 +618,8 @@
       "span_a": "your knot",
       "span_b": "and locked",
       "text_a": "With a 15-shot cocked Glock to your knot",
-      "text_b": "All your fake-ass East Coast props brainstormed and locked"
+      "text_b": "All your fake-ass East Coast props brainstormed and locked",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl063",
@@ -566,7 +628,8 @@
       "span_a": "of la",
       "span_b": "ol watts",
       "text_a": "In the city of LA",
-      "text_b": "In the city of good ol' Watts"
+      "text_b": "In the city of good ol' Watts",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl064",
@@ -575,7 +638,8 @@
       "span_a": "every one",
       "span_b": "don't stress",
       "text_a": "I made mistakes, but learn from every one",
-      "text_b": "If I upset you don't stress"
+      "text_b": "If I upset you don't stress",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl065",
@@ -584,7 +648,8 @@
       "span_a": "don't stress",
       "span_b": "me yet",
       "text_a": "If I upset you don't stress",
-      "text_b": "Never forget that God isn't finished with me yet"
+      "text_b": "Never forget that God isn't finished with me yet",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl066",
@@ -593,7 +658,8 @@
       "span_a": "hood days",
       "span_b": "things change",
       "text_a": "If I could recollect before my hood days",
-      "text_b": "And nowadays things change"
+      "text_b": "And nowadays things change",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl067",
@@ -602,7 +668,8 @@
       "span_a": "and round",
       "span_b": "get around",
       "text_a": "(Round and round)",
-      "text_b": "I get around"
+      "text_b": "I get around",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl068",
@@ -611,7 +678,8 @@
       "span_a": "bust this",
       "span_b": "it is",
       "text_a": "I don't trust this, when they try to rush I bust this",
-      "text_b": "Rat-a-tat-tat-tat-tat, that's the way it is"
+      "text_b": "Rat-a-tat-tat-tat-tat, that's the way it is",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl069",
@@ -620,7 +688,8 @@
       "span_a": "em up",
       "span_b": "say what",
       "text_a": "I push packages every hour, I hit 'em up!",
-      "text_b": "Nigga, say what?"
+      "text_b": "Nigga, say what?",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl070",
@@ -629,7 +698,8 @@
       "span_a": "california dreamin",
       "span_b": "hoochies screamin",
       "text_a": "Out on bail, fresh out of jail, California dreamin'",
-      "text_b": "Soon as I step on the scene, I'm hearin' hoochies screamin'"
+      "text_b": "Soon as I step on the scene, I'm hearin' hoochies screamin'",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl071",
@@ -638,7 +708,8 @@
       "span_a": "ain't scared",
       "span_b": "ain't there",
       "text_a": "Hell, 'til I reach Hell, I ain't scared",
-      "text_b": "Mama checkin' in my bedroom, I ain't there"
+      "text_b": "Mama checkin' in my bedroom, I ain't there",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl072",
@@ -647,7 +718,8 @@
       "span_a": "kids die",
       "span_b": "walk by",
       "text_a": "Seen drive-bys takin' lives, little kids die",
-      "text_b": "Wonder why as I walk by"
+      "text_b": "Wonder why as I walk by",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl073",
@@ -656,7 +728,8 @@
       "span_a": "paragraphs unloaded",
       "span_b": "bein quoted",
       "text_a": "Picture paragraphs unloaded",
-      "text_b": "Wise words bein' quoted"
+      "text_b": "Wise words bein' quoted",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl074",
@@ -665,7 +738,8 @@
       "span_a": "hemp be",
       "span_b": "watch me",
       "text_a": "We in that sunshine state where the bomb-ass hemp be",
-      "text_b": "Now it's '95 and they clock me and watch me"
+      "text_b": "Now it's '95 and they clock me and watch me",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl075",
@@ -674,7 +748,8 @@
       "span_a": "to em",
       "span_b": "good men",
       "text_a": "I stop and stare at the younger my heart goes to 'em",
-      "text_b": "'Cause any day they'll push the button and all good men"
+      "text_b": "'Cause any day they'll push the button and all good men",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl076",
@@ -683,7 +758,8 @@
       "span_a": "ain't cool",
       "span_b": "no fool",
       "text_a": "That's the sound of my tool, you say it ain't cool?",
-      "text_b": "My mama didn't raise no fool"
+      "text_b": "My mama didn't raise no fool",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl077",
@@ -692,7 +768,8 @@
       "span_a": "this suppression",
       "span_b": "your essence",
       "text_a": "When will I finally get to rest? Through this suppression",
-      "text_b": "Don't ever change, keep your essence"
+      "text_b": "Don't ever change, keep your essence",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl078",
@@ -701,7 +778,8 @@
       "span_a": "we mourn",
       "span_b": "goes on",
       "text_a": "You left your n\u2014 on his own, how long we mourn?",
-      "text_b": "Life goes on"
+      "text_b": "Life goes on",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl079",
@@ -710,7 +788,8 @@
       "span_a": "every day",
       "span_b": "can't complain",
       "text_a": "There's social workers here every day\"",
-      "text_b": "It's payin' the rent, so she really can't complain"
+      "text_b": "It's payin' the rent, so she really can't complain",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl080",
@@ -719,7 +798,8 @@
       "span_a": "servin fiends",
       "span_b": "watch me",
       "text_a": "Lean mean money-making-machines servin' fiends",
-      "text_b": "Now it's '95 and they clock me and watch me"
+      "text_b": "Now it's '95 and they clock me and watch me",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl081",
@@ -728,7 +808,8 @@
       "span_a": "prison cell",
       "span_b": "living hell",
       "text_a": "Live my life in a prison cell?",
-      "text_b": "I'd rather die than be trapped in a living hell"
+      "text_b": "I'd rather die than be trapped in a living hell",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl082",
@@ -737,7 +818,8 @@
       "span_a": "you claim",
       "span_b": "with game",
       "text_a": "First off, f- and the clique you claim",
-      "text_b": "Westside when we ride, come equipped with game"
+      "text_b": "Westside when we ride, come equipped with game",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl083",
@@ -746,7 +828,8 @@
       "span_a": "we live",
       "span_b": "to survive",
       "text_a": "Let's change the way we eat, let's change the way we live",
-      "text_b": "So it's on us to do what we gotta do, to survive"
+      "text_b": "So it's on us to do what we gotta do, to survive",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl084",
@@ -755,7 +838,8 @@
       "span_a": "looks dreary",
       "span_b": "it clearly",
       "text_a": "Told 'em they could get teary the world looks dreary",
-      "text_b": "When you wipe your eyes see it clearly"
+      "text_b": "When you wipe your eyes see it clearly",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl085",
@@ -764,7 +848,8 @@
       "span_a": "better one",
       "span_b": "don't stress",
       "text_a": "I bet this brother be a better one",
-      "text_b": "If I upset you don't stress"
+      "text_b": "If I upset you don't stress",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl086",
@@ -773,7 +858,8 @@
       "span_a": "a baby",
       "span_b": "brenda's family",
       "text_a": "Brenda's got a baby",
-      "text_b": "\"That's not our problem, that's up to Brenda's family\""
+      "text_b": "\"That's not our problem, that's up to Brenda's family\"",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl087",
@@ -782,7 +868,8 @@
       "span_a": "good days",
       "span_b": "things change",
       "text_a": "I'd sit and remanence thinkin' of bliss of the good days",
-      "text_b": "And nowadays things change"
+      "text_b": "And nowadays things change",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl088",
@@ -791,7 +878,8 @@
       "span_a": "her family",
       "span_b": "a baby",
       "text_a": "She tried to hide her pregnancy, from her family",
-      "text_b": "She's twelve years old and she's havin' a baby"
+      "text_b": "She's twelve years old and she's havin' a baby",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl089",
@@ -800,7 +888,8 @@
       "span_a": "and done",
       "span_b": "don't stress",
       "text_a": "And when it's said and done",
-      "text_b": "If I upset you don't stress"
+      "text_b": "If I upset you don't stress",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl090",
@@ -809,7 +898,8 @@
       "span_a": "them greens",
       "span_b": "watch me",
       "text_a": "And pimps be on a mission for them greens",
-      "text_b": "Now it's '95 and they clock me and watch me"
+      "text_b": "Now it's '95 and they clock me and watch me",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl091",
@@ -818,7 +908,8 @@
       "span_a": "this shit",
       "span_b": "a nut",
       "text_a": "Some say the game is all corrupt and fucked in this shit",
-      "text_b": "Plus, Mama told me never stop until I bust a nut"
+      "text_b": "Plus, Mama told me never stop until I bust a nut",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl092",
@@ -827,7 +918,8 @@
       "span_a": "with me",
       "span_b": "quick see",
       "text_a": "Come with me!",
-      "text_b": "Hail Mary, nigga, run quick, see"
+      "text_b": "Hail Mary, nigga, run quick, see",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl093",
@@ -836,7 +928,8 @@
       "span_a": "and older",
       "span_b": "his shoulders",
       "text_a": "And now my son's gettin' older and older",
-      "text_b": "And cold from havin' the world on his shoulders"
+      "text_b": "And cold from havin' the world on his shoulders",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl094",
@@ -845,7 +938,8 @@
       "span_a": "every day",
       "span_b": "her name",
       "text_a": "There's social workers here every day\"",
-      "text_b": "Prostitute found slain, and Brenda's her name"
+      "text_b": "Prostitute found slain, and Brenda's her name",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl095",
@@ -854,7 +948,8 @@
       "span_a": "hemp be",
       "span_b": "them greens",
       "text_a": "We in that sunshine state where the bomb-ass hemp be",
-      "text_b": "And pimps be on a mission for them greens"
+      "text_b": "And pimps be on a mission for them greens",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl096",
@@ -863,7 +958,8 @@
       "span_a": "near me",
       "span_b": "break free",
       "text_a": "I'm suicidal so don't stand near me",
-      "text_b": "I had my mind full of demons trying to break free"
+      "text_b": "I had my mind full of demons trying to break free",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl097",
@@ -872,7 +968,8 @@
       "span_a": "many tears",
       "span_b": "living well",
       "text_a": "Lord, I lost so many peers, and shed so many tears",
-      "text_b": "I spend my time in this cell, ain't living well"
+      "text_b": "I spend my time in this cell, ain't living well",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl098",
@@ -881,7 +978,8 @@
       "span_a": "this shit",
       "span_b": "a nut",
       "text_a": "Stuck, niggas is lucky if we bust out this shit",
-      "text_b": "Plus, Mama told me never stop until I bust a nut"
+      "text_b": "Plus, Mama told me never stop until I bust a nut",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl099",
@@ -890,7 +988,8 @@
       "span_a": "it baby",
       "span_b": "california dreamin",
       "text_a": "Shake, shake it, baby",
-      "text_b": "Out on bail, fresh out of jail, California dreamin'"
+      "text_b": "Out on bail, fresh out of jail, California dreamin'",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl100",
@@ -899,7 +998,8 @@
       "span_a": "own revelation",
       "span_b": "the temptation",
       "text_a": "But oh, that's a thought, my own revelation",
-      "text_b": "Do whatever it takes to resist the temptation"
+      "text_b": "Do whatever it takes to resist the temptation",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl101",
@@ -908,7 +1008,8 @@
       "span_a": "my style",
       "span_b": "and smiled",
       "text_a": "Now it's all about Versace, you copied my style",
-      "text_b": "Five shots couldn't drop me, I took it and smiled"
+      "text_b": "Five shots couldn't drop me, I took it and smiled",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl102",
@@ -917,7 +1018,8 @@
       "span_a": "every one",
       "span_b": "me yet",
       "text_a": "I made mistakes, but learn from every one",
-      "text_b": "Never forget that God isn't finished with me yet"
+      "text_b": "Never forget that God isn't finished with me yet",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl103",
@@ -926,7 +1028,8 @@
       "span_a": "the rent",
       "span_b": "the wind",
       "text_a": "It's hard to be legit and still pay the rent",
-      "text_b": "I try to find my friends, but they're blowin' in the wind"
+      "text_b": "I try to find my friends, but they're blowin' in the wind",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl104",
@@ -935,7 +1038,8 @@
       "span_a": "don't slip",
       "span_b": "her hips",
       "text_a": "Gotta get a tight grip, don't slip",
-      "text_b": "Put a little twist in her hips"
+      "text_b": "Put a little twist in her hips",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl105",
@@ -944,7 +1048,8 @@
       "span_a": "to fly",
       "span_b": "to die",
       "text_a": "N- think they learned to fly",
-      "text_b": "But they burn, you deserve to die"
+      "text_b": "But they burn, you deserve to die",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl106",
@@ -953,7 +1058,8 @@
       "span_a": "to kill",
       "span_b": "nigga tys",
       "text_a": "That's what they screamin' as they drill me, but I'm hard to kill",
-      "text_b": "Won't get a chance to do me like they did my nigga Tys"
+      "text_b": "Won't get a chance to do me like they did my nigga Tys",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl107",
@@ -962,7 +1068,8 @@
       "span_a": "things change",
       "span_b": "good men",
       "text_a": "And nowadays things change",
-      "text_b": "'Cause any day they'll push the button and all good men"
+      "text_b": "'Cause any day they'll push the button and all good men",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl108",
@@ -971,7 +1078,8 @@
       "span_a": "a while",
       "span_b": "shall fall",
       "text_a": "Had me scared, but left me prepared for a while",
-      "text_b": "Veteran, a villain, a young thug, who one day shall fall"
+      "text_b": "Veteran, a villain, a young thug, who one day shall fall",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl109",
@@ -980,7 +1088,8 @@
       "span_a": "never change",
       "span_b": "get paid",
       "text_a": "But some things will never change",
-      "text_b": "Sellin' cr- to the kid (I gotta get paid)"
+      "text_b": "Sellin' cr- to the kid (I gotta get paid)",
+      "stratum": "detected_end"
     },
     {
       "pair_id": "rl110",
@@ -989,7 +1098,788 @@
       "span_a": "was fair",
       "span_b": "wasn't there",
       "text_a": "Now, ain't nobody tell us it was fair",
-      "text_b": "No love from my daddy, 'cause the coward wasn't there"
+      "text_b": "No love from my daddy, 'cause the coward wasn't there",
+      "stratum": "detected_end"
+    },
+    {
+      "pair_id": "rl111",
+      "song": "2pac-changes",
+      "scope": "end",
+      "span_a": "each other",
+      "span_b": "to me?",
+      "line_a": 16,
+      "line_b": 20,
+      "text_a": "Unless we share with each other",
+      "text_b": "How can the devil take a brother, if he's close to me?",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl112",
+      "song": "2pac-i-get-around",
+      "scope": "end",
+      "span_a": "they neck",
+      "span_b": "leaves me",
+      "line_a": 11,
+      "line_b": 17,
+      "text_a": "All respect to those who break they neck",
+      "text_b": "Cries when she leaves me",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl113",
+      "song": "2pac-me-against-the-world",
+      "scope": "end",
+      "span_a": "the cemetery",
+      "span_b": "it is",
+      "line_a": 21,
+      "line_b": 26,
+      "text_a": "They're relocating to the cemetery",
+      "text_b": "Don't wanna make excuses, 'cause this is how it is",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl114",
+      "song": "2pac-me-against-the-world",
+      "scope": "end",
+      "span_a": "cap peelin'",
+      "span_b": "loves me",
+      "line_a": 15,
+      "line_b": 23,
+      "text_a": "Addicted to killin' and the appeal from the cap peelin'",
+      "text_b": "The question is will I live? No one in the world loves me",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl115",
+      "song": "2pac-keep-ya-head-up",
+      "scope": "end",
+      "span_a": "crack baby",
+      "span_b": "a set-up",
+      "line_a": 69,
+      "line_b": 70,
+      "text_a": "I blame my mother for turnin' my brother into a crack baby",
+      "text_b": "We ain't meant to survive, 'cause it's a set-up",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl116",
+      "song": "2pac-california-love",
+      "scope": "end",
+      "span_a": "Westside player",
+      "span_b": "and die",
+      "line_a": 44,
+      "line_b": 46,
+      "text_a": "Fiendin' for money and alcohol, the life of a Westside player",
+      "text_b": "Only in Cali where we riot, not rally, to live and die",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl117",
+      "song": "2pac-brenda-s-got-a-baby",
+      "scope": "end",
+      "span_a": "her eyes",
+      "span_b": "lose pay",
+      "line_a": 31,
+      "line_b": 35,
+      "text_a": "She didn't realize how much the little baby had her eyes",
+      "text_b": "Mama say \"You makin' me lose pay",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl118",
+      "song": "2pac-trapped",
+      "scope": "end",
+      "span_a": "a delusion",
+      "span_b": "to me",
+      "line_a": 1,
+      "line_b": 5,
+      "text_a": "Happiness, living on the streets is a delusion",
+      "text_b": "Nine millimeter kickin', thinking about what the streets do to me",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl119",
+      "song": "2pac-ambitionz-az-a-ridah",
+      "scope": "end",
+      "span_a": "before me",
+      "span_b": "corrupted seed",
+      "line_a": 78,
+      "line_b": 84,
+      "text_a": "My murderous lyrics, equipped with spirits of the thugs before me",
+      "text_b": "Niggas'll feel the fire of my mother's corrupted seed",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl120",
+      "song": "2pac-california-love",
+      "scope": "end",
+      "span_a": "the Bay",
+      "span_b": "for Californ-i-a",
+      "line_a": 22,
+      "line_b": 25,
+      "text_a": "It's all good, from Diego to the Bay",
+      "text_b": "Dre puttin' it down for Californ-i-a",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl121",
+      "song": "2pac-ghetto-gospel",
+      "scope": "end",
+      "span_a": "the, courage?",
+      "span_b": "better one",
+      "line_a": 45,
+      "line_b": 51,
+      "text_a": "Will I still keep the, courage?",
+      "text_b": "I bet this brother be a better one",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl122",
+      "song": "2pac-ambitionz-az-a-ridah",
+      "scope": "end",
+      "span_a": "a ridah",
+      "span_b": "to be",
+      "line_a": 12,
+      "line_b": 20,
+      "text_a": "My ambitions as a ridah",
+      "text_b": "Though life is complicated, only what you make it to be",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl123",
+      "song": "2pac-dear-mama",
+      "scope": "end",
+      "span_a": "love you?",
+      "span_b": "wasn't there",
+      "line_a": 33,
+      "line_b": 36,
+      "text_a": "Sweet lady, don't you know we love you?",
+      "text_b": "No love from my daddy, 'cause the coward wasn't there",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl124",
+      "song": "2pac-so-many-tears",
+      "scope": "end",
+      "span_a": "near me",
+      "span_b": "screaming peace",
+      "line_a": 41,
+      "line_b": 45,
+      "text_a": "I'm suicidal so don't stand near me",
+      "text_b": "I'm barely standing, 'bout to go to pieces, screaming peace",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl125",
+      "song": "2pac-i-get-around",
+      "scope": "end",
+      "span_a": "her lips",
+      "span_b": "me jockin'",
+      "line_a": 91,
+      "line_b": 92,
+      "text_a": "I love the way she licks her lips",
+      "text_b": "See me jockin'",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl126",
+      "song": "2pac-keep-ya-head-up",
+      "scope": "end",
+      "span_a": "the rent",
+      "span_b": "wet up",
+      "line_a": 55,
+      "line_b": 62,
+      "text_a": "It's hard to be legit and still pay the rent",
+      "text_b": "I try to keep my head up and still keep from gettin' wet up",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl127",
+      "song": "2pac-changes",
+      "scope": "end",
+      "span_a": "you up",
+      "span_b": "ain't cool?",
+      "line_a": 86,
+      "line_b": 92,
+      "text_a": "Crack you up and pimps smack you up",
+      "text_b": "That's the sound of my tool, you say it ain't cool?",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl128",
+      "song": "2pac-life-goes-on",
+      "scope": "end",
+      "span_a": "stinkin' memories",
+      "span_b": "you passed",
+      "line_a": 23,
+      "line_b": 26,
+      "text_a": "And all I got left are stinkin' memories",
+      "text_b": "I drank a fifth for that when you passed",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl129",
+      "song": "2pac-keep-ya-head-up",
+      "scope": "end",
+      "span_a": "so tough",
+      "span_b": "bright screen",
+      "line_a": 45,
+      "line_b": 53,
+      "text_a": "And suddenly the ghetto didn't seem so tough",
+      "text_b": "Of how I'd rock the mic and make it to the bright screen",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl130",
+      "song": "2pac-brenda-s-got-a-baby",
+      "scope": "end",
+      "span_a": "Brenda's family\"",
+      "span_b": "a boyfriend",
+      "line_a": 6,
+      "line_b": 14,
+      "text_a": "\"That's not our problem, that's up to Brenda's family\"",
+      "text_b": "Brenda got herself a boyfriend",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl131",
+      "song": "2pac-hit-em-up",
+      "scope": "end",
+      "span_a": "battle lost",
+      "span_b": "boppin' off",
+      "line_a": 119,
+      "line_b": 120,
+      "text_a": "No need for hopin', it's a battle lost",
+      "text_b": "I got 'em crossed as soon as the funk is boppin' off",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl132",
+      "song": "2pac-changes",
+      "scope": "end",
+      "span_a": "Huey's dead",
+      "span_b": "makin' changes",
+      "line_a": 13,
+      "line_b": 17,
+      "text_a": "Two shots in the dark, now Huey's dead",
+      "text_b": "We gotta start makin' changes",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl133",
+      "song": "2pac-dear-mama",
+      "scope": "end",
+      "span_a": "one day?",
+      "span_b": "my backside",
+      "line_a": 17,
+      "line_b": 19,
+      "text_a": "I'd see the penitentiary one day?",
+      "text_b": "Mama catch me, put a whoopin' to my backside",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl134",
+      "song": "2pac-changes",
+      "scope": "end",
+      "span_a": "(hear me)",
+      "span_b": "the same",
+      "line_a": 28,
+      "line_b": 32,
+      "text_a": "Aww, yeah (hear me)",
+      "text_b": "(Somethings) things will never be the same",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl135",
+      "song": "2pac-dear-mama",
+      "scope": "end",
+      "span_a": "gave me",
+      "span_b": "roll on",
+      "line_a": 84,
+      "line_b": 89,
+      "text_a": "And all the extra love that you gave me",
+      "text_b": "It's a struggle every day, gotta roll on",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl136",
+      "song": "2pac-hail-mary",
+      "scope": "end",
+      "span_a": "heat's worse",
+      "span_b": "stay up",
+      "line_a": 94,
+      "line_b": 101,
+      "text_a": "Feet first, you've got a nice Gat but my heat's worse",
+      "text_b": "Hold your head and stay up",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl137",
+      "song": "2pac-keep-ya-head-up",
+      "scope": "end",
+      "span_a": "me unhappy?",
+      "span_b": "our women?",
+      "line_a": 16,
+      "line_b": 23,
+      "text_a": "You know what makes me unhappy?",
+      "text_b": "Why we rape our women, do we hate our women?",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl138",
+      "song": "2pac-ambitionz-az-a-ridah",
+      "scope": "end",
+      "span_a": "over bitches",
+      "span_b": "mass public",
+      "line_a": 9,
+      "line_b": 17,
+      "text_a": "Constantly, money over bitches",
+      "text_b": "Was born rough and rugged, addressin' the mass public",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl139",
+      "song": "2pac-keep-ya-head-up",
+      "scope": "end",
+      "span_a": "the babies",
+      "span_b": "ooh, child",
+      "line_a": 27,
+      "line_b": 34,
+      "text_a": "That will hate the ladies that make the babies",
+      "text_b": "Keep ya head up, ooh, child",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl140",
+      "song": "2pac-hail-mary",
+      "scope": "end",
+      "span_a": "heat's worse",
+      "span_b": "is bond",
+      "line_a": 94,
+      "line_b": 98,
+      "text_a": "Feet first, you've got a nice Gat but my heat's worse",
+      "text_b": "'Cause word is bond",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl141",
+      "song": "2pac-ghetto-gospel",
+      "scope": "end",
+      "span_a": "better one",
+      "span_b": "my brain",
+      "line_a": 51,
+      "line_b": 55,
+      "text_a": "I bet this brother be a better one",
+      "text_b": "I feel His hand on my brain",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl142",
+      "song": "2pac-changes",
+      "scope": "end",
+      "span_a": "it is)",
+      "span_b": "come on)",
+      "line_a": 34,
+      "line_b": 35,
+      "text_a": "That's just the way it is (the way it is)",
+      "text_b": "Aww, yeah (come on, come on)",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl143",
+      "song": "2pac-hail-mary",
+      "scope": "end",
+      "span_a": "be humble",
+      "span_b": "to lose",
+      "line_a": 48,
+      "line_b": 55,
+      "text_a": "But too hardened for a smile, we're too crazy to be humble",
+      "text_b": "One life to live, but I got nothin' to lose",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl144",
+      "song": "2pac-hail-mary",
+      "scope": "end",
+      "span_a": "me by",
+      "span_b": "around me",
+      "line_a": 82,
+      "line_b": 86,
+      "text_a": "Visions of me thug-livin' gettin' me by",
+      "text_b": "Peep the whole scene and whatever's goin' on around me",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl145",
+      "song": "2pac-i-get-around",
+      "scope": "end",
+      "span_a": "the ladder",
+      "span_b": "this quicky",
+      "line_a": 29,
+      "line_b": 35,
+      "text_a": "Now everybodys looking for the ladder",
+      "text_b": "Don't be picky just be happy with this quicky",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl146",
+      "song": "2pac-me-against-the-world",
+      "scope": "end",
+      "span_a": "world baby",
+      "span_b": "they're illin'",
+      "line_a": 6,
+      "line_b": 14,
+      "text_a": "Me against the world baby",
+      "text_b": "Can't reach the children 'cause they're illin'",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl147",
+      "song": "2pac-changes",
+      "scope": "end",
+      "span_a": "to be",
+      "span_b": "the same",
+      "line_a": 19,
+      "line_b": 26,
+      "text_a": "And that's how it's supposed to be",
+      "text_b": "Things will never be the same",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl148",
+      "song": "2pac-i-get-around",
+      "scope": "end",
+      "span_a": "paging me",
+      "span_b": "squeeze me",
+      "line_a": 14,
+      "line_b": 18,
+      "text_a": "Cuz, hoes, they sweat a brotha majorly and I don't know why, your girl keeps paging me",
+      "text_b": "And every time she sees me, she squeeze me",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl149",
+      "song": "2pac-me-against-the-world",
+      "scope": "end",
+      "span_a": "world (oh-hah)",
+      "span_b": "is droppin'",
+      "line_a": 4,
+      "line_b": 10,
+      "text_a": "It's just me against the world (oh-hah)",
+      "text_b": "The projects is full of bullets, the bodies is droppin'",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl150",
+      "song": "2pac-hit-em-up",
+      "scope": "end",
+      "span_a": "my song",
+      "span_b": "you claim",
+      "line_a": 10,
+      "line_b": 16,
+      "text_a": "They don't wanna play my song",
+      "text_b": "First off, f- and the clique you claim",
+      "stratum": "rejected_end"
+    },
+    {
+      "pair_id": "rl151",
+      "song": "2pac-me-against-the-world",
+      "scope": "internal",
+      "span_a": "just",
+      "span_b": "world",
+      "line_a": 91,
+      "line_b": 91,
+      "text_a": "It's just me against the world",
+      "text_b": "It's just me against the world",
+      "stratum": "internal"
+    },
+    {
+      "pair_id": "rl152",
+      "song": "2pac-hit-em-up",
+      "scope": "internal",
+      "span_a": "keep",
+      "span_b": "steel",
+      "line_a": 70,
+      "line_b": 70,
+      "text_a": "Peep how we do it, keep it real as penitentiary steel",
+      "text_b": "Peep how we do it, keep it real as penitentiary steel",
+      "stratum": "internal"
+    },
+    {
+      "pair_id": "rl153",
+      "song": "2pac-so-many-tears",
+      "scope": "internal",
+      "span_a": "ain't",
+      "span_b": "game",
+      "line_a": 65,
+      "line_b": 65,
+      "text_a": "But ain't no future bright for me, I'm stuck in the game",
+      "text_b": "But ain't no future bright for me, I'm stuck in the game",
+      "stratum": "internal"
+    },
+    {
+      "pair_id": "rl154",
+      "song": "2pac-ambitionz-az-a-ridah",
+      "scope": "internal",
+      "span_a": "realest",
+      "span_b": "inside",
+      "line_a": 96,
+      "line_b": 96,
+      "text_a": "Witness the realest, a hoo-ridah when I put the shit inside",
+      "text_b": "Witness the realest, a hoo-ridah when I put the shit inside",
+      "stratum": "internal"
+    },
+    {
+      "pair_id": "rl155",
+      "song": "2pac-trapped",
+      "scope": "internal",
+      "span_a": "cause",
+      "span_b": "talk",
+      "line_a": 6,
+      "line_b": 6,
+      "text_a": "'Cause they never talk peace in the black community",
+      "text_b": "'Cause they never talk peace in the black community",
+      "stratum": "internal"
+    },
+    {
+      "pair_id": "rl156",
+      "song": "2pac-changes",
+      "scope": "internal",
+      "span_a": "tell",
+      "span_b": "touch",
+      "line_a": 90,
+      "line_b": 90,
+      "text_a": "But tell the cops, they can't touch this",
+      "text_b": "But tell the cops, they can't touch this",
+      "stratum": "internal"
+    },
+    {
+      "pair_id": "rl157",
+      "song": "2pac-trapped",
+      "scope": "internal",
+      "span_a": "safe",
+      "span_b": "stay",
+      "line_a": 79,
+      "line_b": 79,
+      "text_a": "All I need is a G and somewhere safe to stay",
+      "text_b": "All I need is a G and somewhere safe to stay",
+      "stratum": "internal"
+    },
+    {
+      "pair_id": "rl158",
+      "song": "2pac-life-goes-on",
+      "scope": "internal",
+      "span_a": "both",
+      "span_b": "chose",
+      "line_a": 83,
+      "line_b": 83,
+      "text_a": "See, we both gotta die, but you chose to go before me",
+      "text_b": "See, we both gotta die, but you chose to go before me",
+      "stratum": "internal"
+    },
+    {
+      "pair_id": "rl159",
+      "song": "2pac-me-against-the-world",
+      "scope": "internal",
+      "span_a": "riches",
+      "span_b": "position",
+      "line_a": 87,
+      "line_b": 87,
+      "text_a": "Dreamin' of riches, in a position of makin' a difference",
+      "text_b": "Dreamin' of riches, in a position of makin' a difference",
+      "stratum": "internal"
+    },
+    {
+      "pair_id": "rl160",
+      "song": "2pac-so-many-tears",
+      "scope": "internal",
+      "span_a": "barely",
+      "span_b": "pieces",
+      "line_a": 45,
+      "line_b": 45,
+      "text_a": "I'm barely standing, 'bout to go to pieces, screaming peace",
+      "text_b": "I'm barely standing, 'bout to go to pieces, screaming peace",
+      "stratum": "internal"
+    },
+    {
+      "pair_id": "rl161",
+      "song": "2pac-ghetto-gospel",
+      "scope": "internal",
+      "span_a": "trip",
+      "span_b": "let",
+      "line_a": 41,
+      "line_b": 41,
+      "text_a": "I don't trip and let it fade me",
+      "text_b": "I don't trip and let it fade me",
+      "stratum": "internal"
+    },
+    {
+      "pair_id": "rl162",
+      "song": "2pac-hit-em-up",
+      "scope": "internal",
+      "span_a": "want",
+      "span_b": "all",
+      "line_a": 6,
+      "line_b": 6,
+      "text_a": "I want all the West Coast people to give up some love",
+      "text_b": "I want all the West Coast people to give up some love",
+      "stratum": "internal"
+    },
+    {
+      "pair_id": "rl163",
+      "song": "2pac-keep-ya-head-up",
+      "scope": "internal",
+      "span_a": "cold",
+      "span_b": "world",
+      "line_a": 102,
+      "line_b": 102,
+      "text_a": "And cold from havin' the world on his shoulders",
+      "text_b": "And cold from havin' the world on his shoulders",
+      "stratum": "internal"
+    },
+    {
+      "pair_id": "rl164",
+      "song": "2pac-me-against-the-world",
+      "scope": "internal",
+      "span_a": "like",
+      "span_b": "game",
+      "line_a": 90,
+      "line_b": 90,
+      "text_a": "It wasn't nothin' like the game",
+      "text_b": "It wasn't nothin' like the game",
+      "stratum": "internal"
+    },
+    {
+      "pair_id": "rl165",
+      "song": "2pac-life-goes-on",
+      "scope": "internal",
+      "span_a": "up",
+      "span_b": "there",
+      "line_a": 106,
+      "line_b": 106,
+      "text_a": "Y'all n\u2014s make sure it's poppin' when we get up there man",
+      "text_b": "Y'all n\u2014s make sure it's poppin' when we get up there man",
+      "stratum": "internal"
+    },
+    {
+      "pair_id": "rl166",
+      "song": "2pac-me-against-the-world",
+      "scope": "internal",
+      "span_a": "bout",
+      "span_b": "now",
+      "line_a": 51,
+      "line_b": 51,
+      "text_a": "I'm 'bout to act up, go load the Mac up, now watch me klacka",
+      "text_b": "I'm 'bout to act up, go load the Mac up, now watch me klacka",
+      "stratum": "internal"
+    },
+    {
+      "pair_id": "rl167",
+      "song": "2pac-life-goes-on",
+      "scope": "internal",
+      "span_a": "n",
+      "span_b": "i'm",
+      "line_a": 24,
+      "line_b": 24,
+      "text_a": "I love them n\u2014s to death, I'm drinkin' Hennessy",
+      "text_b": "I love them n\u2014s to death, I'm drinkin' Hennessy",
+      "stratum": "internal"
+    },
+    {
+      "pair_id": "rl168",
+      "song": "2pac-life-goes-on",
+      "scope": "internal",
+      "span_a": "last",
+      "span_b": "goes",
+      "line_a": 62,
+      "line_b": 62,
+      "text_a": "My n\u2014, we the last ones left, and life goes on",
+      "text_b": "My n\u2014, we the last ones left, and life goes on",
+      "stratum": "internal"
+    },
+    {
+      "pair_id": "rl169",
+      "song": "2pac-brenda-s-got-a-baby",
+      "scope": "internal",
+      "span_a": "tried",
+      "span_b": "robbed",
+      "line_a": 40,
+      "line_b": 40,
+      "text_a": "She tried to sell crack but end up gettin' robbed",
+      "text_b": "She tried to sell crack but end up gettin' robbed",
+      "stratum": "internal"
+    },
+    {
+      "pair_id": "rl170",
+      "song": "2pac-so-many-tears",
+      "scope": "internal",
+      "span_a": "elementary",
+      "span_b": "misery",
+      "line_a": 7,
+      "line_b": 7,
+      "text_a": "Back in elementary, I thrived on misery",
+      "text_b": "Back in elementary, I thrived on misery",
+      "stratum": "internal"
+    },
+    {
+      "pair_id": "rl171",
+      "song": "2pac-brenda-s-got-a-baby",
+      "scope": "internal",
+      "span_a": "didn't",
+      "span_b": "care",
+      "line_a": 17,
+      "line_b": 17,
+      "text_a": "Who really didn't care to see, or give a damn if she",
+      "text_b": "Who really didn't care to see, or give a damn if she",
+      "stratum": "internal"
+    },
+    {
+      "pair_id": "rl172",
+      "song": "2pac-keep-ya-head-up",
+      "scope": "internal",
+      "span_a": "around",
+      "span_b": "clown",
+      "line_a": 8,
+      "line_b": 8,
+      "text_a": "When you come around the block, brothers clown a lot",
+      "text_b": "When you come around the block, brothers clown a lot",
+      "stratum": "internal"
+    },
+    {
+      "pair_id": "rl173",
+      "song": "2pac-hail-mary",
+      "scope": "internal",
+      "span_a": "cause",
+      "span_b": "store",
+      "line_a": 50,
+      "line_b": 50,
+      "text_a": "'Cause I'm fallin' in the liquor store",
+      "text_b": "'Cause I'm fallin' in the liquor store",
+      "stratum": "internal"
+    },
+    {
+      "pair_id": "rl174",
+      "song": "2pac-trapped",
+      "scope": "internal",
+      "span_a": "didn't",
+      "span_b": "street",
+      "line_a": 47,
+      "line_b": 47,
+      "text_a": "But they didn't know this was the wrong street",
+      "text_b": "But they didn't know this was the wrong street",
+      "stratum": "internal"
+    },
+    {
+      "pair_id": "rl175",
+      "song": "2pac-changes",
+      "scope": "internal",
+      "span_a": "tool",
+      "span_b": "cool",
+      "line_a": 92,
+      "line_b": 92,
+      "text_a": "That's the sound of my tool, you say it ain't cool?",
+      "text_b": "That's the sound of my tool, you say it ain't cool?",
+      "stratum": "internal"
     }
   ]
 }
