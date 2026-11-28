@@ -1,0 +1,69 @@
+{
+ "labeler": "claude-review",
+ "provenance": "Independent labels from a second language model reviewing the project, provided by the workspace owner in chat. Independent of the system design and of the agent labels, but still a model reading text, not a person hearing the track. Must not be cited as human validation.",
+ "scope": "10 contested boundary pairs selected because system output and agent labels disagreed or the agent label was marginal",
+ "labels": {
+  "rl068": {
+   "is_rhyme": "yes",
+   "chat_item": "1"
+  },
+  "rl055": {
+   "is_rhyme": "no",
+   "chat_item": "2"
+  },
+  "rl097": {
+   "is_rhyme": "no",
+   "chat_item": "3"
+  },
+  "rl031": {
+   "is_rhyme": "no",
+   "chat_item": "4"
+  },
+  "rl162": {
+   "is_rhyme": "no",
+   "chat_item": "5"
+  },
+  "rl091": {
+   "is_rhyme": "marginal",
+   "chat_item": "6"
+  },
+  "rl098": {
+   "is_rhyme": "marginal",
+   "chat_item": "6"
+  },
+  "rl078": {
+   "is_rhyme": "marginal",
+   "chat_item": "7"
+  },
+  "rl088": {
+   "is_rhyme": "no",
+   "chat_item": "8"
+  },
+  "rl009": {
+   "is_rhyme": "no",
+   "chat_item": "9"
+  },
+  "rl099": {
+   "is_rhyme": "no",
+   "chat_item": "9"
+  },
+  "rl155": {
+   "is_rhyme": "no",
+   "chat_item": "10"
+  }
+ },
+ "reasoning": {
+  "rl068": "vowel identical, only final consonant voicing differs; clean slant",
+  "rl055": "tense ee against lax i clearly audible; D/T closeness does not rescue it",
+  "rl097": "each line rhymes internally but the two endings do not rhyme with each other",
+  "rl031": "repeated phrase is a refrain, not a rhyme",
+  "rl162": "vowels merge in West Coast speech but no rhyme placement; incidental assonance at most",
+  "rl091": "two different short vowels with same final T; forced but plausibly intended",
+  "rl098": "two different short vowels with same final T; forced but plausibly intended",
+  "rl078": "r in mourn separates the vowels but shared N and hook placement suggest intent",
+  "rl088": "only unstressed final -y matches; stressed vowels differ",
+  "rl009": "nothing corresponds",
+  "rl099": "nothing corresponds",
+  "rl155": "passing vowel overlap inside the line, not a rhyme"
+ }
+}
