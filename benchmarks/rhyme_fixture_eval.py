@@ -21,7 +21,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
 
-from lyric_engine.analyzer import _rhyme_pair
+from lyric_engine.analyzer import _line_report, _rhyme_pair
 from lyric_engine.pronunciation import PronunciationResolver
 
 FIXTURE = Path("benchmarks/fixtures/rhyme_label_sample.json")
@@ -31,13 +31,45 @@ MIN_STRENGTH = 0.56
 STRONG = {"perfect", "multisyllabic_perfect", "slant"}
 
 
+def _end_candidates(text: str, index: int, resolver) -> list[dict]:
+    """One-word and two-word line endings, extracted the way analyze_rhymes
+    builds them, so eval scoring matches production rather than whichever
+    span happened to be stored in the fixture."""
+    line = _line_report(text, index, resolver)
+    if not line["end_word"]:
+        return []
+    out = [{"line": index, "span": line["end_word"], "phrase": line["end_word"], "kind": "line_end"}]
+    if len(line["words"]) >= 2:
+        phrase = " ".join(line["words"][-2:])
+        out.append({"line": index, "span": phrase, "phrase": phrase, "kind": "line_end_two_word"})
+    return out
+
+
 def rescore(pairs: list[dict], resolver) -> dict[str, dict]:
     out = {}
     for row in pairs:
         scope = row.get("scope", "end")
-        a = {"line": row.get("line_a", 0), "span": row["span_a"], "phrase": row["span_a"], "kind": "eval"}
-        b = {"line": row.get("line_b", 1), "span": row["span_b"], "phrase": row["span_b"], "kind": "eval"}
-        pair = _rhyme_pair(a, b, scope, resolver)
+        pair = None
+        if scope == "end" and row.get("text_a") and row.get("text_b"):
+            candidates = []
+            units_a = _end_candidates(row["text_a"], row.get("line_a", 0), resolver)
+            units_b = _end_candidates(row["text_b"], row.get("line_b", 1), resolver)
+            for ua in units_a:
+                for ub in units_b:
+                    if ua["kind"] != ub["kind"]:
+                        continue
+                    scored = _rhyme_pair(ua, ub, scope, resolver)
+                    if scored:
+                        candidates.append(scored)
+            if candidates:
+                pair = max(
+                    candidates,
+                    key=lambda c: (c["rhyme_strength"], len(c["a"]["span"].split()) + len(c["b"]["span"].split())),
+                )
+        else:
+            a = {"line": row.get("line_a", 0), "span": row["span_a"], "phrase": row["span_a"], "kind": "eval"}
+            b = {"line": row.get("line_b", 1), "span": row["span_b"], "phrase": row["span_b"], "kind": "eval"}
+            pair = _rhyme_pair(a, b, scope, resolver)
         if pair is None:
             out[row["pair_id"]] = {"detected": False, "classification": "none", "strength": 0.0, "width": 0}
         else:
@@ -96,6 +128,7 @@ def width_stats(rows):
 
 
 def main() -> int:
+    show_tune_failures_only = "--split" in sys.argv
     fixture = json.loads(FIXTURE.read_text())["pairs"]
     labels = json.loads(LABELS.read_text())["labels"] if LABELS.exists() else {}
     splits = json.loads(SPLIT.read_text()) if SPLIT.exists() else {}
@@ -132,12 +165,18 @@ def main() -> int:
 
     print("\nwidth agreement on labeled rhymes:", width_stats(labeled))
 
+    if show_tune_failures_only:
+        failure_rows = [r for r in labeled if r["split"] != "holdout"]
+        print("\nfailure lists restricted to the tune half (--split); holdout contributes aggregate numbers only")
+    else:
+        failure_rows = labeled
+        print("\nWARNING: failure lists below include holdout pairs; reading them leaks. Use --split when tuning.")
     print("\nfalse positives (detected, label no):")
-    for r in labeled:
+    for r in failure_rows:
         if r["system"]["detected"] and r["label"] == "no":
             print(" ", r["pair_id"], r["spans"][0], "//", r["spans"][1], r["system"]["classification"], round(r["system"]["strength"], 2))
     print("\nmissed rhymes (label yes, not detected):")
-    for r in labeled:
+    for r in failure_rows:
         if r["label"] == "yes" and not r["system"]["detected"]:
             print(" ", r["pair_id"], r["spans"][0], "//", r["spans"][1], r["system"]["classification"], round(r["system"]["strength"], 2))
     return 0

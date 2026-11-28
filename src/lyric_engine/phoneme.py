@@ -60,7 +60,7 @@ class VowelFeatures:
 VOWEL_FEATURES: dict[str, VowelFeatures] = {
     "AA": VowelFeatures(0.15, 0.85, False, True),
     "AE": VowelFeatures(0.15, 0.10, False, False),
-    "AH": VowelFeatures(0.45, 0.50, False, False),
+    "AH": VowelFeatures(0.30, 0.65, False, False),
     "AO": VowelFeatures(0.35, 0.90, True, True),
     "EH": VowelFeatures(0.45, 0.20, False, False),
     "ER": VowelFeatures(0.45, 0.50, False, True, rhotic=True),
@@ -130,7 +130,7 @@ def vowel_distance(a: str, b: str) -> float:
     cost += 0.34 * abs(fa.height - fb.height)
     cost += 0.26 * abs(fa.backness - fb.backness)
     cost += 0.13 * (fa.rounded != fb.rounded)
-    cost += 0.08 * (fa.tense != fb.tense)
+    cost += 0.16 * (fa.tense != fb.tense)
     cost += 0.12 * (fa.diphthong != fb.diphthong)
     cost += 0.18 * (fa.rhotic != fb.rhotic)
     return min(1.0, cost)

@@ -105,7 +105,15 @@ def _score_rhyme_sequences_at_anchor(a: tuple[str, ...], b: tuple[str, ...], anc
         classification = "multisyllabic_perfect"
     elif exact:
         classification = "perfect"
-    elif strength >= 0.68 and anchor_vowel_corr >= 0.85 and (vowel_corr >= 0.85 if open_syllable_pair else True):
+    # Slant is categorical on the anchor vowel, then disjunctive on support:
+    # the vowel is essentially identical, or the consonant frame reinforces a
+    # near vowel (rent/wind, peelin/illin), or the vowel melody of the whole
+    # tail matches even when consonants do not (elementary/misery).
+    elif strength >= 0.68 and anchor_vowel_corr >= 0.78 and (
+        anchor_vowel_corr >= 0.97
+        or consonant_corr >= 0.70
+        or vowel_corr >= 0.90
+    ):
         classification = "slant"
     elif vowel_corr >= 0.78 and consonant_corr < 0.58:
         classification = "assonance"

@@ -509,7 +509,7 @@ def analyze_song(lyrics: str, resolver: PronunciationResolver | None = None, min
         "end_rhyme_participation": _dimension(len(end_lines) / line_count if line_count else 0.0, "fraction_of_lines_participating_in_end_rhyme", participating_lines=len(end_lines)),
         "end_rhyme_grouping": _dimension(statistics.mean(group_sizes) if group_sizes else 0.0, "mean_rhyme_group_size_in_lines", max_group_size=max(group_sizes, default=0), group_count=len(group_sizes)),
         "multisyllabic_rhyme": _dimension(statistics.mean(widths) if widths else 0.0, "mean_correspondence_width_in_nuclei_over_end_rhyme_events", supporting_events=len(multisyllabic), fraction_width_2plus=len(multisyllabic) / len(end_rhymes) if end_rhymes else 0.0, fraction_width_3plus=len(extended_multis) / len(end_rhymes) if end_rhymes else 0.0),
-        "internal_rhyme_density": _dimension(len(internal_matched) / line_count if line_count else 0.0, "greedy_nonoverlapping_internal_rhyme_links_per_line", supporting_events=len(internal_matched), raw_pair_events=len(internal)),
+        "internal_rhyme_density": _dimension(len(internal_matched) / line_count if line_count else 0.0, "greedy_nonoverlapping_internal_rhyme_links_per_line", "not_ready", supporting_events=len(internal_matched), raw_pair_events=len(internal)),
         "sound_texture_density": _dimension(len(sound_texture) / line_count if line_count else 0.0, "end_assonance_or_consonance_events_per_line", supporting_events=len(sound_texture)),
         "internal_sound_texture_density": _dimension(len(internal_texture) / line_count if line_count else 0.0, "internal_assonance_or_consonance_events_per_line", supporting_events=len(internal_texture)),
         "slant_control": _dimension(statistics.mean(pair["rhyme_strength"] for pair in slants) if slants else None, "mean_uncalibrated_slant_strength", "uncalibrated", supporting_events=len(slants)),
@@ -575,23 +575,9 @@ def analyze_song(lyrics: str, resolver: PronunciationResolver | None = None, min
             confidence,
         )
 
-    internal_by_line = {}
-    for pair in internal:
-        internal_by_line.setdefault(pair["a"]["line"], []).append(pair)
-    for line_index, pairs in sorted(internal_by_line.items(), key=lambda item: len(item[1]), reverse=True)[:4]:
-        best = max(pairs, key=lambda pair: pair["rhyme_strength"])
-        interest = 0.34 + min(0.22, 0.045 * len(pairs)) + best["rhyme_strength"] * 0.2
-        confidence = 0.35 + best["rhyme_strength"] * 0.5
-        add_finding(
-            "internal_rhyme_cluster",
-            f"Internal rhyme cluster on line {line_index + 1}: {best['a']['span']} / {best['b']['span']}",
-            [line_index],
-            [{"line": line_index, "text": best["a"]["span"]}, {"line": line_index, "text": best["b"]["span"]}],
-            {"classification": best["classification"], "rhyme_strength": best["rhyme_strength"], "cluster_size": len(pairs)},
-            interest,
-            confidence,
-        )
-
+    # Internal-rhyme clusters are deliberately not emitted as findings:
+    # fixture precision for internal detection is too low for video callouts.
+    # The raw evidence stays in the analysis for inspection.
     if end_rhymes and len(echoes) / len(end_rhymes) >= 0.3:
         pair = max(echoes, key=lambda item: len(item.get("shared_orthographic_suffix", "")), default=None)
         if pair:
